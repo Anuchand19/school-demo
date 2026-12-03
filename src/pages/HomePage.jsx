@@ -74,11 +74,11 @@ export default function HomePage() {
         {/* Photographic Canvas: Official R.J Campus Building */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/rj/rj-hero-campus.png"
+            src="/images/maps/rj-maps-building-exterior.jpg"
             onError={(e) => {
               if (!e.currentTarget.dataset.fallback) {
                 e.currentTarget.dataset.fallback = 'true';
-                e.currentTarget.src = '/rj-campus-building.png';
+                e.currentTarget.src = '/images/rj/rj-hero-campus.png';
               }
             }}
             alt="R.J School Campus Architecture"

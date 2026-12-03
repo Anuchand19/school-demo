@@ -11,9 +11,9 @@ export const MAPS_IMAGES = {
   pavilionPlayground: "/images/maps/rj-maps-pavilion-playground.jpg",
   playgroundAerial: "/images/maps/rj-maps-playground-aerial.png",
   courtyard: "/images/maps/rj-maps-courtyard.jpg",
-  classroom: "/images/maps/rj-maps-classroom.jpg",
   stageEvent: "/images/maps/rj-maps-stage-event.jpg",
-  stageDance: "/images/maps/rj-maps-stage-dance.jpg"
+  stageDance: "/images/maps/rj-maps-stage-dance.jpg",
+  sportsDay: "/images/maps/rj-maps-sports-day.jpg"
 };
 
 export const IMAGES = {
@@ -26,7 +26,7 @@ export const IMAGES = {
   featuredStory: "/images/rj/rj-classroom-session.png",
   
   // About Page Photography
-  aboutHero: "/images/rj/rj-hero-campus.png",
+  aboutHero: "/images/maps/rj-maps-building-exterior.jpg",
   aboutCampusArch: "/images/rj/rj-school-gate.png",
   aboutFounders: "/images/rj/rj-staff-community.png",
   
@@ -37,7 +37,7 @@ export const IMAGES = {
 
   // Campus Page
   campusHero: "/images/maps/rj-maps-entrance-gate.jpg",
-  campusAerial: "/images/maps/rj-maps-playground-aerial.png",
+  campusAerial: "/images/maps/rj-maps-pavilion-playground.jpg",
   campusLibrary: "/images/rj/rj-student-achievement.png",
   campusStudio: "/images/maps/rj-maps-stage-dance.jpg",
   campusSports: "/images/maps/rj-maps-pavilion-playground.jpg",
@@ -56,7 +56,7 @@ export const IMAGES = {
 
   // Dedicated Sports Page Assets — real R.J campus / playground photos from Google Maps
   sportsHero: "/images/maps/rj-maps-pavilion-playground.jpg",
-  sportsIntro: "/images/maps/rj-maps-playground-aerial.png",
+  sportsIntro: "/images/maps/rj-maps-sports-day.jpg",
   sportsCta: "/images/maps/rj-maps-courtyard.jpg",
 
   // Verified Uploaded Asset Registry (High-Definition PNGs)
@@ -78,23 +78,23 @@ export const IMAGES = {
 // cleanest real campus/playground photo; swimming keeps its original photo as no
 // real pool photo was available on Maps)
 export const SPORTS_CATEGORY_IMAGES = {
-  football: "/images/maps/rj-maps-playground-aerial.png",
-  cricket: "/images/maps/rj-maps-playground-aerial.png",
+  football: "/images/maps/rj-maps-pavilion-playground.jpg",
+  cricket: "/images/maps/rj-maps-pavilion-playground.jpg",
   basketball: "/images/maps/rj-maps-courtyard.jpg",
   volleyball: "/images/maps/rj-maps-pavilion-playground.jpg",
   badminton: "/images/maps/rj-maps-pavilion-playground.jpg",
   tableTennis: "/images/maps/rj-maps-courtyard.jpg",
-  athletics: "/images/maps/rj-maps-playground-aerial.png",
+  athletics: "/images/maps/rj-maps-sports-day.jpg",
   swimming: "/images/sports/swimming.jpg"
 };
 
 // Sports Facilities Image Directory — real R.J campus photos from Google Maps
 export const SPORTS_FACILITY_IMAGES = {
-  footballGround: "/images/maps/rj-maps-playground-aerial.png",
+  footballGround: "/images/maps/rj-maps-pavilion-playground.jpg",
   basketballCourt: "/images/maps/rj-maps-courtyard.jpg",
-  cricketGround: "/images/maps/rj-maps-playground-aerial.png",
+  cricketGround: "/images/maps/rj-maps-pavilion-playground.jpg",
   indoorSportsHall: "/images/maps/rj-maps-pavilion-playground.jpg",
-  athleticsTrack: "/images/maps/rj-maps-playground-aerial.png",
+  athleticsTrack: "/images/maps/rj-maps-sports-day.jpg",
   swimmingPool: "/images/sports/facility-pool.jpg"
 };
 
@@ -231,11 +231,11 @@ export const RJ_GALLERY_IMAGES = [
   },
   {
     id: 17,
-    src: "/images/maps/rj-maps-classroom.jpg",
-    alt: "Smart classroom session at R.J School with teacher and students in uniform",
-    title: "Smart Classroom",
-    category: "Learning Environment",
-    aspect: "aspect-[21/9]"
+    src: "/images/maps/rj-maps-sports-day.jpg",
+    alt: "School sports day at R.J School with students running at the start and the school flag",
+    title: "Sports Day",
+    category: "Sports",
+    aspect: "aspect-[3/2]"
   },
   {
     id: 18,
