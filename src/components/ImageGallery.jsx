@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import { X, ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react';
 import { RJ_GALLERY_IMAGES } from '../data/images';
 
@@ -160,16 +161,18 @@ export default function ImageGallery({
         </div>
       </div>
 
-      {/* LIGHTBOX MODAL — Full HD Crystal-Clear Presentation */}
-      {activeIdx !== null && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label="Image preview"
-          onTouchStart={handleTouchStart}
-          onTouchEnd={handleTouchEnd}
-          className="fixed inset-0 z-50 bg-[#131E18]/96 backdrop-blur-md flex flex-col justify-between p-4 sm:p-6 lg:p-8 animate-fade-in select-none"
-        >
+      {/* LIGHTBOX MODAL — rendered at document.body so no transformed
+          ancestor can offset the fixed positioning; full HD presentation */}
+      {activeIdx !== null &&
+        createPortal(
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Image preview"
+            onTouchStart={handleTouchStart}
+            onTouchEnd={handleTouchEnd}
+            className="fixed inset-0 z-50 bg-[#131E18]/96 backdrop-blur-md flex flex-col justify-between p-4 sm:p-6 lg:p-8 animate-fade-in select-none"
+          >
           {/* Top Bar: Counter & Close */}
           <div className="flex items-center justify-between text-white max-w-7xl mx-auto w-full pb-3 border-b border-white/10">
             <div className="flex items-center gap-3">
@@ -239,8 +242,9 @@ export default function ImageGallery({
               {images[activeIdx].alt}
             </p>
           </div>
-        </div>
-      )}
+          </div>,
+          document.body
+        )}
     </section>
   );
 }

@@ -63,7 +63,7 @@ export const IMAGES = {
   heroCampusBuilding: "/images/rj/rj-hero-campus.png",
   entranceDay: "/images/rj/rj-campus-entrance-day.png",
   schoolGate: "/images/maps/rj-maps-entrance-gate.jpg",
-  campusBuilding: "/images/rj/rj-campus-building.png",
+  campusBuilding: "/images/maps/rj-maps-building-exterior.jpg",
   studentsCelebration: "/images/maps/rj-maps-sports-day.jpg",
   staffCommunity: "/images/rj/rj-staff-community.png",
   stagePerformance: "/images/maps/rj-maps-stage-dance.jpg",
@@ -102,27 +102,11 @@ export const SPORTS_FACILITY_IMAGES = {
 export const RJ_GALLERY_IMAGES = [
   {
     id: 1,
-    src: "/images/rj/rj-hero-campus.png",
+    src: "/images/maps/rj-maps-building-exterior.jpg",
     alt: "R.J school campus main architectural building",
     title: "Main Campus Architecture",
     category: "Campus Architecture",
     aspect: "aspect-[8/7]" // 1.145:1 native
-  },
-  {
-    id: 6,
-    src: "/images/rj/rj-staff-community.png",
-    alt: "R.J school faculty, staff, and leadership community",
-    title: "Faculty & Staff Community",
-    category: "Our Community",
-    aspect: "aspect-[4/3]" // 4:3 native
-  },
-  {
-    id: 7,
-    src: "/images/rj/rj-stage-performance.png",
-    alt: "R.J annual stage performance and cultural event at night",
-    title: "Annual Stage Performance",
-    category: "Events & Celebrations",
-    aspect: "aspect-[16/9]" // 16:9 native
   },
   {
     id: 8,
@@ -131,14 +115,6 @@ export const RJ_GALLERY_IMAGES = [
     title: "Academic Recognition & Honors",
     category: "Student Achievement",
     aspect: "aspect-[21/9]" // 2.2:1 native
-  },
-  {
-    id: 9,
-    src: "/images/rj/rj-classroom-session.png",
-    alt: "R.J classroom presentation and academic learning session",
-    title: "Academic Lecture Auditorium",
-    category: "Learning Environment",
-    aspect: "aspect-[4/3]" // 4:3 native
   },
   {
     id: 10,
