@@ -131,11 +131,7 @@ export default function Header() {
         } py-2 sm:py-2.5 px-3 sm:px-6`}
       >
         <div
-          className={`w-full transition-all duration-300 ease-out flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 border shadow-[0_8px_30px_rgba(19,30,24,0.06)] ${
-            overDarkHero
-              ? 'bg-[#131E18]/70 backdrop-blur-md border-white/10'
-              : 'bg-[#FAF8F5]/96 backdrop-blur-md border-[#131E18]/10'
-          }`}
+          className="w-full transition-all duration-300 ease-out flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 bg-transparent border-0 shadow-none"
         >
           {/* LEFT: School Logo with Persistent Single-Element Journey Support */}
           <div className="flex items-center shrink-0">
@@ -199,10 +195,10 @@ export default function Header() {
           <div className="flex items-center lg:hidden">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border backdrop-blur-sm transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
                 overDarkHero
-                  ? 'border-white/25 bg-white/10 text-[#FAF8F5] hover:border-[#C59A3F] hover:bg-white/15'
-                  : 'border-[#131E18]/20 bg-[#FAF8F5]/85 text-[#131E18] hover:border-[#131E18] hover:bg-[#F5F2EA]'
+                  ? 'border-white/30 text-[#FAF8F5] hover:border-[#C59A3F]'
+                  : 'border-[#131E18]/20 text-[#131E18] hover:border-[#131E18]'
               }`}
               aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileMenuOpen}
