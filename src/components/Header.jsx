@@ -131,7 +131,11 @@ export default function Header() {
         } py-2 sm:py-2.5 px-3 sm:px-6`}
       >
         <div
-          className="w-full transition-all duration-300 ease-out flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 bg-transparent border-0 shadow-none"
+          className={`w-full transition-all duration-300 ease-out flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 border-0 shadow-none ${
+            scrolled && !overDarkHero
+              ? 'bg-[#FAF8F5]/80 backdrop-blur-md'
+              : 'bg-transparent'
+          }`}
         >
           {/* LEFT: School Logo with Persistent Single-Element Journey Support */}
           <div className="flex items-center shrink-0">
