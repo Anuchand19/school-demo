@@ -32,13 +32,13 @@ export const IMAGES = {
   
   // Academics Page
   academicsHero: "/images/rj/rj-classroom-session.png",
-  academicsLab: "/images/rj/rj-student-achievement.png",
+  academicsLab: "/images/rj/rj-classroom-session.png",
   academicsSeminar: "/images/rj/rj-classroom-session.png",
 
   // Campus Page
   campusHero: "/images/maps/rj-maps-entrance-gate.jpg",
   campusAerial: "/images/maps/rj-maps-pavilion-playground.jpg",
-  campusLibrary: "/images/rj/rj-student-achievement.png",
+  campusLibrary: "/images/maps/rj-maps-building-exterior.jpg",
   campusStudio: "/images/maps/rj-maps-stage-dance.jpg",
   campusSports: "/images/maps/rj-maps-pavilion-playground.jpg",
 
@@ -57,7 +57,7 @@ export const IMAGES = {
   // Dedicated Sports Page Assets — real R.J campus / playground photos from Google Maps
   sportsHero: "/images/maps/rj-maps-pavilion-playground.jpg",
   sportsIntro: "/images/maps/rj-maps-sports-day.jpg",
-  sportsCta: "/images/maps/rj-maps-courtyard.jpg",
+  sportsCta: "/images/maps/rj-maps-sports-day.jpg",
 
   // Verified Uploaded Asset Registry (High-Definition PNGs)
   heroCampusBuilding: "/images/rj/rj-hero-campus.png",
@@ -66,8 +66,8 @@ export const IMAGES = {
   campusBuilding: "/images/rj/rj-campus-building.png",
   studentsCelebration: "/images/maps/rj-maps-sports-day.jpg",
   staffCommunity: "/images/rj/rj-staff-community.png",
-  stagePerformance: "/images/rj/rj-stage-performance.png",
-  studentAchievement: "/images/rj/rj-student-achievement.png",
+  stagePerformance: "/images/maps/rj-maps-stage-dance.jpg",
+  studentAchievement: "/images/maps/rj-maps-stage-event.jpg",
   classroomSession: "/images/rj/rj-classroom-session.png",
   illuminatedEntrance: "/images/rj/rj-illuminated-entrance.png",
   eveningCampus: "/images/rj/rj-evening-campus.png"
@@ -109,38 +109,6 @@ export const RJ_GALLERY_IMAGES = [
     aspect: "aspect-[8/7]" // 1.145:1 native
   },
   {
-    id: 2,
-    src: "/images/rj/rj-campus-entrance-day.png",
-    alt: "R.J school campus entrance with arch and green hedge",
-    title: "School Entrance Arch & Grounds",
-    category: "Campus Grounds",
-    aspect: "aspect-square" // 1:1 native
-  },
-  {
-    id: 3,
-    src: "/images/rj/rj-school-gate.png",
-    alt: "R.J school main entrance gate and security pavilion",
-    title: "Campus Entrance Gate",
-    category: "Campus Exterior",
-    aspect: "aspect-square" // 1:1 native
-  },
-  {
-    id: 4,
-    src: "/images/rj/rj-campus-building.png",
-    alt: "R.J main school building and paved courtyard",
-    title: "Courtyard & Facilities",
-    category: "Academic Facilities",
-    aspect: "aspect-square" // 1:1 native
-  },
-  {
-    id: 5,
-    src: "/images/rj/rj-students-celebration.png",
-    alt: "R.J students celebrating with arms raised in school uniform",
-    title: "Student Community Spirit",
-    category: "Student Life",
-    aspect: "aspect-[16/9]" // 16:9 native
-  },
-  {
     id: 6,
     src: "/images/rj/rj-staff-community.png",
     alt: "R.J school faculty, staff, and leadership community",
@@ -158,7 +126,7 @@ export const RJ_GALLERY_IMAGES = [
   },
   {
     id: 8,
-    src: "/images/rj/rj-student-achievement.png",
+    src: "/images/maps/rj-maps-stage-event.jpg",
     alt: "R.J student academic recognition and book award presentation",
     title: "Academic Recognition & Honors",
     category: "Student Achievement",

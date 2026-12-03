@@ -94,14 +94,14 @@ export const PILLARS = [
     title: "CHARACTER",
     subtitle: "Ethical agency & empathy",
     description: "Learning is also about how we treat others, respond to challenges and contribute to the communities around us.",
-    image: "/images/rj/rj-students-celebration.png"
+    image: "/images/maps/rj-maps-sports-day.jpg"
   },
   {
     number: "03",
     title: "CAPABILITY",
     subtitle: "Turning ideas into action",
     description: "Students develop the knowledge, skills and confidence to turn ideas into action across academic disciplines and real-world challenges.",
-    image: "/images/rj/rj-student-achievement.png"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   }
 ];
 
@@ -132,7 +132,7 @@ export const ACADEMIC_DIVISIONS = [
       "Daily circle reflection and expressive arts"
     ],
     environment: "Bright classrooms with child-height materials, dedicated outdoor play spaces, and cozy reading corners.",
-    image: "/images/rj/rj-students-celebration.png"
+    image: "/images/maps/rj-maps-sports-day.jpg"
   },
   {
     id: "primary",
@@ -159,7 +159,7 @@ export const ACADEMIC_DIVISIONS = [
       "Games and physical education"
     ],
     environment: "Light-filled classrooms with writeable surfaces, class mini-libraries, and immediate access to outdoor green courtyards.",
-    image: "/images/rj/rj-student-achievement.png"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     id: "middle-school",
@@ -213,7 +213,7 @@ export const ACADEMIC_DIVISIONS = [
       "Career guidance for higher studies"
     ],
     environment: "Seminar rooms, quiet study areas, science and computer laboratories, and a college and career guidance corner.",
-    image: "/images/rj/rj-stage-performance.png"
+    image: "/images/maps/rj-maps-stage-dance.jpg"
   }
 ];
 
@@ -265,7 +265,7 @@ export const CAMPUS_AREAS = [
     title: "THE LIBRARY & STUDY AREAS",
     description: "A quiet heart of the school with a library, reading areas and study zones, where students browse books and read in calm corners.",
     caption: "Library & Study Areas · R.J School",
-    image: "/images/rj/rj-student-achievement.png"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     id: "science-tech",
@@ -273,7 +273,7 @@ export const CAMPUS_AREAS = [
     title: "MAIN ACADEMIC BUILDING",
     description: "The multi-storey main building, with classrooms, science and computer laboratories, and the school office.",
     caption: "Main Academic Building & Facilities · R.J School",
-    image: "/images/rj/rj-campus-building.png"
+    image: "/images/maps/rj-maps-building-exterior.jpg"
   },
   {
     id: "arts",
@@ -281,7 +281,7 @@ export const CAMPUS_AREAS = [
     title: "STAGE & CULTURAL VENUE",
     description: "The school stage for Annual Day, music, dance and drama — where students perform for parents and the school community.",
     caption: "Cultural Performing Stage & Festivities",
-    image: "/images/rj/rj-stage-performance.png"
+    image: "/images/maps/rj-maps-stage-dance.jpg"
   },
   {
     id: "sport",
@@ -289,7 +289,7 @@ export const CAMPUS_AREAS = [
     title: "STUDENT RECREATION & COMMUNITY",
     description: "High-quality open spaces and facilities supporting vibrant school life, physical activities, and student camaraderie.",
     caption: "Student Community & School Spirit",
-    image: "/images/rj/rj-students-celebration.png"
+    image: "/images/maps/rj-maps-sports-day.jpg"
   },
   {
     id: "outdoors",
@@ -297,7 +297,7 @@ export const CAMPUS_AREAS = [
     title: "ENTRANCE & OUTDOOR SPACES",
     description: "Open courtyards, trees and gardens where students and families are welcomed each morning under our iconic entrance arch.",
     caption: "Campus Entrance & Green Environs",
-    image: "/images/rj/rj-campus-entrance-day.png"
+    image: "/images/maps/rj-maps-entrance-gate.jpg"
   }
 ];
 
@@ -312,7 +312,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Student Spirit & Physical Wellbeing",
     subcategories: "Athletics · Physical Fitness · Team Activities · Sportsmanship",
     description: "Joyful celebrations, physical vitality, and teamwork fostering healthy habits and camaraderie across the school grounds.",
-    image: "/images/rj/rj-students-celebration.png"
+    image: "/images/maps/rj-maps-sports-day.jpg"
   },
   {
     id: "arts",
@@ -320,7 +320,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Cultural & Stage Productions",
     subcategories: "Music · Dance · Drama · Annual Day Festivities",
     description: "Dedicated stage performance spaces give students avenues to showcase artistic talent, drama, musical choreography, and stage presence.",
-    image: "/images/rj/rj-stage-performance.png"
+    image: "/images/maps/rj-maps-stage-dance.jpg"
   },
   {
     id: "clubs",
@@ -328,7 +328,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Academic Recognition & Projects",
     subcategories: "Science · Reading · Debate · Creative Clubs",
     description: "Weekly student-run societies and academic forums recognising student milestones and intellectual dedication.",
-    image: "/images/rj/rj-student-achievement.png"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     id: "leadership",
@@ -352,7 +352,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Festivals & Outdoor Gatherings",
     subcategories: "Campus Walkthroughs · Special Assemblies · Celebrations",
     description: "Memorable school traditions, annual assemblies, and gatherings under our welcoming campus arch in Coimbatore.",
-    image: "/images/rj/rj-campus-entrance-day.png"
+    image: "/images/maps/rj-maps-entrance-gate.jpg"
   }
 ];
 
@@ -363,28 +363,28 @@ export const STUDENT_EVENTS = [
     title: "ANNUAL DAY & STAGE PERFORMANCE",
     category: "Cultural Performance",
     description: "An evening of student music, dance and drama on the main campus stage, performed for parents and the school community.",
-    image: "/images/rj/rj-stage-performance.png"
+    image: "/images/maps/rj-maps-stage-dance.jpg"
   },
   {
     date: "VIJAYADASHAMI",
     title: "PRE-KG ADMISSIONS OPEN",
     category: "Admissions",
     description: "Pre-KG admissions open around Vijayadashami each year — the school's traditional start for its youngest learners.",
-    image: "/images/rj/rj-students-celebration.png"
+    image: "/images/maps/rj-maps-sports-day.jpg"
   },
   {
     date: "THROUGH THE YEAR",
     title: "STUDENT TALENT COMPETITIONS",
     category: "Cultural & Academic",
     description: "Talent competitions and cultural contests where students perform, compete and are recognised with medals, trophies and prizes.",
-    image: "/images/rj/rj-student-achievement.png"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     date: "2026 – 27",
     title: "TWENTY YEARS OF R.J",
     category: "School Milestone",
     description: "Founded in 2007, R.J marked its 20th year in 2026 — two decades of schooling in Vilankurichi, Coimbatore.",
-    image: "/images/rj/rj-campus-entrance-day.png"
+    image: "/images/maps/rj-maps-entrance-gate.jpg"
   }
 ];
 
@@ -465,7 +465,7 @@ export const LEADERSHIP_TEAM = [
     degrees: "Early Childhood Specialists",
     quote: "Foundations matter. When young children feel secure and curious, their ability to learn expands exponentially.",
     bio: "Fostering literacy, inquiry, and project work across the foundational years.",
-    image: "/images/rj/rj-student-achievement.png"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     name: "Student Life & Wellbeing",
@@ -473,7 +473,7 @@ export const LEADERSHIP_TEAM = [
     degrees: "Mentorship & Pastoral Care",
     quote: "Character is forged not in theory, but in how we play, collaborate, and support one another each day.",
     bio: "Supporting student spirit, cultural celebrations, sports, and community activities.",
-    image: "/images/rj/rj-students-celebration.png"
+    image: "/images/maps/rj-maps-sports-day.jpg"
   }
 ];
 
@@ -486,7 +486,7 @@ export const EDITORIAL_NEWS = [
     category: "CULTURAL CELEBRATION",
     title: "Annual Stage Performance Lights Up R.J Campus",
     summary: "Students across grades captivated parents and faculty with an evening of music, dance, and dramatic expression on the illuminated main stage.",
-    image: "/images/rj/rj-stage-performance.png"
+    image: "/images/maps/rj-maps-stage-dance.jpg"
   },
   {
     id: "news-2",
@@ -504,7 +504,7 @@ export const EDITORIAL_NEWS = [
     category: "RECOGNITION",
     title: "Academic Recognition & Book Awards Assembly",
     summary: "Faculty and leadership recognize student dedication, scholarly achievements, and reading milestones during the term honours ceremony.",
-    image: "/images/rj/rj-student-achievement.png"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   }
 ];
 
@@ -514,14 +514,14 @@ export const STUDENT_LIFE_TABS = [
     id: "sport",
     title: "COMMUNITY",
     label: "School Spirit, Friendship & Celebrations",
-    image: "/images/rj/rj-students-celebration.png",
+    image: "/images/maps/rj-maps-sports-day.jpg",
     description: "Students celebrating milestones, building lasting camaraderie, and thriving in an encouraging school environment."
   },
   {
     id: "art",
     title: "STAGE & ARTS",
     label: "Cultural Celebrations & Stage Productions",
-    image: "/images/rj/rj-stage-performance.png",
+    image: "/images/maps/rj-maps-stage-dance.jpg",
     description: "Spectacular stage performances, musical dramas, and festive celebrations under illuminated concert lighting."
   },
   {
@@ -535,7 +535,7 @@ export const STUDENT_LIFE_TABS = [
     id: "leadership",
     title: "ACHIEVEMENT",
     label: "Merit Recognition & Academic Honors",
-    image: "/images/rj/rj-student-achievement.png",
+    image: "/images/maps/rj-maps-stage-event.jpg",
     description: "Formal book prizes, academic honors, and teacher mentorship recognizing hard work and excellence."
   },
   {
@@ -558,19 +558,19 @@ export const CAMPUS_ASYMMETRIC_GRID = [
   {
     label: "MAIN BUILDING",
     size: "small",
-    image: "/images/rj/rj-campus-building.png",
+    image: "/images/maps/rj-maps-building-exterior.jpg",
     caption: "Multi-storey campus building housing smart learning facilities and administration."
   },
   {
     label: "COURTYARD & GATE",
     size: "small",
-    image: "/images/rj/rj-school-gate.png",
+    image: "/images/maps/rj-maps-entrance-gate.jpg",
     caption: "Historic entrance gates and paved courtyards greeting students every morning."
   },
   {
     label: "CAMPUS ENTRANCE",
     size: "large",
-    image: "/images/rj/rj-campus-entrance-day.png",
+    image: "/images/maps/rj-maps-entrance-gate.jpg",
     caption: "Iconic entrance archway with lush hedges and evergreen trees in Coimbatore."
   }
 ];
