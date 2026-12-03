@@ -41,7 +41,7 @@ export default function SportsPage() {
         </div>
 
         {/* Hero Content Container */}
-        <div className="relative z-10 max-w-5xl mx-auto px-5 sm:px-8 lg:px-12 py-24 sm:py-32 text-center">
+        <div className="relative z-10 max-w-5xl mx-auto px-5 sm:px-8 lg:px-12 py-20 sm:py-32 text-center">
           {/* Badge */}
           <div className="inline-flex items-center gap-2.5 px-4 py-1.5 bg-[#FAF8F5]/10 backdrop-blur-md border border-white/15 text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] mb-6 sm:mb-8 rounded-full animate-fade-up">
             <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F] animate-pulse" />
@@ -164,7 +164,7 @@ export default function SportsPage() {
               OUR SPORTS
             </h2>
             <p className="text-sm sm:text-base text-[#131E18]/75 font-sans mt-3 leading-relaxed">
-              Eight structured athletic and competitive disciplines cultivating technical competence, mental grit, and collaborative spirit under expert mentorship.
+              Structured sports and games cultivating fitness, discipline and team spirit under our physical education teachers.
             </p>
           </ScrollReveal>
 
@@ -235,13 +235,13 @@ export default function SportsPage() {
           {/* Header */}
           <ScrollReveal className="max-w-3xl mb-12 sm:mb-16">
             <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-2">
-              03 — ATHLETIC HONORS
+              03 — R.J IN NUMBERS
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#FAF8F5] font-normal tracking-tight">
-              BEYOND THE CLASSROOM
+              R.J IN NUMBERS
             </h2>
             <p className="text-sm sm:text-base text-white/75 font-sans mt-3 leading-relaxed">
-              Competitive fixtures, inter-house traditions, and regional honors reflecting the perseverance of our student athletes and coaching faculty.
+              A few verified facts about the school, its campus and its classes.
             </p>
           </ScrollReveal>
 
@@ -285,7 +285,7 @@ export default function SportsPage() {
               OUR SPORTING FACILITIES
             </h2>
             <p className="text-sm sm:text-base text-[#131E18]/75 font-sans mt-3 leading-relaxed">
-              Purpose-built grounds, all-weather running tracks, climate-conditioned pavilions, and competition pools maintaining the highest safety and performance standards.
+              The playground, courts and indoor sports area on the Vilankurichi campus, used for daily games, physical education and school sports.
             </p>
           </ScrollReveal>
 

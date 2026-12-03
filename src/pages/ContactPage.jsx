@@ -16,7 +16,7 @@ export default function ContactPage() {
     studentName: '',
     email: '',
     phone: '',
-    grade: 'Primary (Grades 1–5)',
+    grade: 'Primary (Std I–V)',
     message: ''
   });
 
@@ -140,7 +140,7 @@ export default function ContactPage() {
                   <button
                     onClick={() => {
                       setSubmitted(false);
-                      setFormData({ parentName: '', studentName: '', email: '', phone: '', grade: 'Primary (Grades 1–5)', message: '' });
+                      setFormData({ parentName: '', studentName: '', email: '', phone: '', grade: 'Primary (Std I–V)', message: '' });
                     }}
                     className="w-full sm:w-auto px-6 py-3 min-h-[44px] bg-[#131E18] text-[#FAF8F5] text-xs uppercase tracking-[0.16em] font-semibold hover:bg-[#1A2821] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
                   >
@@ -246,7 +246,7 @@ export default function ContactPage() {
                         setFormData({ ...formData, phone: e.target.value });
                         if (errors.phone) setErrors({ ...errors, phone: null });
                       }}
-                      placeholder="+91 44 2400 0000"
+                      placeholder="+91 422 266 8806"
                       className={`w-full px-3.5 py-3 min-h-[44px] bg-white border text-base sm:text-sm text-[#131E18] focus:outline-none transition-colors ${
                         errors.phone ? 'border-red-500' : 'border-[#131E18]/20 focus:border-[#131E18]'
                       }`}
@@ -270,9 +270,10 @@ export default function ContactPage() {
                     className="w-full px-3.5 py-3 min-h-[44px] bg-white border border-[#131E18]/20 focus:border-[#131E18] focus:outline-none text-base sm:text-sm text-[#131E18]"
                   >
                     <option value="Early Years (Pre-KG – UKG · Ages 3–5)">Early Years (Pre-KG – UKG · Ages 3–5)</option>
-                    <option value="Primary (Grades 1–5)">Primary (Grades 1–5)</option>
-                    <option value="Middle School (Grades 6–8)">Middle School (Grades 6–8)</option>
-                    <option value="Secondary (Grades 9–12)">Secondary (Grades 9–12)</option>
+                    <option value="Primary (Std I–V)">Primary (Std I–V)</option>
+                    <option value="Middle School (Std VI–VIII)">Middle School (Std VI–VIII)</option>
+                    <option value="Secondary (Std IX–X)">Secondary (Std IX–X)</option>
+                    <option value="Higher Secondary (Std XI–XII)">Higher Secondary (Std XI–XII)</option>
                   </select>
                 </div>
 
@@ -352,7 +353,7 @@ export default function ContactPage() {
             </div>
 
             <div className="relative z-10 text-[11px] sm:text-xs text-white/60 font-sans">
-              30 mins from Coimbatore International Airport · Private Campus Coach Routes
+              School buses serve the campus · Vilankurichi, Coimbatore
             </div>
           </div>
         </div>

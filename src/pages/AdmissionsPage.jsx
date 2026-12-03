@@ -57,13 +57,13 @@ export default function AdmissionsPage() {
 
           <div className="space-y-2.5 sm:space-y-3 pt-5 md:pt-0 md:px-8">
             <span className="text-xs uppercase tracking-widest text-[#C59A3F] font-sans font-semibold">
-              02 · 1:12 Mentorship Ratio
+              02 · Pre-KG to Std XII
             </span>
             <h3 className="font-serif text-xl sm:text-2xl text-[#131E18] font-normal">
               Known and Supported
             </h3>
             <p className="text-sm sm:text-base text-[#131E18]/75 font-sans leading-relaxed">
-              Small class groups ensure that teachers know each child's strengths, interests, and growth areas, offering continuous encouragement and individual guidance.
+              From Pre-KG to Std XII, our teachers work closely with students, getting to know each child's strengths, interests, and growth areas, and offering continuous encouragement and individual guidance.
             </p>
           </div>
 

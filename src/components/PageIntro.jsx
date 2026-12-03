@@ -60,7 +60,7 @@ export default function PageIntro({
 
             {/* Institutional Caption Pill */}
             {imageCaption && (
-              <div className="absolute bottom-3 left-3 sm:bottom-5 sm:left-6 z-20 bg-[#131E18]/90 backdrop-blur-md px-3 py-1.5 sm:px-4 sm:py-2 border border-white/10 text-[9px] sm:text-[11px] uppercase tracking-[0.2em] text-[#FAF8F5] font-sans">
+              <div className="absolute bottom-3 left-3 right-3 sm:right-auto sm:bottom-5 sm:left-6 z-20 bg-[#131E18]/90 backdrop-blur-md px-3 py-1.5 sm:px-4 sm:py-2 border border-white/10 text-[9px] sm:text-[11px] uppercase tracking-[0.2em] text-[#FAF8F5] font-sans leading-relaxed">
                 {imageCaption}
               </div>
             )}

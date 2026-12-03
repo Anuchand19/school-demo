@@ -11,7 +11,7 @@ import { IMAGES } from '../data/images';
 export default function EventsPage() {
   usePageMeta(
     "Events & Traditions | R.J School",
-    "Discover the annual calendar of performances, symposia, athletic championships, and community traditions at R.J School."
+    "Discover the annual calendar of performances, talent competitions, Annual Day and community traditions at R.J School."
   );
 
   return (
@@ -20,7 +20,7 @@ export default function EventsPage() {
       <PageIntro
         label="SCHOOL CALENDAR & TRADITIONS"
         title="Events & Gatherings"
-        description="Throughout the academic year, our school gathers for musical concerts, scientific symposia, athletic championships, and open community dialogues."
+        description="Throughout the academic year, our school gathers for Annual Day performances, talent competitions and community events."
         imageSrc={IMAGES.stagePerformance}
         imageAlt="R.J school student stage performance"
         imageCaption={`Main Auditorium & Performance Stage · ${SCHOOL_INFO.locationBadge}`}

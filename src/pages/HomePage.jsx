@@ -47,7 +47,7 @@ export default function HomePage() {
       id: "primary",
       stage: "STAGE 02",
       title: "PRIMARY",
-      grades: "Grades 1 – 5 · Ages 6 – 10",
+      grades: "Std I – V · Ages 6 – 10",
       description: "Foundational literacy, mathematical reasoning, scientific inquiry, digital literacy, and collaborative problem-solving.",
       image: IMAGES.classroomSession,
       link: "/academics"
@@ -56,8 +56,8 @@ export default function HomePage() {
       id: "secondary",
       stage: "STAGE 03",
       title: "SECONDARY",
-      grades: "Grades 6 – 12 · Ages 11 – 18",
-      description: "Advanced subject mastery, laboratory sciences, analytical writing, independent research electives, and university preparation.",
+      grades: "Std VI – XII · Ages 11 – 18",
+      description: "Advanced subject mastery, laboratory sciences, analytical writing and Matriculation and Higher Secondary preparation under the Tamil Nadu State Board.",
       image: IMAGES.studentAchievement,
       link: "/academics"
     }
@@ -399,14 +399,14 @@ export default function HomePage() {
               <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#C59A3F] font-semibold">01 · STUDIOS</span>
               <h4 className="font-serif text-lg text-[#131E18] font-normal">Learning Studios & Library</h4>
               <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
-                Acoustically treated, light-filled rooms with modular collaborative furniture.
+                Bright, light-filled rooms with furniture arranged for group work and focused study.
               </p>
             </div>
             <div className="border-l-2 border-[#131E18]/20 pl-4 sm:pl-5 space-y-1.5">
               <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#C59A3F] font-semibold">02 · LABORATORIES</span>
               <h4 className="font-serif text-lg text-[#131E18] font-normal">Science & Technology Labs</h4>
               <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
-                Dedicated physics, chemistry, and computing facilities for empirical research.
+                Science and computer laboratories for practical learning.
               </p>
             </div>
             <div className="border-l-2 border-[#131E18]/20 pl-4 sm:pl-5 space-y-1.5">
@@ -468,14 +468,14 @@ export default function HomePage() {
                 <div className="border-l-2 border-[#C59A3F] pl-4 space-y-1">
                   <h4 className="font-serif text-xl text-[#131E18] font-normal">Athletics & Well-being</h4>
                   <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
-                    Track, football, swimming, and cooperative sports cultivating resilience, discipline, and healthy team spirit.
+                    Athletics, football and team games on the school playground, cultivating resilience, discipline, and healthy team spirit.
                   </p>
                 </div>
 
                 <div className="border-l-2 border-[#131E18]/20 pl-4 space-y-1">
                   <h4 className="font-serif text-xl text-[#131E18] font-normal">Performing Arts & Expression</h4>
                   <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
-                    Orchestral music, theatre, classical arts, and choral performance on our dedicated stage venue.
+                    Music, dance and drama performed on the school stage.
                   </p>
                 </div>
 
@@ -521,7 +521,7 @@ export default function HomePage() {
               Moments that bring our learning community together.
             </h2>
             <p className="text-base sm:text-lg text-[#131E18]/75 font-sans leading-relaxed mt-4">
-              Annual performances, academic symposiums, athletic championships, and community assemblies create a shared sense of pride and belonging for students and families.
+              Annual Day performances, talent competitions and community gatherings create a shared sense of pride and belonging for students and families.
             </p>
           </div>
 

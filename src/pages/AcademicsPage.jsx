@@ -28,7 +28,7 @@ export default function AcademicsPage() {
       />
 
       {/* Persistent Academic Navigation with Touch-Friendly Horizontal Scrolling */}
-      <section className="sticky top-[58px] sm:top-[68px] z-30 bg-[#FAF8F5]/96 backdrop-blur-md border-y border-[#131E18]/15 py-2.5 sm:py-3">
+      <section className="sticky top-[64px] sm:top-[68px] z-30 bg-[#FAF8F5]/96 backdrop-blur-md border-y border-[#131E18]/15 py-2.5 sm:py-3">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center justify-between gap-4">
             <span className="text-[10px] uppercase tracking-[0.24em] text-[#C59A3F] font-sans font-semibold shrink-0 hidden sm:inline">

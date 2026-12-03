@@ -44,10 +44,10 @@ export default function AboutPage() {
 
             <div className="lg:col-span-7 space-y-4 sm:space-y-6 text-sm sm:text-base text-[#131E18]/80 font-sans leading-relaxed">
               <p>
-                R.J was established with the belief that students learn best when they are known, challenged and encouraged to explore. Over time, that idea has grown into a vibrant school community serving students across multiple stages of learning.
+                R.J Matriculation Higher Secondary School was founded in 2007 in Vilankurichi, Coimbatore, by R. Jayalakshmi. It marked its 20th year in 2026, and today serves students from Pre-KG to Std XII as a private, recognised, co-educational school under the Tamil Nadu State Board.
               </p>
               <p>
-                Located in Coimbatore, Tamil Nadu, our campus was designed to provide a calm, intellectually stimulating environment where children feel secure taking creative and intellectual risks.
+                Located at 15, Villankurichi Road, our campus brings together multi-storey buildings, courtyards and gardens — a calm environment where children feel secure taking creative and intellectual risks.
               </p>
               <p>
                 Rather than treating education solely as preparation for examinations, our teachers guide students to develop genuine curiosity, clear communication, and the practical confidence to solve real-world problems.
@@ -289,7 +289,7 @@ export default function AboutPage() {
               </div>
               <h4 className="font-serif text-lg sm:text-xl text-[#131E18]">Curious Learners</h4>
               <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
-                Students from Pre-KG to Grade 12 who are encouraged to ask questions, explore diverse subjects, and learn through practical experience.
+                Students from Pre-KG to Std XII who are encouraged to ask questions, explore diverse subjects, and learn through practical experience.
               </p>
             </div>
 

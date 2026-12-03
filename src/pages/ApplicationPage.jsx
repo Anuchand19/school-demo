@@ -16,7 +16,7 @@ export default function ApplicationPage() {
     parentName: '',
     email: '',
     phone: '',
-    stageOfEntry: 'Primary (Grades 1–5)',
+    stageOfEntry: 'Primary (Std I–V)',
     session: '2026–2027 Session',
     notes: ''
   });
@@ -36,7 +36,7 @@ export default function ApplicationPage() {
       parentName: '',
       email: '',
       phone: '',
-      stageOfEntry: 'Primary (Grades 1–5)',
+      stageOfEntry: 'Primary (Std I–V)',
       session: '2026–2027 Session',
       notes: ''
     });
@@ -305,7 +305,7 @@ export default function ApplicationPage() {
                         required
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        placeholder="+91 422 298 0000"
+                        placeholder="+91 422 266 8806"
                         className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
@@ -327,9 +327,10 @@ export default function ApplicationPage() {
                         className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
                         <option value="Early Years (Pre-KG – UKG · Ages 3–5)">Early Years (Pre-KG – UKG · Ages 3–5)</option>
-                        <option value="Primary (Grades 1–5)">Primary (Grades 1–5)</option>
-                        <option value="Middle School (Grades 6–8)">Middle School (Grades 6–8)</option>
-                        <option value="Secondary (Grades 9–12)">Secondary (Grades 9–12)</option>
+                        <option value="Primary (Std I–V)">Primary (Std I–V)</option>
+                        <option value="Middle School (Std VI–VIII)">Middle School (Std VI–VIII)</option>
+                        <option value="Secondary (Std IX–X)">Secondary (Std IX–X)</option>
+                        <option value="Higher Secondary (Std XI–XII)">Higher Secondary (Std XI–XII)</option>
                       </select>
                     </div>
 

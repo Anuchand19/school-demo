@@ -10,7 +10,7 @@ import { IMAGES } from '../data/images';
 export default function CampusPage() {
   usePageMeta(
     "Campus | R.J",
-    `Life at R.J. Explore our classrooms, library, laboratories, arts studios, and green courtyards in Coimbatore.`
+    `Life at R.J. Explore our classrooms, library, playground, laboratories and green courtyards in Coimbatore.`
   );
 
   return (

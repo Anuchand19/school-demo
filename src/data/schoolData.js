@@ -3,27 +3,33 @@
 export const SCHOOL_CONFIG = {
   name: "R.J",
   shortName: "R.J",
+  fullName: "R.J Matriculation Higher Secondary School",
   tagline: "Excellence Through Education",
   subtagline: "An education built around curiosity, character and the confidence to explore what comes next.",
   logo: "/rj-logo.png",
   location: "Coimbatore, Tamil Nadu, India",
   locationBadge: "Coimbatore, Tamil Nadu",
-  estYear: "R.J School",
+  estYear: "2007",
   cityCountry: "Coimbatore, India",
   locationFull: "Coimbatore, Tamil Nadu, India",
-  fullAddress: "R.J Campus, Coimbatore, Tamil Nadu, India",
-  phone: "+91 422 298 0000",
-  email: "admissions@rjschool.edu.in",
-  admissionsEmail: "admissions@rjschool.edu.in",
-  website: "www.rjschool.edu.in",
-  established: "R.J School",
-  hours: "Monday – Friday 8:30 AM – 4:00 PM",
+  fullAddress: "15, Villankurichi Road, Vilankurichi, Coimbatore, Tamil Nadu 641035",
+  phone: "+91 422 266 8806",
+  phoneAlt: "+91 98422 54362",
+  email: "rjms_cbe@yahoo.com",
+  admissionsEmail: "rjms_cbe@yahoo.com",
+  website: "",
+  established: "2007",
+  board: "Tamil Nadu State Board",
+  classesOffered: "Pre-KG to Std XII",
+  management: "Private Unaided (Recognised)",
+  medium: "English",
+  hours: "Monday – Saturday 9:30 AM – 5:00 PM · Sunday Closed",
   isDemoNotice: "R.J School · Excellence Through Education",
   philosophy: "Learning should give students the confidence to ask better questions, explore their interests and contribute meaningfully to the world around them.",
   stats: [
-    { value: "1:12", label: "TEACHER / STUDENT", sub: "Individual mentorship & dialogue" },
-    { value: "40+", label: "ACTIVITIES", sub: "Sport, arts, clubs & community" },
-    { value: "K–12", label: "LEARNING STAGES", sub: "From Foundation to Secondary" }
+    { value: "2007", label: "ESTABLISHED", sub: "Private, recognised Matriculation school" },
+    { value: "Pre-KG–XII", label: "CLASSES", sub: "Pre-Primary to Std XII" },
+    { value: "State Board", label: "AFFILIATION", sub: "Tamil Nadu Board of Secondary Education" }
   ]
 };
 
@@ -110,7 +116,7 @@ export const ACADEMIC_DIVISIONS = [
     grades: "Pre-KG – UKG",
     focus: "Play, Language, Early numeracy, Social development, Creative exploration",
     description: "The early years are built around curiosity, movement, conversation and discovery.",
-    learningApproach: "Children learn through structured play, storytelling, sensory exploration and hands-on investigation. Educators foster natural curiosity and early language development in warm, welcoming studio classrooms.",
+    learningApproach: "Children learn through structured play, storytelling, sensory exploration and hands-on investigation. Educators foster natural curiosity and early language development in warm, welcoming classrooms.",
     coreSubjects: [
       "Early Literacy & Storytelling",
       "Foundational Numeracy & Patterning",
@@ -120,12 +126,12 @@ export const ACADEMIC_DIVISIONS = [
       "Physical Movement & Motor Skills"
     ],
     activities: [
-      "Botanical discovery in school gardens",
+      "Play-based discovery in the school grounds",
       "Sensory water and sand investigation",
       "Collaborative block and model building",
       "Daily circle reflection and expressive arts"
     ],
-    environment: "Sunlit ateliers with child-height natural timber materials, dedicated outdoor play spaces, and cozy reading corners.",
+    environment: "Bright classrooms with child-height materials, dedicated outdoor play spaces, and cozy reading corners.",
     image: "/images/rj/rj-students-celebration.png"
   },
   {
@@ -134,25 +140,25 @@ export const ACADEMIC_DIVISIONS = [
     navLabel: "PRIMARY",
     subtitle: "Foundational Mastery & Broad Inquiry",
     ageRange: "Ages 6 – 10",
-    grades: "Grades 1 – 5",
+    grades: "Std I – V",
     focus: "Literacy, Numeracy, Science, Languages, Arts, Physical education",
     description: "Students develop strong foundations while beginning to make connections across different areas of learning.",
     learningApproach: "Curiosity is channeled into structured inquiry. Students build solid mathematical reasoning, reading fluency, scientific inquiry habits, and expressive communication through project work and collaborative investigations.",
     coreSubjects: [
       "English Language & Literature",
+      "Tamil Language",
       "Conceptual Mathematics",
       "Inquiry Science & Nature Studies",
-      "Second Language (Tamil / Hindi / French)",
-      "Social Studies & Global Awareness",
+      "Social Studies & General Awareness",
       "Visual Arts, Music & Physical Education"
     ],
     activities: [
-      "Hands-on science experiments",
-      "Junior robotics and coding clubs",
+      "Hands-on science activities",
       "Creative writing and storytelling workshops",
-      "Track, football, and swimming coaching"
+      "Reading and library time",
+      "Games and physical education"
     ],
-    environment: "Modular, light-filled classrooms with writeable surfaces, cohort mini-libraries, and immediate access to outdoor green courtyards.",
+    environment: "Light-filled classrooms with writeable surfaces, class mini-libraries, and immediate access to outdoor green courtyards.",
     image: "/images/rj/rj-student-achievement.png"
   },
   {
@@ -161,52 +167,52 @@ export const ACADEMIC_DIVISIONS = [
     navLabel: "MIDDLE SCHOOL",
     subtitle: "Ownership, Research & Problem Solving",
     ageRange: "Ages 11 – 13",
-    grades: "Grades 6 – 8",
+    grades: "Std VI – VIII",
     focus: "Independent learning, Research, Problem solving, Collaboration, Technology, Creative expression",
     description: "Students begin taking greater ownership of their learning and exploring more complex questions.",
-    learningApproach: "Subject specialists guide students through formal laboratory sciences, deep analytical reading, historical research, and computational thinking, helping young people develop independent work habits and personal voice.",
+    learningApproach: "Subject specialists guide students through laboratory sciences, analytical reading, historical research, and computational thinking, helping young people develop independent work habits and personal voice.",
     coreSubjects: [
       "Integrated Sciences (Physics, Chemistry, Biology)",
       "Algebra, Geometry & Applied Mathematics",
-      "Literature & Analytical Writing",
-      "World History, Civics & Geography",
-      "Computer Science & Digital Making",
-      "Modern Languages & Performing Arts"
+      "English & Tamil Literature",
+      "History, Civics & Geography",
+      "Computer Science",
+      "Arts, Music & Physical Education"
     ],
     activities: [
-      "Model United Nations and debate team",
-      "Interdisciplinary innovation projects",
-      "Music ensemble and drama productions",
-      "Competitive athletics and team sports"
+      "Science and mathematics clubs",
+      "Debate and elocution",
+      "Music, dance and drama",
+      "Athletics and team games"
     ],
-    environment: "Subject-dedicated science and computer labs, design studios, collaborative study rooms, and quiet reading terraces.",
+    environment: "Science and computer laboratories, design and activity rooms, collaborative study spaces, and quiet reading areas.",
     image: "/images/rj/rj-classroom-session.png"
   },
   {
     id: "secondary",
-    title: "SECONDARY",
+    title: "SECONDARY & HIGHER SECONDARY",
     navLabel: "SECONDARY",
     subtitle: "Depth, Independence & Perspective",
     ageRange: "Ages 14 – 18",
-    grades: "Grades 9 – 12",
-    focus: "Advanced academics, Research, Career exploration, Leadership, University preparation",
-    description: "Older students develop the depth, independence and perspective needed for their next stage.",
-    learningApproach: "Collegiate-style seminars, advanced subject coursework, independent research projects, and dedicated career and university counselling prepare students to step out into the world as confident, principled contributors.",
+    grades: "Std IX – XII",
+    focus: "Matriculation & Higher Secondary, Research, Career exploration, Leadership",
+    description: "Std IX–X follow the Matriculation curriculum and Std XI–XII the Higher Secondary curriculum of the Tamil Nadu State Board.",
+    learningApproach: "Seminars, advanced subject coursework, independent study, and career guidance prepare students for the board examinations and for higher studies.",
     coreSubjects: [
       "Advanced Mathematics & Statistics",
-      "Physics, Chemistry, Biology & Environmental Studies",
-      "Economics, Business Studies & Global Perspectives",
-      "World Literature & Academic Writing",
-      "Computer Science & Systems Thinking",
-      "Fine Arts, Film Studies & Music"
+      "Physics, Chemistry, Biology",
+      "Computer Science",
+      "Commerce, Accountancy & Economics",
+      "English & Tamil Literature",
+      "Social Science & General Studies"
     ],
     activities: [
-      "Student government and peer mentorship",
-      "Community service and environmental initiatives",
-      "Independent research capstone papers",
-      "Inter-school athletic fixtures and symposia"
+      "Student council and leadership roles",
+      "Community and environmental activities",
+      "Sports and cultural events",
+      "Career guidance for higher studies"
     ],
-    environment: "Seminar conference rooms, quiet university study carrels, specialized research laboratories, and college advising center.",
+    environment: "Seminar rooms, quiet study areas, science and computer laboratories, and a college and career guidance corner.",
     image: "/images/rj/rj-stage-performance.png"
   }
 ];
@@ -249,23 +255,23 @@ export const CAMPUS_AREAS = [
     id: "classrooms",
     tag: "LEARNING SPACES",
     title: "THE CLASSROOMS",
-    description: "Bright, flexible spaces designed for discussion and focused study. Naturally lit rooms with adaptable furniture facilitate both collaborative teamwork and independent study.",
+    description: "Bright, flexible spaces designed for discussion and focused study, with adaptable furniture for both collaborative teamwork and independent study.",
     caption: "Classroom Presentation & Academic Lecture Hall · R.J School",
     image: "/images/rj/rj-classroom-session.png"
   },
   {
     id: "library",
     tag: "KNOWLEDGE HUB",
-    title: "THE LIBRARY & STUDY SUITES",
-    description: "A quiet heart of the school with curated collections and quiet study zones. Students browse physical books, access digital research tools, and read in calm reading alcoves.",
-    caption: "Academic Recognition & Scholarly Resource Centre",
+    title: "THE LIBRARY & STUDY AREAS",
+    description: "A quiet heart of the school with a library, reading areas and study zones, where students browse books and read in calm corners.",
+    caption: "Library & Study Areas · R.J School",
     image: "/images/rj/rj-student-achievement.png"
   },
   {
     id: "science-tech",
     tag: "CAMPUS ARCHITECTURE",
-    title: "MAIN ACADEMIC FACILITY",
-    description: "Multi-storey modern campus building housing scientific laboratories, smart learning studios, and state-of-the-art administrative facilities.",
+    title: "MAIN ACADEMIC BUILDING",
+    description: "The multi-storey main building, with classrooms, science and computer laboratories, and the school office.",
     caption: "Main Academic Building & Facilities · R.J School",
     image: "/images/rj/rj-campus-building.png"
   },
@@ -273,7 +279,7 @@ export const CAMPUS_AREAS = [
     id: "arts",
     tag: "CREATIVE & PERFORMING ARTS",
     title: "STAGE & CULTURAL VENUE",
-    description: "Dedicated stage venue and open amphitheatre for musical drama, annual day performances, and student cultural celebrations.",
+    description: "The school stage for Annual Day, music, dance and drama — where students perform for parents and the school community.",
     caption: "Cultural Performing Stage & Festivities",
     image: "/images/rj/rj-stage-performance.png"
   },
@@ -320,15 +326,15 @@ export const STUDENT_LIFE_DOMAINS = [
     id: "clubs",
     title: "STUDENT SOCIETIES",
     label: "Academic Recognition & Projects",
-    subcategories: "Science Circles · Book Clubs · Debate · Coding",
-    description: "Weekly student-run societies and academic forums recognizing student milestones and intellectual dedication.",
+    subcategories: "Science · Reading · Debate · Creative Clubs",
+    description: "Weekly student-run societies and academic forums recognising student milestones and intellectual dedication.",
     image: "/images/rj/rj-student-achievement.png"
   },
   {
     id: "leadership",
     title: "LEADERSHIP & FORUMS",
     label: "Student Voice & Presentations",
-    subcategories: "Student Council · Peer Mentoring · Academic Symposia",
+    subcategories: "Student Council · Peer Mentoring · Presentations",
     description: "Through collaborative seminars and lecture presentations, students build the poise and clarity to express ideas with confidence.",
     image: "/images/rj/rj-classroom-session.png"
   },
@@ -353,31 +359,31 @@ export const STUDENT_LIFE_DOMAINS = [
 // Student Life Institutional Events
 export const STUDENT_EVENTS = [
   {
-    date: "OCTOBER 2026",
-    title: "ANNUAL STAGE PERFORMANCE & MUSIC FESTIVAL",
+    date: "ANNUAL DAY",
+    title: "ANNUAL DAY & STAGE PERFORMANCE",
     category: "Cultural Performance",
-    description: "An evening of student orchestral music, choral performances, and dramatic presentations on the main campus stage.",
+    description: "An evening of student music, dance and drama on the main campus stage, performed for parents and the school community.",
     image: "/images/rj/rj-stage-performance.png"
   },
   {
-    date: "NOVEMBER 2026",
-    title: "INTER-SCHOOL SCIENCE & INNOVATION SYMPOSIUM",
-    category: "Academic Showcase",
-    description: "Student scientific investigations, robotics demonstrations, and research papers presented to faculty and academic peers.",
-    image: "/images/rj/rj-student-achievement.png"
-  },
-  {
-    date: "DECEMBER 2026",
-    title: "ANNUAL ATHLETIC MEET & HOUSE CHAMPIONSHIPS",
-    category: "Sport & Athletics",
-    description: "Track and field fixtures, team relays, and sportsmanship awards celebrating athletic dedication and house spirit.",
+    date: "VIJAYADASHAMI",
+    title: "PRE-KG ADMISSIONS OPEN",
+    category: "Admissions",
+    description: "Pre-KG admissions open around Vijayadashami each year — the school's traditional start for its youngest learners.",
     image: "/images/rj/rj-students-celebration.png"
   },
   {
-    date: "JANUARY 2027",
-    title: "COMMUNITY OPEN DAY & CAMPUS DISCOVERY",
-    category: "Admissions Event",
-    description: "Prospective families tour modern learning studios, meet senior faculty members, and explore daily life at R.J.",
+    date: "THROUGH THE YEAR",
+    title: "STUDENT TALENT COMPETITIONS",
+    category: "Cultural & Academic",
+    description: "Talent competitions and cultural contests where students perform, compete and are recognised with medals, trophies and prizes.",
+    image: "/images/rj/rj-student-achievement.png"
+  },
+  {
+    date: "2026 – 27",
+    title: "TWENTY YEARS OF R.J",
+    category: "School Milestone",
+    description: "Founded in 2007, R.J marked its 20th year in 2026 — two decades of schooling in Vilankurichi, Coimbatore.",
     image: "/images/rj/rj-campus-entrance-day.png"
   }
 ];
@@ -419,46 +425,46 @@ export const REQUIRED_DOCUMENTS_LIST = [
 export const ADMISSIONS_FAQS = [
   {
     q: "What ages do you accept?",
-    a: "We welcome students from Pre-KG through Grade 12 across our four learning divisions: Early Years, Primary, Middle School, and Secondary. This section provides answers to common questions for demonstration purposes."
+    a: "We welcome students from Pre-KG through Std XII: Early Years (Pre-KG–UKG), Primary (Std I–V), Middle School (Std VI–VIII), and Secondary & Higher Secondary (Std IX–XII)."
   },
   {
     q: "Can we visit the campus before applying?",
-    a: "Yes, we encourage campus tours and open days so families can see the school in person, observe classrooms in session, and meet our teachers."
+    a: "Yes, we encourage campus tours so families can see the school in person, observe classrooms in session, and meet our teachers."
   },
   {
     q: "What does the admissions process look like?",
-    a: "It includes an initial inquiry, campus visit, application submission and a friendly student interaction designed to understand your child's learning style."
+    a: "It includes an initial inquiry, campus visit, application submission and a friendly interaction to understand your child's learning style."
   },
   {
     q: "When should we apply?",
-    a: "Applications typically open in the autumn for the following academic year, with limited rolling admissions depending on seat availability. This section provides answers to common questions about admissions, age criteria, campus visits, and application timelines for demonstration purposes."
+    a: "Pre-KG admissions open around Vijayadashami each year. For other classes, please contact the school office on 0422 266 8806 or write to rjms_cbe@yahoo.com to check seat availability."
   }
 ];
 
 // School Community & Faculty Leadership
 export const LEADERSHIP_TEAM = [
   {
-    name: "Faculty & Staff Community",
-    role: "School Directorate & Academic Mentors",
-    degrees: "Dedicated Educators & Educational Specialists",
+    name: "Our Teaching Faculty",
+    role: "Teachers & Mentors, Pre-KG to Std XII",
+    degrees: "Experienced Educators & Subject Specialists",
     quote: "Our goal is to nurture thoughtful, capable young people who are ready to make a positive contribution to the world.",
-    bio: "The faculty and educational leadership at R.J bring together experienced educators committed to intellectual depth, character formation, and patient mentorship.",
+    bio: "The faculty at R.J bring together experienced educators committed to academic depth, character formation, and patient mentorship.",
     image: "/images/rj/rj-staff-community.png"
   },
   {
-    name: "Academic Mentors",
-    role: "Secondary & High School Faculty",
+    name: "Secondary & Higher Secondary Teachers",
+    role: "Std IX – XII Faculty",
     degrees: "Subject Specialists",
     quote: "Older students thrive when treated with intellectual respect and given real ownership of their learning.",
-    bio: "Guiding students through seminar pedagogy, research portfolios, and academic excellence.",
+    bio: "Guiding students through the Matriculation and Higher Secondary curriculum, board examination preparation, and higher studies.",
     image: "/images/rj/rj-classroom-session.png"
   },
   {
-    name: "Foundational Educators",
-    role: "Primary School Faculty",
+    name: "Primary & Early Years Teachers",
+    role: "Pre-KG – Std V Faculty",
     degrees: "Early Childhood Specialists",
     quote: "Foundations matter. When young children feel secure and curious, their ability to learn expands exponentially.",
-    bio: "Fostering literacy, inquiry, and transdisciplinary project work across the foundational years.",
+    bio: "Fostering literacy, inquiry, and project work across the foundational years.",
     image: "/images/rj/rj-student-achievement.png"
   },
   {
@@ -466,7 +472,7 @@ export const LEADERSHIP_TEAM = [
     role: "Co-Curricular & Student Support",
     degrees: "Mentorship & Pastoral Care",
     quote: "Character is forged not in theory, but in how we play, collaborate, and support one another each day.",
-    bio: "Supporting student spirit, cultural celebrations, sports coaching, and community service programs.",
+    bio: "Supporting student spirit, cultural celebrations, sports, and community activities.",
     image: "/images/rj/rj-students-celebration.png"
   }
 ];
@@ -599,113 +605,113 @@ export const SPORTS_CATEGORIES = [
     id: "football",
     name: "Football",
     tagline: "Vision, Precision & Pitch Awareness",
-    description: "Tactical understanding, stamina and cooperative passing on our regulation grass turf under licensed coaches.",
+    description: "Teamwork, stamina and ball skills on the school playground, coached by our physical education teachers.",
     image: "/images/sports/football.jpg",
-    season: "Monsoon & Winter",
-    grades: "Grades 3–12",
-    teams: "Under-14, Under-17, Senior XI"
+    season: "Through the year",
+    grades: "Std I–XII",
+    teams: "School teams"
   },
   {
     id: "cricket",
     name: "Cricket",
     tagline: "Tradition, Technique & Strategic Prowess",
-    description: "Mastery of batting technique, seam bowling, spin craft, and tactical fielding on dedicated turf wickets.",
+    description: "Batting, bowling and fielding skills, practised on the school ground with classmates and friends.",
     image: "/images/sports/cricket.jpg",
-    season: "Autumn & Spring",
-    grades: "Grades 4–12",
-    teams: "Junior XI, Colts, Varsity XI"
+    season: "Through the year",
+    grades: "Std I–XII",
+    teams: "School teams"
   },
   {
     id: "basketball",
     name: "Basketball",
     tagline: "Agility, Speed & Transition Play",
-    description: "Fast-break transitions, perimeter shooting and disciplined defense on full-size synthetic outdoor and indoor courts.",
+    description: "Shooting, passing and teamwork on the school basketball court, for boys and girls.",
     image: "/images/sports/basketball.jpg",
-    season: "Year-Round",
-    grades: "Grades 4–12",
-    teams: "Boys & Girls Squads"
+    season: "Through the year",
+    grades: "Std I–XII",
+    teams: "School teams"
   },
   {
     id: "volleyball",
     name: "Volleyball",
     tagline: "Coordination, Spiking & Defensive Grit",
-    description: "Agile court positioning, aerial spikes, and cohesive teamwork across boys and girls competitive squads.",
+    description: "Serving, spiking and court play, building coordination and teamwork across age groups.",
     image: "/images/sports/volleyball.jpg",
-    season: "Winter Term",
-    grades: "Grades 6–12",
-    teams: "Middle & Senior Teams"
+    season: "Through the year",
+    grades: "Std I–XII",
+    teams: "School teams"
   },
   {
     id: "badminton",
     name: "Badminton",
     tagline: "Reflexes, Precision & Footwork Speed",
-    description: "Lightning reflexes, footwork speed, and technical stroke play on tournament-grade wooden courts.",
+    description: "Reflexes, footwork and stroke play in the school's indoor sports area.",
     image: "/images/sports/badminton.jpg",
-    season: "Year-Round",
-    grades: "Grades 3–12",
-    teams: "Singles & Doubles Squads"
+    season: "Through the year",
+    grades: "Std I–XII",
+    teams: "School teams"
   },
   {
     id: "table-tennis",
     name: "Table Tennis",
     tagline: "Focus, Spin Dynamics & Rapid Reaction",
-    description: "Spin dynamics, hand-eye coordination, and tactical rally management in our dedicated indoor sports pavilion.",
+    description: "Spin, hand-eye coordination and rally play in the school's indoor sports area.",
     image: "/images/sports/table-tennis.jpg",
-    season: "Year-Round",
-    grades: "Grades 2–12",
-    teams: "Junior & Senior Ranks"
+    season: "Through the year",
+    grades: "Std I–XII",
+    teams: "School teams"
   },
   {
     id: "athletics",
     name: "Athletics",
     tagline: "Pace, Power & Competitive Endurance",
-    description: "Track sprints, middle distance, high jump, and relay coordination on our 400m synthetic running track.",
+    description: "Sprints, middle-distance running, jumps and relays on the school playground.",
     image: "/images/sports/athletics.jpg",
-    season: "Winter Term",
-    grades: "Grades 1–12",
-    teams: "Track & Field House Teams"
+    season: "Through the year",
+    grades: "Std I–XII",
+    teams: "School teams"
   },
   {
-    id: "swimming",
-    name: "Swimming",
-    tagline: "Fluidity, Cardiovascular Strength & Form",
-    description: "Stroke refinement, cardiovascular endurance, and competition readiness in our 25-metre heated swimming facility.",
-    image: "/images/sports/swimming.jpg",
-    season: "Spring & Summer",
-    grades: "Grades 1–12",
-    teams: "Aquatic Racing Team"
+    id: "games",
+    name: "Games & Fitness",
+    tagline: "Movement, Fitness & Play",
+    description: "Daily games, fitness and physical education on the school playground, building healthy habits for life.",
+    image: "/images/sports/athletics.jpg",
+    season: "Through the year",
+    grades: "Pre-KG–XII",
+    teams: "School teams"
   }
 ];
 
 // Sports Achievements Statistics
 export const SPORTS_ACHIEVEMENTS = [
   {
-    value: "24+",
-    number: 24,
-    suffix: "+",
-    label: "SPORTS EVENTS",
-    description: "Annual inter-house meets, invitational fixtures, and state tournaments hosted across campus."
-  },
-  {
-    value: "650+",
-    number: 650,
-    suffix: "+",
-    label: "STUDENT ATHLETES",
-    description: "Active competitors training weekly under qualified faculty coaches and sports mentors."
-  },
-  {
-    value: "18",
-    number: 18,
+    value: "2007",
+    number: 2007,
     suffix: "",
-    label: "COMPETITIVE TEAMS",
-    description: "Structured school squads across age tiers participating in district and zonal leagues."
+    label: "ESTABLISHED",
+    description: "A private, recognised Matriculation school in Vilankurichi, Coimbatore, now in its 20th year."
   },
   {
-    value: "32",
-    number: 32,
+    value: "70",
+    number: 70,
     suffix: "",
-    label: "CHAMPIONSHIPS",
-    description: "Regional trophies, individual medals, and fair-play honors earned in recent athletic seasons."
+    label: "CLASSROOMS",
+    description: "Classrooms on campus, from Pre-KG to Std XII, as reported in UDISE+ 2025–26."
+  },
+  {
+    value: "12",
+    number: 12,
+    suffix: "",
+    label: "HIGHEST CLASS",
+    description: "Std XII — classes run from Pre-Primary to Std XII under the Tamil Nadu State Board."
+  },
+  {
+    value: "20",
+    number: 20,
+    suffix: "",
+    label: "YEARS OF R.J",
+    description: "Two decades of schooling in Coimbatore — the school marked its 20th year in 2026."
   }
 ];
 
@@ -715,8 +721,8 @@ export const SPORTS_FACILITIES = [
     id: "football-ground",
     title: "Football Ground",
     category: "Outdoor Arena",
-    specs: "FIFA-Standard Grass Turf · Floodlit",
-    description: "Full-size natural grass pitch surrounded by athletic runoffs, spectator seating, and perimeter fencing, designed for school league fixtures and daily afternoon training.",
+    specs: "Outdoor Ground",
+    description: "The school playground, used for football, athletics and daily games and physical education.",
     image: "/images/sports/facility-football.jpg",
     badge: "OUTDOOR ARENA"
   },
@@ -724,8 +730,8 @@ export const SPORTS_FACILITIES = [
     id: "basketball-court",
     title: "Basketball Court",
     category: "Outdoor & Indoor Courts",
-    specs: "FIBA Regulation · Shock-Absorbent Surface",
-    description: "High-traction cushioned polyurethane courts equipped with pro-grade glass backboards, LED night lighting, and dedicated training hoops for multi-tier practices.",
+    specs: "Outdoor & Indoor Courts",
+    description: "The school basketball court, used for practice, physical education and inter-class games.",
     image: "/images/sports/facility-basketball.jpg",
     badge: "REGULATION HARDCOURT"
   },
@@ -733,8 +739,8 @@ export const SPORTS_FACILITIES = [
     id: "cricket-ground",
     title: "Cricket Ground & Nets",
     category: "Turf Oval",
-    specs: "Natural Pitch · 3 Practice Nets",
-    description: "Expansive green outfield with rolled turf center wicket, electronic scoreboard, and covered batting cages supporting video stroke analysis and bowler speed drills.",
+    specs: "Outdoor Ground",
+    description: "Space on the school ground for cricket practice and friendly matches.",
     image: "/images/sports/facility-cricket.jpg",
     badge: "TURF OVAL"
   },
@@ -742,8 +748,8 @@ export const SPORTS_FACILITIES = [
     id: "indoor-sports-hall",
     title: "Indoor Sports Pavilion",
     category: "Indoor Complex",
-    specs: "Sprung Maple Flooring · Climate Controlled",
-    description: "Multi-court indoor arena housing international-standard badminton courts, table tennis stations, gymnastics apparatus, and physical conditioning equipment.",
+    specs: "Indoor Area",
+    description: "The covered indoor sports area on campus, used for badminton, table tennis and indoor games.",
     image: "/images/sports/facility-indoor-hall.jpg",
     badge: "MULTI-SPORT COMPLEX"
   },
@@ -751,19 +757,19 @@ export const SPORTS_FACILITIES = [
     id: "athletics-track",
     title: "Athletics Track",
     category: "Track & Field",
-    specs: "400-Metre · 8-Lane Polyurethane Track",
-    description: "All-weather synthetic running surface certified for sprint events, hurdles, and long-distance meets, with dedicated long-jump pits and high-jump mats.",
+    specs: "Outdoor Ground",
+    description: "Running and athletics on the school playground, used for sports days and daily physical education.",
     image: "/images/sports/facility-track.jpg",
     badge: "ALL-WEATHER TRACK"
   },
   {
-    id: "swimming-pool",
-    title: "Swimming Pool",
-    category: "Aquatic Center",
-    specs: "25-Metre · 6 Competition Lanes",
-    description: "Heated semi-Olympic pool equipped with anti-wave lane dividers, starting blocks, electronic timing boards, and qualified full-time lifeguard surveillance.",
-    image: "/images/sports/facility-pool.jpg",
-    badge: "AQUATIC ARENA"
+    id: "playground",
+    title: "Playground & Assembly Ground",
+    category: "Outdoor Ground",
+    specs: "Outdoor Ground",
+    description: "The open playground and assembly ground at the heart of the campus, used for assemblies, games and school gatherings.",
+    image: "/images/sports/facility-football.jpg",
+    badge: "OUTDOOR GROUND"
   }
 ];
 

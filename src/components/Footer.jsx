@@ -182,6 +182,13 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Demo notice */}
+        <div className="pt-6 border-t border-white/10 text-center">
+          <p className="text-xs sm:text-sm uppercase tracking-[0.24em] text-white/50 font-sans">
+            This is a demo website
+          </p>
+        </div>
+
       </ScrollReveal>
     </footer>
   );
