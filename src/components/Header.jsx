@@ -5,7 +5,7 @@ import { Menu, X, ArrowUpRight, Calendar, Compass } from 'lucide-react';
 import { SCHOOL_INFO } from '../data/schoolData';
 import { usePreloader } from '../context/PreloaderContext';
 
-function NavItem({ link, idx, location, headerRevealed, isSettled }) {
+function NavItem({ link, idx, location, headerRevealed, isSettled, overDark }) {
   const isCurrentActive = link.path === '/'
     ? location.pathname === '/'
     : location.pathname === link.path ||
@@ -24,7 +24,9 @@ function NavItem({ link, idx, location, headerRevealed, isSettled }) {
           : `opacity 300ms ease-out ${40 + idx * 30}ms, transform 300ms ease-out ${40 + idx * 30}ms, color 200ms`
       }}
       className={`group relative text-[10px] xl:text-[11px] 2xl:text-[11.5px] tracking-[0.14em] xl:tracking-[0.18em] uppercase font-semibold font-sans py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
-        isCurrentActive ? 'text-[#131E18]' : 'text-[#131E18]/70 hover:text-[#131E18]'
+        isCurrentActive
+          ? overDark ? 'text-[#FAF8F5]' : 'text-[#131E18]'
+          : overDark ? 'text-[#FAF8F5]/70 hover:text-[#FAF8F5]' : 'text-[#131E18]/70 hover:text-[#131E18]'
       }`}
     >
       <span className="inline-block transition-transform duration-250 group-hover:-translate-y-0.5 whitespace-nowrap">
@@ -32,7 +34,7 @@ function NavItem({ link, idx, location, headerRevealed, isSettled }) {
       </span>
       {/* Active Solid Underline */}
       {isCurrentActive && (
-        <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-[#131E18] transition-all duration-200" />
+        <span className={`absolute -bottom-1 left-0 right-0 h-[2px] transition-all duration-200 ${overDark ? 'bg-[#C59A3F]' : 'bg-[#131E18]'}`} />
       )}
       {/* Hover Animated Gold Underline (Expands smoothly from left) */}
       {!isCurrentActive && (
@@ -122,6 +124,12 @@ export default function Header() {
     { name: 'Contact', path: '/contact' }
   ];
 
+  // Pages whose hero is dark: at the top the bar must switch to light text
+  // on a dark pill so it stays readable; once you scroll onto light content
+  // it flips back to the normal light bar with dark text.
+  const darkHeroPages = ['/sports'];
+  const overDarkHero = darkHeroPages.includes(location.pathname) && !scrolled;
+
   return (
     <>
       <header
@@ -130,12 +138,16 @@ export default function Header() {
         } py-2 sm:py-2.5 px-3 sm:px-6`}
       >
         <div
-          className="w-full transition-all duration-300 ease-out flex items-center justify-between max-w-7xl bg-[#FAF8F5]/96 backdrop-blur-md px-4 sm:px-7 py-2 sm:py-2.5 border border-[#131E18]/10 shadow-[0_8px_30px_rgba(19,30,24,0.06)]"
+          className={`w-full transition-all duration-300 ease-out flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 border shadow-[0_8px_30px_rgba(19,30,24,0.06)] ${
+            overDarkHero
+              ? 'bg-[#131E18]/70 backdrop-blur-md border-white/10'
+              : 'bg-[#FAF8F5]/96 backdrop-blur-md border-[#131E18]/10'
+          }`}
         >
           {/* LEFT: School Logo with Persistent Single-Element Journey Support */}
           <div className="flex items-center shrink-0">
             <BrandLogo
-              variant="dark"
+              variant={overDarkHero ? 'light' : 'dark'}
               showSubtitle={true}
               compactMobile={true}
               isHeaderLogo={true}
@@ -155,6 +167,7 @@ export default function Header() {
                 location={location}
                 headerRevealed={headerRevealed}
                 isSettled={isSettled}
+                overDark={overDarkHero}
               />
             ))}
           </nav>
@@ -170,16 +183,22 @@ export default function Header() {
           >
             <Link
               to="/admissions/visit"
-              className="text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans text-[#131E18]/80 hover:text-[#C59A3F] hover:-translate-y-0.5 transition-all duration-200 min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+              className={`text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans hover:text-[#C59A3F] hover:-translate-y-0.5 transition-all duration-200 min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+                overDarkHero ? 'text-[#FAF8F5]/85' : 'text-[#131E18]/80'
+              }`}
             >
               VISIT US
             </Link>
             <Link
               to="/admissions/apply"
-              className="group relative inline-flex items-center gap-2.5 text-[11px] tracking-[0.2em] uppercase font-bold font-sans text-[#FAF8F5] bg-[#131E18] hover:bg-[#1A2821] hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] px-5 py-2.5 min-h-[44px] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+              className={`group relative inline-flex items-center gap-2.5 text-[11px] tracking-[0.2em] uppercase font-bold font-sans hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] px-5 py-2.5 min-h-[44px] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+                overDarkHero
+                  ? 'text-[#131E18] bg-[#C59A3F] hover:bg-[#D4A84D]'
+                  : 'text-[#FAF8F5] bg-[#131E18] hover:bg-[#1A2821]'
+              }`}
             >
               <span>APPLY</span>
-              <ArrowUpRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
+              <ArrowUpRight className={`w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-0.5 ${overDarkHero ? 'text-[#131E18]' : 'text-[#C59A3F]'}`} />
             </Link>
           </div>
 
@@ -187,7 +206,11 @@ export default function Header() {
           <div className="flex items-center lg:hidden">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border border-[#131E18]/20 bg-[#FAF8F5]/85 backdrop-blur-sm text-[#131E18] hover:border-[#131E18] hover:bg-[#F5F2EA] transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border backdrop-blur-sm transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+                overDarkHero
+                  ? 'border-white/25 bg-white/10 text-[#FAF8F5] hover:border-[#C59A3F] hover:bg-white/15'
+                  : 'border-[#131E18]/20 bg-[#FAF8F5]/85 text-[#131E18] hover:border-[#131E18] hover:bg-[#F5F2EA]'
+              }`}
               aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-navigation-menu"
@@ -199,7 +222,7 @@ export default function Header() {
                 {mobileMenuOpen ? (
                   <X className="w-4 h-4 text-[#C59A3F]" />
                 ) : (
-                  <Menu className="w-4 h-4 text-[#131E18]" />
+                  <Menu className={`w-4 h-4 ${overDarkHero ? 'text-[#FAF8F5]' : 'text-[#131E18]'}`} />
                 )}
               </div>
             </button>
