@@ -77,7 +77,7 @@ export default function UnifiedImage({
         className={`relative z-10 w-full h-full object-cover filter brightness-[0.98] ${
           interactive ? 'img-unified' : ''
         } ${imgClassName}`}
-        style={{ imageRendering: 'crisp-edges' }}
+        style={{ imageRendering: 'auto' }}
       />
 
       {/* Optional Gradient Overlay (Seamless on hover & reverse) */}

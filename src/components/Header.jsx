@@ -127,16 +127,10 @@ export default function Header() {
       <header
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ease-out flex justify-center ${
           hidden ? '-translate-y-full' : 'translate-y-0'
-        } ${
-          scrolled ? 'py-2 sm:py-2.5 px-3 sm:px-6' : 'py-3.5 sm:py-5 lg:py-6 px-3 sm:px-8 lg:px-12'
-        }`}
+        } py-2 sm:py-2.5 px-3 sm:px-6`}
       >
         <div
-          className={`w-full transition-all duration-300 ease-out flex items-center justify-between ${
-            scrolled
-              ? 'max-w-7xl bg-[#FAF8F5]/96 backdrop-blur-md px-4 sm:px-7 py-2 sm:py-2.5 border border-[#131E18]/10 shadow-[0_8px_30px_rgba(19,30,24,0.06)]'
-              : 'max-w-7xl px-2 sm:px-0 py-0 bg-transparent'
-          }`}
+          className="w-full transition-all duration-300 ease-out flex items-center justify-between max-w-7xl bg-[#FAF8F5]/96 backdrop-blur-md px-4 sm:px-7 py-2 sm:py-2.5 border border-[#131E18]/10 shadow-[0_8px_30px_rgba(19,30,24,0.06)]"
         >
           {/* LEFT: School Logo with Persistent Single-Element Journey Support */}
           <div className="flex items-center shrink-0">

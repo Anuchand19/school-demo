@@ -178,7 +178,7 @@ export default function AcademicsPage() {
                   src={division.image}
                   alt={division.title}
                   className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] transition-opacity duration-500"
-                  style={{ imageRendering: 'crisp-edges' }}
+                  style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />
               </div>

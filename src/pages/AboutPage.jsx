@@ -66,7 +66,7 @@ export default function AboutPage() {
               src={IMAGES.aboutCampusArch}
               alt="R.J school main entrance gate and campus exterior"
               className="relative z-10 max-h-[460px] w-auto max-w-full object-contain filter brightness-[0.98]"
-              style={{ imageRendering: 'crisp-edges' }}
+              style={{ imageRendering: 'auto' }}
               loading="lazy"
             />
             <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-sans text-white/90 border border-white/10">
@@ -185,7 +185,7 @@ export default function AboutPage() {
                   src={LEADERSHIP_TEAM[0].image}
                   alt={LEADERSHIP_TEAM[0].name}
                   className="w-full h-full object-contain filter brightness-[0.98]"
-                  style={{ imageRendering: 'crisp-edges' }}
+                  style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />
               </div>
@@ -219,7 +219,7 @@ export default function AboutPage() {
                     src={leader.image}
                     alt={leader.name}
                     className="w-full h-full object-contain filter grayscale hover:grayscale-0 transition-all duration-500"
-                    style={{ imageRendering: 'crisp-edges' }}
+                    style={{ imageRendering: 'auto' }}
                     loading="lazy"
                   />
                 </div>
@@ -267,7 +267,7 @@ export default function AboutPage() {
                   src={IMAGES.aboutFounders}
                   alt="R.J school faculty and staff community"
                   className="w-full h-full object-contain filter brightness-[0.98]"
-                  style={{ imageRendering: 'crisp-edges' }}
+                  style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />
               </div>
@@ -283,7 +283,7 @@ export default function AboutPage() {
                   src={IMAGES.academicsSeminar}
                   alt="R.J classroom session and learners"
                   className="w-full h-full object-contain filter brightness-[0.98]"
-                  style={{ imageRendering: 'crisp-edges' }}
+                  style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />
               </div>
@@ -299,7 +299,7 @@ export default function AboutPage() {
                   src={IMAGES.admissionsWalk}
                   alt="R.J school campus entrance with arch and green hedge"
                   className="w-full h-full object-contain filter brightness-[0.98]"
-                  style={{ imageRendering: 'crisp-edges' }}
+                  style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />
               </div>

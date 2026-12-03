@@ -32,7 +32,7 @@ export default function SportsPage() {
             src={IMAGES.sportsHero}
             alt="R.J athletes on the running track"
             className="w-full h-full object-cover filter brightness-[0.42] contrast-[1.05] animate-hero-cinematic"
-            style={{ imageRendering: 'crisp-edges' }}
+            style={{ imageRendering: 'auto' }}
             loading="eager"
           />
           {/* Subtle Directional Vignette Gradient */}
@@ -182,7 +182,7 @@ export default function SportsPage() {
                     src={sport.image}
                     alt={`${sport.name} program at ${SCHOOL_INFO.name}`}
                     className="w-full h-full object-cover img-unified filter brightness-[0.96]"
-                    style={{ imageRendering: 'crisp-edges' }}
+                    style={{ imageRendering: 'auto' }}
                     loading="lazy"
                   />
                   <div className="img-unified-overlay" />
@@ -303,7 +303,7 @@ export default function SportsPage() {
                     src={facility.image}
                     alt={`${facility.title} at ${SCHOOL_INFO.name}`}
                     className="w-full h-full object-cover img-unified filter brightness-[0.97]"
-                    style={{ imageRendering: 'crisp-edges' }}
+                    style={{ imageRendering: 'auto' }}
                     loading="lazy"
                   />
                   <div className="img-unified-overlay" />
@@ -352,7 +352,7 @@ export default function SportsPage() {
             src={IMAGES.sportsCta}
             alt="R.J athletic stadium"
             className="w-full h-full object-cover filter brightness-[0.38] contrast-[1.05] animate-hero-cinematic"
-            style={{ imageRendering: 'crisp-edges' }}
+            style={{ imageRendering: 'auto' }}
             loading="lazy"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#131E18] via-[#131E18]/50 to-[#131E18]/70" />

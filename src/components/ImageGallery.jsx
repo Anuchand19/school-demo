@@ -126,7 +126,7 @@ export default function ImageGallery({
                     alt={item.alt}
                     className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] img-unified"
                     style={{
-                      imageRendering: 'crisp-edges'
+                      imageRendering: 'auto'
                     }}
                     loading="lazy"
                   />
@@ -212,7 +212,7 @@ export default function ImageGallery({
                 alt={images[activeIdx].alt}
                 className="max-h-[72vh] max-w-full object-contain shadow-2xl transition-all duration-300"
                 style={{
-                  imageRendering: 'crisp-edges'
+                  imageRendering: 'auto'
                 }}
               />
             </div>

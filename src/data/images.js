@@ -27,7 +27,7 @@ export const IMAGES = {
   
   // About Page Photography
   aboutHero: "/images/maps/rj-maps-building-exterior.jpg",
-  aboutCampusArch: "/images/rj/rj-school-gate.png",
+  aboutCampusArch: "/images/maps/rj-maps-entrance-gate.jpg",
   aboutFounders: "/images/rj/rj-staff-community.png",
   
   // Academics Page
@@ -47,12 +47,12 @@ export const IMAGES = {
   admissionsWalk: "/images/maps/rj-maps-entrance-gate.jpg",
 
   // Student Life Page
-  studentLifeHero: "/images/rj/rj-students-celebration.png",
+  studentLifeHero: "/images/maps/rj-maps-sports-day.jpg",
   studentLifeOrchestra: "/images/rj/rj-stage-performance.png",
   studentLifeRobotics: "/images/rj/rj-student-achievement.png",
 
   // Contact Page
-  contactHero: "/images/rj/rj-school-gate.png",
+  contactHero: "/images/maps/rj-maps-entrance-gate.jpg",
 
   // Dedicated Sports Page Assets — real R.J campus / playground photos from Google Maps
   sportsHero: "/images/maps/rj-maps-pavilion-playground.jpg",
@@ -62,9 +62,9 @@ export const IMAGES = {
   // Verified Uploaded Asset Registry (High-Definition PNGs)
   heroCampusBuilding: "/images/rj/rj-hero-campus.png",
   entranceDay: "/images/rj/rj-campus-entrance-day.png",
-  schoolGate: "/images/rj/rj-school-gate.png",
+  schoolGate: "/images/maps/rj-maps-entrance-gate.jpg",
   campusBuilding: "/images/rj/rj-campus-building.png",
-  studentsCelebration: "/images/rj/rj-students-celebration.png",
+  studentsCelebration: "/images/maps/rj-maps-sports-day.jpg",
   staffCommunity: "/images/rj/rj-staff-community.png",
   stagePerformance: "/images/rj/rj-stage-performance.png",
   studentAchievement: "/images/rj/rj-student-achievement.png",

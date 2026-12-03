@@ -66,7 +66,7 @@ export default function CampusPage() {
                       src={section.image}
                       alt={section.title}
                       className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] img-unified"
-                      style={{ imageRendering: 'crisp-edges' }}
+                      style={{ imageRendering: 'auto' }}
                       loading="lazy"
                     />
                     <div className="img-unified-overlay" />

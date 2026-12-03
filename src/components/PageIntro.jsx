@@ -49,7 +49,7 @@ export default function PageIntro({
               alt={imageAlt || title}
               className="relative z-10 max-h-[360px] sm:max-h-[480px] lg:max-h-[540px] w-auto max-w-full object-contain mx-auto transition-transform duration-500 img-interactive"
               style={{
-                imageRendering: 'crisp-edges',
+                imageRendering: 'auto',
                 WebkitFontSmoothing: 'antialiased'
               }}
               loading="eager"

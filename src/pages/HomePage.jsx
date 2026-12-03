@@ -371,7 +371,7 @@ export default function HomePage() {
           {/* Section 14: One Large, Prominent School-Building Photograph */}
           <div className="relative aspect-[16/9] sm:aspect-[21/9] overflow-hidden bg-[#131E18] shadow-xl border border-[#131E18]/10 group">
             <img
-              src="/images/rj/rj-campus-entrance-day.png"
+              src="/images/maps/rj-maps-building-exterior.jpg"
               alt="R.J School Campus Entrance and Architectural Welcome Pavilion"
               className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
               loading="lazy"

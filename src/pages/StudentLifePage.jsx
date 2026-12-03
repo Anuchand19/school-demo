@@ -67,7 +67,7 @@ export default function StudentLifePage() {
                         src={domain.image}
                         alt={domain.title}
                         className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] img-unified"
-                        style={{ imageRendering: 'crisp-edges' }}
+                        style={{ imageRendering: 'auto' }}
                         loading="lazy"
                       />
                       <div className="img-unified-overlay" />
@@ -207,7 +207,7 @@ export default function StudentLifePage() {
                     src={story.image}
                     alt={story.title}
                     className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] img-interactive"
-                    style={{ imageRendering: 'crisp-edges' }}
+                    style={{ imageRendering: 'auto' }}
                     loading="lazy"
                   />
                   <div className="absolute bottom-3 right-3 z-20 bg-[#131E18]/85 backdrop-blur-md text-[#FAF8F5] text-[10px] tracking-wider uppercase px-2.5 py-1 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 pointer-events-none hidden sm:block">
