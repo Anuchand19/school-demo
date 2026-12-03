@@ -69,16 +69,9 @@ export default function Header() {
       // Determine whether scrolled past top threshold
       setScrolled(currentScrollY > 30);
 
-      // Directional hide-on-scroll / show-on-scroll
-      if (currentScrollY <= 40) {
-        setHidden(false);
-      } else if (currentScrollY > lastScrollY.current && currentScrollY > 150) {
-        // Scrolling down -> smoothly hide
-        setHidden(true);
-      } else if (currentScrollY < lastScrollY.current) {
-        // Scrolling up -> smoothly reveal
-        setHidden(false);
-      }
+      // The bar never hides on scroll: it stays visible and only changes
+      // colour (dark over the dark hero, light over light content).
+      setHidden(false);
 
       lastScrollY.current = currentScrollY;
     };
