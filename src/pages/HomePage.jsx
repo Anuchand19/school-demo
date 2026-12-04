@@ -609,9 +609,9 @@ export default function HomePage() {
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-            
+
             {/* Left Narrative */}
-            <div className="lg:col-span-6 space-y-6">
+            <div className="lg:col-span-8 space-y-6">
               <div className="flex items-center gap-3">
                 <span className="w-5 h-[1.5px] bg-[#C59A3F]" />
                 <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
@@ -637,21 +637,6 @@ export default function HomePage() {
                   <span>SCHEDULE A VISIT</span>
                   <ArrowUpRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
                 </Link>
-              </div>
-            </div>
-
-            {/* Right Welcome Pavilion Visual */}
-            <div className="lg:col-span-6">
-              <div className="relative aspect-[16/11] overflow-hidden group">
-                <img
-                  src={IMAGES.schoolGate}
-                  alt="R.J school campus entrance gate and welcome archway"
-                  className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
-                  loading="lazy"
-                />
-                <div className="absolute bottom-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C59A3F]">
-                  R.J CAMPUS · WELCOME PAVILION
-                </div>
               </div>
             </div>
 

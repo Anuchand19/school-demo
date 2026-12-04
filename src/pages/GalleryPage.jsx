@@ -93,6 +93,52 @@ export default function GalleryPage() {
         </div>
       </section>
 
+      {/* Instagram Reels — from the school's official Instagram */}
+      <section id="reels" className="py-16 sm:py-24 bg-[#F5F2EA] border-t border-[#131E18]/10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+          <div className="max-w-2xl mb-10 sm:mb-14">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+              REELS FROM R.J
+            </span>
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
+              Life at R.J, in reels
+            </h2>
+            <p className="text-sm sm:text-base text-[#131E18]/70 font-sans mt-2 sm:mt-3 leading-relaxed">
+              The school's latest reels — Chrysalis, sports day, Onam, Vijayadashami and admissions — playing right here, from its official Instagram.{' '}
+              <a href="https://instagram.com/rjmhss07" target="_blank" rel="noreferrer" className="text-[#C59A3F] font-semibold hover:underline underline-offset-4">
+                Follow @rjmhss07 on Instagram →
+              </a>
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            {[
+              { code: 'Df1xateMX0E', title: 'Chrysalis 2026' },
+              { code: 'DewSnIWMORA', title: 'Vijayadashami Celebration 2026' },
+              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27' },
+              { code: 'Ddniwoas9Ow', title: '20th Year Annual Sports Day — Day 1' },
+              { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2' },
+              { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026' },
+            ].map((reel) => (
+              <div key={reel.code} className="max-w-[340px] w-full mx-auto">
+                <div className="relative aspect-[9/16] w-full overflow-hidden border border-[#131E18]/10 bg-[#131E18]">
+                  <iframe
+                    title={`${reel.title} — R.J School Instagram reel`}
+                    src={`https://www.instagram.com/reel/${reel.code}/embed/`}
+                    className="absolute inset-0 w-full h-full border-0"
+                    loading="lazy"
+                    scrolling="no"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  />
+                </div>
+                <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans mt-3 text-center">{reel.title}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Logical User Journey Next Step */}
       <section className="py-16 sm:py-24 bg-[#F5F2EA] text-center border-t border-[#131E18]/10">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5">
