@@ -113,19 +113,21 @@ export default function GalleryPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
-              { code: 'Df1xateMX0E', title: 'Chrysalis 2026' },
-              { code: 'DewSnIWMORA', title: 'Vijayadashami Celebration 2026' },
-              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27', aspect: 'aspect-[9/18]' },
-              { code: 'Ddniwoas9Ow', title: '20th Year Annual Sports Day — Day 1' },
-              { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2' },
-              { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026' },
+              { code: 'Df1xateMX0E', title: 'Chrysalis 2026', aspect: 'aspect-video' },
+              { code: 'DewSnIWMORA', title: 'Vijayadashami Celebration 2026', aspect: 'aspect-video' },
+              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27', aspect: 'aspect-[9/16]' },
+              { code: 'Ddniwoas9Ow', title: '20th Year Annual Sports Day — Day 1', aspect: 'aspect-video' },
+              { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2', aspect: 'aspect-video' },
+              { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026', aspect: 'aspect-video' },
             ].map((reel) => (
               <div key={reel.code} className="max-w-[340px] w-full mx-auto">
-                <div className={`relative ${reel.aspect || 'aspect-[9/16]'} w-full overflow-hidden border border-[#131E18]/10 bg-[#131E18]`}>
+                {/* Cropped embed: only the video itself shows, like a reel — the embed's profile header and like/comment footer are clipped away */}
+                <div className={`relative ${reel.aspect} w-full overflow-hidden border border-[#131E18]/10 bg-black`}>
                   <iframe
                     title={`${reel.title} — R.J School Instagram reel`}
                     src={`https://www.instagram.com/reel/${reel.code}/embed/`}
-                    className="absolute inset-0 w-full h-full border-0"
+                    className="absolute left-0 w-full border-0"
+                    style={{ top: -54, height: 900 }}
                     loading="lazy"
                     scrolling="no"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -133,6 +135,11 @@ export default function GalleryPage() {
                   />
                 </div>
                 <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans mt-3 text-center">{reel.title}</p>
+                <p className="text-center mt-1">
+                  <a href={`https://www.instagram.com/reel/${reel.code}/`} target="_blank" rel="noreferrer" className="text-[11px] font-sans font-semibold tracking-[0.14em] uppercase text-[#C59A3F] hover:underline underline-offset-4">
+                    Watch on Instagram →
+                  </a>
+                </p>
               </div>
             ))}
           </div>
