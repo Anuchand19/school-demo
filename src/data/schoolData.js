@@ -87,7 +87,7 @@ export const PILLARS = [
     title: "CURIOSITY",
     subtitle: "Inquiry without boundaries",
     description: "Questions are the beginning of meaningful learning. Students are encouraged to investigate, experiment and look beyond the obvious.",
-    image: "/images/maps/rj-maps-classroom.jpg"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     number: "02",
@@ -132,7 +132,7 @@ export const ACADEMIC_DIVISIONS = [
       "Daily circle reflection and expressive arts"
     ],
     environment: "Bright classrooms with child-height materials, dedicated outdoor play spaces, and cozy reading corners.",
-    image: "/images/maps/rj-maps-classroom.jpg"
+    image: "/images/maps/rj-maps-playground-aerial.png"
   },
   {
     id: "primary",
@@ -256,8 +256,8 @@ export const CAMPUS_AREAS = [
     tag: "LEARNING SPACES",
     title: "THE CLASSROOMS",
     description: "Bright, flexible spaces designed for discussion and focused study, with adaptable furniture for both collaborative teamwork and independent study.",
-    caption: "Classroom · R.J School",
-    image: "/images/maps/rj-maps-classroom.jpg"
+    caption: "Learning in Action · R.J School",
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     id: "library",
@@ -265,7 +265,7 @@ export const CAMPUS_AREAS = [
     title: "THE LIBRARY & STUDY AREAS",
     description: "A quiet heart of the school with a library, reading areas and study zones, where students browse books and read in calm corners.",
     caption: "Library & Study Areas · R.J School",
-    image: "/images/maps/rj-maps-classroom.jpg"
+    image: "/images/maps/rj-maps-building-exterior.jpg"
   },
   {
     id: "science-tech",
@@ -486,7 +486,7 @@ export const LEADERSHIP_TEAM = [
     degrees: "Subject Specialists",
     quote: "Older students thrive when treated with intellectual respect and given real ownership of their learning.",
     bio: "Guiding students through the Matriculation and Higher Secondary curriculum, board examination preparation, and higher studies.",
-    image: "/images/maps/rj-maps-classroom.jpg"
+    image: "/images/maps/rj-maps-sports-day.jpg"
   },
   {
     name: "Primary & Early Years Teachers",
@@ -524,7 +524,7 @@ export const EDITORIAL_NEWS = [
     category: "PRESENTATIONS",
     title: "Classroom Learning & Seminar Presentations",
     summary: "Inside our classrooms, where learners engage in lively dialogue, presentations, and collaborative academic discovery.",
-    image: "/images/maps/rj-maps-classroom.jpg"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     id: "news-3",
@@ -557,7 +557,7 @@ export const STUDENT_LIFE_TABS = [
     id: "clubs",
     title: "LEARNING SESSIONS",
     label: "Lectures, Seminars & Presentations",
-    image: "/images/maps/rj-maps-classroom.jpg",
+    image: "/images/maps/rj-maps-stage-event.jpg",
     description: "Interactive learning and collaborative academic seminars in our classrooms."
   },
   {
@@ -581,7 +581,7 @@ export const CAMPUS_ASYMMETRIC_GRID = [
   {
     label: "LEARNING STUDIOS",
     size: "large",
-    image: "/images/maps/rj-maps-classroom.jpg",
+    image: "/images/maps/rj-maps-stage-dance.jpg",
     caption: "Academic classrooms supporting interactive presentations and collaborative inquiry."
   },
   {
@@ -705,7 +705,7 @@ export const SPORTS_CATEGORIES = [
     name: "Games & Fitness",
     tagline: "Movement, Fitness & Play",
     description: "Daily games, fitness and physical education on the school playground, building healthy habits for life.",
-    image: "/images/sports/athletics.jpg",
+    image: "/images/maps/rj-maps-sports-day.jpg",
     season: "Through the year",
     grades: "Pre-KG–XII",
     teams: "School teams"
@@ -797,7 +797,7 @@ export const SPORTS_FACILITIES = [
     category: "Outdoor Ground",
     specs: "Outdoor Ground",
     description: "The open playground and assembly ground at the heart of the campus, used for assemblies, games and school gatherings.",
-    image: "/images/sports/facility-football.jpg",
+    image: "/images/maps/rj-maps-playground-aerial.png",
     badge: "OUTDOOR GROUND"
   }
 ];

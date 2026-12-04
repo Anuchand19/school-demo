@@ -23,12 +23,12 @@ export default function AcademicsPage() {
         title="Academics at R.J"
         description="Our curriculum encourages students to think critically, explore ideas across disciplines and apply what they learn to real situations."
         imageSrc={IMAGES.academicsHero}
-        imageAlt="R.J classroom session and academic presentation"
-        imageCaption="Classroom · R.J School"
+        imageAlt="R.J main academic building"
+        imageCaption="Main Academic Campus · R.J School"
       />
 
       {/* Persistent Academic Navigation with Touch-Friendly Horizontal Scrolling */}
-      <section className="sticky top-[64px] sm:top-[68px] z-30 bg-[#FAF8F5]/96 backdrop-blur-md border-y border-[#131E18]/15 py-2.5 sm:py-3">
+      <section className="sticky top-[72px] sm:top-[84px] z-30 bg-[#FAF8F5]/96 backdrop-blur-md border-y border-[#131E18]/15 py-2.5 sm:py-3">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center justify-between gap-4">
             <span className="text-[10px] uppercase tracking-[0.24em] text-[#C59A3F] font-sans font-semibold shrink-0 hidden sm:inline">
@@ -64,7 +64,7 @@ export default function AcademicsPage() {
 
       {/* Detailed Selected Division Breakdown */}
       <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
-        <div className="space-y-8 sm:space-y-12">
+        <div key={division.id} className="space-y-8 sm:space-y-12 animate-page-enter">
           
           {/* Header Overview */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start lg:items-end border-b border-[#131E18]/10 pb-6 sm:pb-8">
@@ -153,13 +153,13 @@ export default function AcademicsPage() {
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
                 <Link
                   to="/admissions/visit"
-                  className="px-6 py-3.5 min-h-[44px] bg-[#131E18] text-[#FAF8F5] text-xs uppercase tracking-[0.16em] font-semibold hover:bg-[#1A2821] transition-colors flex items-center justify-center shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                  className="btn-primary"
                 >
                   Book Classroom Visit
                 </Link>
                 <Link
                   to="/admissions/apply"
-                  className="px-6 py-3.5 min-h-[44px] border border-[#131E18]/25 text-[#131E18] text-xs uppercase tracking-[0.16em] font-semibold hover:border-[#131E18] hover:bg-[#F5F2EA] transition-colors flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                  className="btn-secondary"
                 >
                   Apply for {division.title}
                 </Link>
@@ -170,17 +170,12 @@ export default function AcademicsPage() {
             <div className="lg:col-span-6 space-y-3 sm:space-y-4 pt-2 sm:pt-0">
               <div className="relative aspect-[16/10] sm:aspect-[16/11] overflow-hidden flex items-center justify-center">
                 <img
-                  key={division.id}
                   src={division.image}
                   alt={division.title}
-                  className="absolute inset-0 w-full h-full object-cover filter brightness-[0.98] transition-opacity duration-500"
-                  style={{ imageRendering: 'auto' }}
+                  className="absolute inset-0 w-full h-full object-cover"
                   loading="lazy"
                 />
               </div>
-              <p className="text-[11px] text-[#131E18]/50 font-sans tracking-wide">
-                * Demonstration photography representing learning spaces at R.J.
-              </p>
             </div>
 
           </div>

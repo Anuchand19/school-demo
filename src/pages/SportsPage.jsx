@@ -118,7 +118,7 @@ export default function SportsPage() {
               {/* 6 Virtues Grid */}
               <ScrollReveal delay={100} className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 pt-2 border-t border-[#131E18]/10">
                 {SPORTS_PROGRAM_DATA.introduction.values.map((v, idx) => (
-                  <div key={idx} className="p-3.5 bg-[#F5F2EA] border border-[#131E18]/10 rounded-lg space-y-1">
+                  <div key={idx} className="p-3.5 bg-[#F5F2EA] border border-[#131E18]/10 rounded-none space-y-1">
                     <div className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F]" />
                       <h4 className="font-sans font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#131E18]">
@@ -173,7 +173,7 @@ export default function SportsPage() {
               <ScrollReveal
                 key={sport.id}
                 delay={idx * 40}
-                className="group card-sports bg-[#FAF8F5] overflow-hidden flex flex-col justify-between cursor-pointer"
+                className="group card-sports bg-[#FAF8F5] overflow-hidden flex flex-col justify-between"
               >
                 {/* Image Wrap with Unified Hover Zoom */}
                 <div className="img-unified-wrap aspect-[4/3] bg-[#131E18]">
@@ -250,7 +250,7 @@ export default function SportsPage() {
               <ScrollReveal
                 key={idx}
                 delay={idx * 60}
-                className="space-y-2 p-5 sm:p-6 bg-white/[0.04] border border-white/10 rounded-xl backdrop-blur-sm card-sports"
+                className="space-y-2 p-5 sm:p-6 bg-white/[0.04] border border-white/10 rounded-none backdrop-blur-sm card-sports"
               >
                 <div className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#C59A3F] font-normal tracking-tight flex items-baseline">
                   <AnimatedCounter end={item.number} suffix={item.suffix} />
@@ -294,7 +294,7 @@ export default function SportsPage() {
               <ScrollReveal
                 key={facility.id}
                 delay={idx * 50}
-                className="group card-sports bg-[#F5F2EA] overflow-hidden flex flex-col justify-between cursor-pointer"
+                className="group card-sports bg-[#F5F2EA] overflow-hidden flex flex-col justify-between"
               >
                 {/* Facility Image with Unified Zoom */}
                 <div className="img-unified-wrap aspect-[16/10] bg-[#131E18]">
@@ -344,7 +344,7 @@ export default function SportsPage() {
           "FIND YOUR GAME. BUILD YOUR TEAM."
           Large visual CTA with slow background movement
           ================================================== */}
-      <section className="relative py-20 sm:py-28 lg:py-36 overflow-hidden bg-[#131E18] text-[#FAF8F5] text-center">
+      <section className="relative py-16 sm:py-24 lg:py-32 overflow-hidden bg-[#131E18] text-[#FAF8F5] text-center">
         {/* Background Sports Image with Subtle Cinematic Zoom */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <img

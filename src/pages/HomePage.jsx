@@ -40,7 +40,7 @@ export default function HomePage() {
       title: "EARLY YEARS",
       grades: "Pre-KG – UKG · Ages 3 – 5",
       description: "Curiosity, movement, conversation and discovery through structured play, storytelling and hands-on investigation.",
-      image: "/images/maps/rj-maps-classroom.jpg",
+      image: "/images/maps/rj-maps-playground-aerial.png",
       link: "/academics"
     },
     {
@@ -195,7 +195,7 @@ export default function HomePage() {
       {/* =========================================================================
           02 — INTRODUCTION (Who R.J is — Ethos & Foundational Pillars)
           ========================================================================= */}
-      <section className="py-20 sm:py-28 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -282,7 +282,7 @@ export default function HomePage() {
       {/* =========================================================================
           03 — ACADEMICS (How students learn — 3 Clear Curricular Stages, Section 13)
           ========================================================================= */}
-      <section className="py-20 sm:py-28 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -317,13 +317,13 @@ export default function HomePage() {
                       className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                       loading="lazy"
                     />
-                    <div className="absolute top-3 left-3 bg-[#131E18]/85 backdrop-blur-md px-2.5 py-1 text-[9px] uppercase tracking-[0.2em] font-sans font-semibold text-[#C59A3F]">
+                    <div className="caption-pill absolute top-3 left-3 bg-[#131E18]/85 backdrop-blur-md text-[#C59A3F]">
                       {stage.stage}
                     </div>
                   </div>
 
                   <div className="space-y-2">
-                    <h3 className="font-serif text-2xl text-[#131E18] font-normal">
+                    <h3 className="font-serif text-xl lg:text-2xl text-[#131E18] font-normal leading-snug">
                       {stage.title}
                     </h3>
                     <div className="text-[11px] uppercase tracking-[0.16em] text-[#C59A3F] font-sans font-semibold">
@@ -361,7 +361,7 @@ export default function HomePage() {
       {/* =========================================================================
           04 — CAMPUS (Where students learn — Visually calm, hero image, Section 14)
           ========================================================================= */}
-      <section className="py-20 sm:py-28 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -436,7 +436,7 @@ export default function HomePage() {
       {/* =========================================================================
           05 — STUDENT LIFE (How students experience school, Section 12)
           ========================================================================= */}
-      <section className="py-20 sm:py-28 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -518,7 +518,7 @@ export default function HomePage() {
       {/* =========================================================================
           06 — EVENTS & COMMUNITY (How students connect and participate, Section 15)
           ========================================================================= */}
-      <section className="py-20 sm:py-28 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -608,7 +608,7 @@ export default function HomePage() {
       {/* =========================================================================
           07 — ADMISSIONS CTA (Section 16: Clear, spacious, two distinct actions)
           ========================================================================= */}
-      <section className="py-20 sm:py-28 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10 relative overflow-hidden">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10 relative overflow-hidden">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">

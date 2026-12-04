@@ -10,7 +10,7 @@ export default function EditorialMaskReveal({
   delay = 0,
   duration = 800,
   className = '',
-  maskColor = '#FAF8F5'
+  maskColor = 'var(--mask-bg)'
 }) {
   const containerRef = useRef(null);
   const [isRevealed, setIsRevealed] = useState(false);

@@ -52,7 +52,7 @@ export default function GalleryPage() {
       />
 
       {/* School Videos — from the official R.J YouTube channel */}
-      <section id="videos" className="py-16 sm:py-24 bg-[#FAF8F5] border-t border-[#131E18]/10">
+      <section id="videos" className="py-16 sm:py-24 bg-[#FAF8F5]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="max-w-2xl mb-10 sm:mb-14">
             <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
@@ -114,7 +114,7 @@ export default function GalleryPage() {
       </section>
 
       {/* Instagram Reels — from the school's official Instagram */}
-      <section id="reels" className="py-16 sm:py-24 bg-[#F5F2EA] border-t border-[#131E18]/10">
+      <section id="reels" className="py-16 sm:py-24 bg-[#F5F2EA]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="max-w-2xl mb-10 sm:mb-14">
             <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
@@ -163,7 +163,7 @@ export default function GalleryPage() {
       </section>
 
       {/* Logical User Journey Next Step */}
-      <section className="py-16 sm:py-24 bg-[#F5F2EA] text-center border-t border-[#131E18]/10">
+      <section className="py-16 sm:py-24 bg-[#F5F2EA] text-center">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block">
             VISIT OUR CAMPUS

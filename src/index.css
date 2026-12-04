@@ -27,11 +27,13 @@
     background-color: #FAF8F5;
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
+    color-scheme: light;
   }
 
   html.dark {
     color: #F2EFE8;
     background-color: #101713;
+    color-scheme: dark;
   }
 
   body {
@@ -48,6 +50,10 @@
     text-wrap: pretty;
   }
 }
+
+/* Mask colour for editorial reveals: cream in light theme, dark in dark theme */
+:root { --mask-bg: #FAF8F5; }
+html.dark { --mask-bg: #101713; }
 
 /* Refined Keyframes for Editorial Reveal & Motion Language */
 @keyframes editorialFadeUp {
@@ -146,6 +152,38 @@
   animation: pageFadeSlide 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+/* Simple fade-in (used by the gallery lightbox) */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade-in {
+  animation: fadeIn 200ms ease-out forwards;
+}
+
+/* Button arrow: nudges forward on hover of its parent button/link */
+.btn-arrow {
+  transition: transform 250ms ease;
+}
+.btn-primary:hover .btn-arrow,
+.btn-secondary:hover .btn-arrow,
+.group:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+/* One shared caption pill (badges on photos, event labels) */
+.caption-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  border-radius: 2px;
+}
+
 .animate-shake {
   animation: shakeRestrained 0.35s ease-in-out;
 }
@@ -232,6 +270,14 @@
   }
 }
 
+/* Cinematic hero zoom runs on desktop only — continuous GPU animation on
+   large images costs battery and can drop frames on mobile scrolling */
+@media (max-width: 1023px) {
+  .animate-hero-cinematic {
+    animation: none;
+  }
+}
+
 .animate-hero-cinematic {
   animation: heroCinematicZoom 18s cubic-bezier(0.25, 1, 0.5, 1) infinite alternate;
   will-change: transform;
@@ -249,8 +295,8 @@
 
 .card-interactive:hover,
 .card-sports:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 16px 36px -8px rgba(19, 30, 24, 0.12);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -8px rgba(19, 30, 24, 0.08);
 }
 
 .card-interactive:active,
@@ -284,14 +330,14 @@
   inset: 0;
   pointer-events: none;
   background: linear-gradient(to top, rgba(19, 30, 24, 0.85) 0%, rgba(19, 30, 24, 0.35) 45%, rgba(19, 30, 24, 0.05) 100%);
-  opacity: 0.65;
+  opacity: 0.35;
   transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity;
 }
 
 .group:hover .img-unified-overlay,
 .card-sports:hover .img-unified-overlay {
-  opacity: 0.90;
+  opacity: 0.65;
 }
 
 /* Unified Card Text Motion on Hover (Subtle rise, smooth fall) */
@@ -349,6 +395,7 @@
   .animate-scroll-bob,
   .animate-draw-line,
   .animate-page-enter,
+  .animate-fade-in,
   .animate-hero-cinematic,
   .animate-shake {
     opacity: 1 !important;
@@ -491,6 +538,19 @@
 .dark footer .text-white\/40 { color: rgba(255, 255, 255, 0.65); }
 .dark footer .text-white\/50 { color: rgba(255, 255, 255, 0.75); }
 .dark footer .text-white\/60 { color: rgba(255, 255, 255, 0.8); }
+
+/* Events date pill: the dark ink pill vanishes against the dark card — lift it with a gold edge */
+.dark .event-date-pill { background-color: #24332B; border: 1px solid rgba(197, 154, 63, 0.45); }
+
+/* Contact map: dim the bright embed in dark mode so it stops clashing with the page */
+.dark .contact-map iframe { filter: brightness(0.85) contrast(0.95); }
+
+/* Form error reds in dark mode */
+.dark .text-red-600 { color: #f87171; }
+.dark .border-red-500 { border-color: #ef4444; }
+
+/* Preloader watermark stays a faint ghost in dark mode too */
+.dark .preloader-watermark { color: rgba(242, 239, 232, 0.05); }
 .dark .bg-white\/50 { background-color: color-mix(in oklab, #1C2922 55%, transparent); }
 .dark .bg-white\/70 { background-color: color-mix(in oklab, #1C2922 75%, transparent); }
 .dark .hover\:bg-white:hover { background-color: #1C2922; }

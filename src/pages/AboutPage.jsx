@@ -25,7 +25,7 @@ export default function AboutPage() {
         description="At R.J, academic development, creative exploration, character and personal growth come together in one cohesive learning experience."
         imageSrc={IMAGES.aboutHero}
         imageAlt={`${SCHOOL_INFO.name} Campus and Community`}
-        imageCaption="Main Academic Campus · Coimbatore, Tamil Nadu"
+        imageCaption="Covered Pavilion & Playground · Coimbatore, Tamil Nadu"
       />
 
       {/* 01 OUR STORY: Large Image + Story */}
@@ -60,20 +60,19 @@ export default function AboutPage() {
           <div className="mt-10 sm:mt-16 relative max-w-4xl mx-auto overflow-hidden aspect-[16/9]">
             <img
               src={IMAGES.aboutCampusArch}
-              alt="R.J school main entrance gate and campus exterior"
-              className="absolute inset-0 w-full h-full object-cover filter brightness-[0.98]"
-              style={{ imageRendering: 'auto' }}
+              alt="R.J school playground and campus grounds from above"
+              className="absolute inset-0 w-full h-full object-cover"
               loading="lazy"
             />
-            <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-sans text-white/90 border border-white/10">
-              Campus Entrance Gate & Welcome Grounds
+            <div className="caption-pill absolute bottom-3 left-3 sm:bottom-4 sm:left-4 z-20 bg-[#131E18]/85 backdrop-blur-md text-white/90 border border-white/10">
+              School Grounds & Gardens
             </div>
           </div>
         </div>
       </section>
 
       {/* 02 OUR PHILOSOPHY: Large Editorial Statement */}
-      <section className="py-16 sm:py-24 lg:py-36 bg-[#F5F2EA] border-b border-[#131E18]/10 text-center">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10 text-center">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 space-y-6 sm:space-y-8">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-[#C59A3F] block">
             02 — OUR PHILOSOPHY
@@ -132,7 +131,7 @@ export default function AboutPage() {
             </div>
 
             {/* Dynamic Value Explanation Panel */}
-            <div className="lg:col-span-7 bg-[#F5F2EA] p-6 sm:p-10 lg:p-12 border border-[#131E18]/10 space-y-4 sm:space-y-6">
+            <div key={activeValue.id} className="lg:col-span-7 bg-[#F5F2EA] p-6 sm:p-10 lg:p-12 border border-[#131E18]/10 space-y-4 sm:space-y-6 animate-page-enter">
               <div className="flex items-center justify-between border-b border-[#131E18]/10 pb-3 sm:pb-4">
                 <span className="text-[11px] sm:text-xs uppercase tracking-[0.2em] text-[#C59A3F] font-semibold font-sans">
                   VALUE {activeValue.short} · {activeValue.name.toUpperCase()}
@@ -263,7 +262,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 05 OUR COMMUNITY */}
+      {/* 06 OUR COMMUNITY */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           

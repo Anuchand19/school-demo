@@ -81,7 +81,7 @@ export default function UnifiedImage({
 
       {/* Optional Editorial Badge */}
       {badge && (
-        <div className="absolute top-3 left-3 sm:top-4 sm:left-4 z-30 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-sans font-semibold text-white/90 border border-white/10 rounded-sm">
+        <div className="caption-pill absolute top-3 left-3 sm:top-4 sm:left-4 z-30 bg-[#131E18]/85 backdrop-blur-md text-white/90 border border-white/10">
           {badge}
         </div>
       )}

@@ -155,7 +155,7 @@ export default function ApplicationPage() {
 
           {/* RIGHT COLUMN: The Application Form or Confirmation Screen */}
           <ScrollReveal className="lg:col-span-7" delay={80}>
-            <div className="bg-white border border-[#131E18]/15 shadow-xl relative overflow-hidden">
+            <div className="bg-white border border-[#131E18]/15 shadow-sm relative overflow-hidden">
               {/* Gold Top Accent Line */}
               <div className="h-1.5 w-full bg-[#131E18] flex">
                 <div className="h-full w-1/3 bg-[#C59A3F]" />
@@ -209,13 +209,13 @@ export default function ApplicationPage() {
                   <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
                     <Link
                       to="/admissions"
-                      className="btn-interactive w-full sm:w-auto px-7 py-3 min-h-[44px] bg-[#131E18] text-[#FAF8F5] text-xs uppercase tracking-[0.16em] font-semibold hover:bg-[#1A2821] transition-colors flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                      className="btn-primary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
                     >
                       Return to Admissions
                     </Link>
                     <button
                       onClick={handleReset}
-                      className="btn-interactive w-full sm:w-auto px-6 py-3 min-h-[44px] border border-[#131E18]/25 text-[#131E18] text-xs uppercase tracking-[0.16em] font-semibold hover:bg-[#FAF8F5] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                      className="btn-secondary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
                     >
                       Submit Another Application
                     </button>

@@ -27,8 +27,8 @@ export default function AdmissionsPage() {
         title="Admissions at R.J"
         description="We welcome families who share our belief in a curious, balanced and thoughtful education. Learn about our admissions process and how to apply."
         imageSrc={IMAGES.admissionsHero}
-        imageAlt="R.J school campus entrance with arch and green hedge"
-        imageCaption="Campus Entrance & Welcome Gate · Coimbatore, Tamil Nadu"
+        imageAlt="R.J students performing on stage"
+        imageCaption="Student Life & Celebration · Coimbatore, Tamil Nadu"
       />
 
       {/* Why Families Choose R.J */}
@@ -176,11 +176,16 @@ export default function AdmissionsPage() {
                   </span>
                 </button>
 
-                {isOpen && (
-                  <div className="px-4 pb-4 sm:px-6 sm:pb-6 pt-1 text-xs sm:text-sm text-[#131E18]/75 font-sans leading-relaxed border-t border-[#131E18]/10">
-                    {faq.a}
+                <div
+                  className="grid transition-all duration-300 ease-out"
+                  style={{ gridTemplateRows: isOpen ? '1fr' : '0fr' }}
+                >
+                  <div className="overflow-hidden">
+                    <div className="px-4 pb-4 sm:px-6 sm:pb-6 pt-1 text-xs sm:text-sm text-[#131E18]/75 font-sans leading-relaxed border-t border-[#131E18]/10">
+                      {faq.a}
+                    </div>
                   </div>
-                )}
+                </div>
               </div>
             );
           })}

@@ -14,7 +14,6 @@ export const MAPS_IMAGES = {
   entranceGate: "/images/maps/rj-maps-entrance-gate.jpg",
   pavilionPlayground: "/images/maps/rj-maps-pavilion-playground.jpg",
   playgroundAerial: "/images/maps/rj-maps-playground-aerial.png",
-  classroom: "/images/maps/rj-maps-classroom.jpg",
   stageEvent: "/images/maps/rj-maps-stage-event.jpg",
   stageDance: "/images/maps/rj-maps-stage-dance.jpg",
   sportsDay: "/images/maps/rj-maps-sports-day.jpg"
@@ -26,29 +25,29 @@ export const IMAGES = {
   heroBuilding: "/images/maps/rj-maps-building-exterior.jpg",
   heroCampus: "/images/maps/rj-maps-building-exterior.jpg",
 
-  // Featured Story: Inside the classroom / Academic Session
-  featuredStory: "/images/maps/rj-maps-classroom.jpg",
+  // Featured Story: students presenting on stage / school life in action
+  featuredStory: "/images/maps/rj-maps-stage-event.jpg",
 
   // About Page Photography
-  aboutHero: "/images/maps/rj-maps-building-exterior.jpg",
-  aboutCampusArch: "/images/maps/rj-maps-entrance-gate.jpg",
-  aboutFounders: "/images/maps/rj-maps-pavilion-playground.jpg",
+  aboutHero: "/images/maps/rj-maps-pavilion-playground.jpg",
+  aboutCampusArch: "/images/maps/rj-maps-playground-aerial.png",
+  aboutFounders: "/images/maps/rj-maps-sports-day.jpg",
 
   // Academics Page
-  academicsHero: "/images/maps/rj-maps-classroom.jpg",
-  academicsLab: "/images/maps/rj-maps-classroom.jpg",
-  academicsSeminar: "/images/maps/rj-maps-classroom.jpg",
+  academicsHero: "/images/maps/rj-maps-building-exterior.jpg",
+  academicsLab: "/images/maps/rj-maps-stage-event.jpg",
+  academicsSeminar: "/images/maps/rj-maps-pavilion-playground.jpg",
 
   // Campus Page
   campusHero: "/images/maps/rj-maps-entrance-gate.jpg",
-  campusAerial: "/images/maps/rj-maps-pavilion-playground.jpg",
+  campusAerial: "/images/maps/rj-maps-playground-aerial.png",
   campusLibrary: "/images/maps/rj-maps-building-exterior.jpg",
   campusStudio: "/images/maps/rj-maps-stage-dance.jpg",
   campusSports: "/images/maps/rj-maps-pavilion-playground.jpg",
 
   // Admissions Page
-  admissionsHero: "/images/maps/rj-maps-entrance-gate.jpg",
-  admissionsWalk: "/images/maps/rj-maps-entrance-gate.jpg",
+  admissionsHero: "/images/maps/rj-maps-stage-event.jpg",
+  admissionsWalk: "/images/maps/rj-maps-sports-day.jpg",
 
   // Student Life Page
   studentLifeHero: "/images/maps/rj-maps-sports-day.jpg",
@@ -56,7 +55,7 @@ export const IMAGES = {
   studentLifeRobotics: "/images/maps/rj-maps-stage-event.jpg",
 
   // Contact Page
-  contactHero: "/images/maps/rj-maps-entrance-gate.jpg",
+  contactHero: "/images/maps/rj-maps-playground-aerial.png",
 
   // Dedicated Sports Page Assets — real R.J campus / playground photos from Google Maps
   sportsHero: "/images/maps/rj-maps-pavilion-playground.jpg",
@@ -72,7 +71,7 @@ export const IMAGES = {
   staffCommunity: "/images/maps/rj-maps-pavilion-playground.jpg",
   stagePerformance: "/images/maps/rj-maps-stage-dance.jpg",
   studentAchievement: "/images/maps/rj-maps-stage-event.jpg",
-  classroomSession: "/images/maps/rj-maps-classroom.jpg",
+  classroomSession: "/images/maps/rj-maps-stage-event.jpg",
   illuminatedEntrance: "/images/maps/rj-maps-entrance-gate.jpg",
   eveningCampus: "/images/maps/rj-maps-building-exterior.jpg"
 };
@@ -102,7 +101,7 @@ export const SPORTS_FACILITY_IMAGES = {
   swimmingPool: "/images/sports/facility-pool.jpg"
 };
 
-// Real photographs of R.J School from its Google Maps listing — 8 unique photos,
+// Real photographs of R.J School from its Google Maps listing — 7 unique photos,
 // each used once, with precise aspect ratios and descriptions:
 export const RJ_GALLERY_IMAGES = [
   {

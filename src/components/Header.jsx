@@ -21,8 +21,8 @@ function NavItem({ link, idx, location, headerRevealed, isSettled, overDark, kee
         opacity: headerRevealed ? 1 : 0,
         transform: headerRevealed ? 'translate3d(0, 0, 0)' : 'translate3d(0, -6px, 0)',
         transition: isSettled
-          ? 'color 700ms cubic-bezier(0.22,1,0.36,1)'
-          : `opacity 300ms ease-out ${40 + idx * 30}ms, transform 300ms ease-out ${40 + idx * 30}ms, color 700ms cubic-bezier(0.22,1,0.36,1)`
+          ? 'color 300ms cubic-bezier(0.22,1,0.36,1)'
+          : `opacity 300ms ease-out ${40 + idx * 30}ms, transform 300ms ease-out ${40 + idx * 30}ms, color 300ms cubic-bezier(0.22,1,0.36,1)`
       }}
       className={`group relative text-[10px] xl:text-[11px] 2xl:text-[11.5px] tracking-[0.14em] xl:tracking-[0.18em] uppercase font-semibold font-sans py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${keepDark ? 'header-keep-dark' : ''} ${
         isCurrentActive
@@ -48,11 +48,10 @@ function NavItem({ link, idx, location, headerRevealed, isSettled, overDark, kee
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [scrollY, setScrollY] = useState(0);
-  const [hidden, setHidden] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const lastScrollY = useRef(0);
   const location = useLocation();
   const mobileMenuRef = useRef(null);
+  const scrollRaf = useRef(0);
 
   let preloaderData = null;
   try {
@@ -64,25 +63,45 @@ export default function Header() {
   const headerRevealed = preloaderData?.headerRevealed ?? true;
   const isSettled = preloaderData?.isSettled ?? true;
 
+  // Track the theme: the toggle flips a `dark` class on <html>.
+  const [isDark, setIsDark] = useState(() =>
+    typeof document !== 'undefined' && document.documentElement.classList.contains('dark')
+  );
   useEffect(() => {
+    const el = document.documentElement;
+    const sync = () => setIsDark(el.classList.contains('dark'));
+    sync();
+    const observer = new MutationObserver(sync);
+    observer.observe(el, { attributes: true, attributeFilter: ['class'] });
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    // One state update per animation frame, so scrolling never re-renders
+    // the whole header on every scroll tick.
     const handleScroll = () => {
-      const currentScrollY = window.scrollY;
+      if (scrollRaf.current) return;
+      scrollRaf.current = requestAnimationFrame(() => {
+        scrollRaf.current = 0;
+        const currentScrollY = window.scrollY;
 
-      // Determine whether scrolled past top threshold (colours flip once
-      // the wash is mostly faded in, so the change never snaps and the
-      // text never passes through a low-contrast mid-grey stage)
-      setScrolled(currentScrollY > 100);
-      setScrollY(currentScrollY);
+        // Determine whether scrolled past top threshold (colours flip once
+        // the wash is mostly faded in, so the change never snaps and the
+        // text never passes through a low-contrast mid-grey stage)
+        setScrolled(currentScrollY > 100);
+        setScrollY(currentScrollY);
 
-      // The bar never hides on scroll: it stays visible and only changes
-      // colour (dark over the dark hero, light over light content).
-      setHidden(false);
-
-      lastScrollY.current = currentScrollY;
+        // The bar never hides on scroll: it stays visible and only changes
+        // colour (dark over the dark hero, light over light content).
+      });
     };
 
+    handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      if (scrollRaf.current) cancelAnimationFrame(scrollRaf.current);
+    };
   }, []);
 
   // Close mobile menu on route change
@@ -123,13 +142,18 @@ export default function Header() {
   ];
 
   // Pages whose hero is dark: at the top the bar must switch to light text
-  // on a dark pill so it stays readable; once you scroll onto light content
-  // it flips back to the normal light bar with dark text.
+  // so it stays readable; once you scroll onto light content it flips back
+  // to the normal light bar with dark text.
   const darkHeroPages = ['/sports'];
   const overDarkHero = darkHeroPages.includes(location.pathname) && !scrolled;
+  // In dark mode every non-home hero is dark at the top (page heroes dim
+  // under the dark theme), so the nav goes light there too. The home hero
+  // photo stays bright, so it keeps dark text.
+  const darkTop = isDark && !scrolled && location.pathname !== '/';
+  const overDark = overDarkHero || darkTop;
   // At the top of any other page the header sits over a bright photo/cream,
-  // so in dark mode its text must stay dark to remain readable there.
-  const atTopBright = !scrolled && !darkHeroPages.includes(location.pathname);
+  // so in LIGHT mode its text must stay dark to remain readable there.
+  const atTopBright = !scrolled && !darkHeroPages.includes(location.pathname) && !isDark;
   // The wash fades in gradually with scroll (0 at the top, full at 140px)
   // instead of snapping on at a threshold.
   const washOpacity = Math.min(scrollY / 140, 1);
@@ -137,23 +161,22 @@ export default function Header() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] flex justify-center ${
-          hidden ? '-translate-y-full' : 'translate-y-0'
-        } py-2 sm:py-2.5 px-3 sm:px-6`}
+        className="fixed top-0 left-0 right-0 z-40 transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] flex justify-center translate-y-0 py-2 sm:py-2.5 px-3 sm:px-6"
       >
+        {/* Scroll wash: full-width, fades in with scroll — the bar blends with
+            the page edge to edge and never reads as a floating pill */}
+        <div
+          aria-hidden
+          className="absolute inset-0 bg-[#FAF8F5]/85 backdrop-blur-md pointer-events-none"
+          style={{ opacity: washOpacity }}
+        />
         <div
           className="relative w-full transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 border-0 shadow-none bg-transparent"
         >
-          {/* Scroll wash: fades in with scroll position, never snaps on */}
-          <div
-            aria-hidden
-            className="absolute inset-0 bg-[#FAF8F5]/85 backdrop-blur-md pointer-events-none"
-            style={{ opacity: washOpacity }}
-          />
           {/* LEFT: School Logo with Persistent Single-Element Journey Support */}
           <div className={`relative flex items-center shrink-0 ${atTopBright ? 'header-keep-dark' : ''}`}>
             <BrandLogo
-              variant={overDarkHero ? 'light' : 'dark'}
+              variant={overDark ? 'light' : 'dark'}
               showSubtitle={true}
               compactMobile={true}
               isHeaderLogo={true}
@@ -173,7 +196,7 @@ export default function Header() {
                 location={location}
                 headerRevealed={headerRevealed}
                 isSettled={isSettled}
-                overDark={overDarkHero}
+                overDark={overDark}
                 keepDark={atTopBright}
               />
             ))}
@@ -188,11 +211,11 @@ export default function Header() {
               transition: isSettled ? 'none' : 'opacity 320ms ease-out 320ms, transform 320ms ease-out 320ms'
             }}
           >
-            <ThemeToggle overDark={overDarkHero} keepDark={atTopBright} />
+            <ThemeToggle overDark={overDark} keepDark={atTopBright} />
             <Link
               to="/admissions/visit"
               className={`text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans hover:text-[#C59A3F] hover:-translate-y-0.5 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
-                overDarkHero ? 'text-[#FAF8F5]/85' : 'text-[#131E18]/80'
+                overDark ? 'text-[#FAF8F5]/85' : 'text-[#131E18]/80'
               } ${atTopBright ? 'header-keep-dark' : ''}`}
             >
               VISIT US
@@ -200,23 +223,23 @@ export default function Header() {
             <Link
               to="/admissions/apply"
               className={`group relative inline-flex items-center gap-2.5 text-[11px] tracking-[0.2em] uppercase font-bold font-sans hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] px-5 py-2.5 min-h-[44px] transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] shadow-sm hover:shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
-                overDarkHero
+                overDark
                   ? 'text-[#131E18] bg-[#C59A3F] hover:bg-[#D4A84D]'
                   : 'text-[#FAF8F5] bg-[#131E18] hover:bg-[#1A2821]'
               }`}
             >
               <span>APPLY</span>
-              <ArrowUpRight className={`w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-0.5 ${overDarkHero ? 'text-[#131E18]' : 'text-[#C59A3F]'}`} />
+              <ArrowUpRight className={`w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-0.5 ${overDark ? 'text-[#131E18]' : 'text-[#C59A3F]'}`} />
             </Link>
           </div>
 
           {/* MOBILE: Theme Toggle + Refined Menu Button */}
           <div className="relative flex items-center gap-1 lg:hidden">
-            <ThemeToggle overDark={overDarkHero} keepDark={atTopBright} />
+            <ThemeToggle overDark={overDark} keepDark={atTopBright} />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${atTopBright ? 'header-keep-dark' : ''} ${
-                overDarkHero
+                overDark
                   ? 'border-white/30 text-[#FAF8F5] hover:border-[#C59A3F]'
                   : 'border-[#131E18]/20 text-[#131E18] hover:border-[#131E18]'
               }`}
@@ -231,7 +254,7 @@ export default function Header() {
                 {mobileMenuOpen ? (
                   <X className="w-4 h-4 text-[#C59A3F]" />
                 ) : (
-                  <Menu className={`w-4 h-4 ${overDarkHero ? 'text-[#FAF8F5]' : 'text-[#131E18]'}`} />
+                  <Menu className={`w-4 h-4 ${overDark ? 'text-[#FAF8F5]' : 'text-[#131E18]'}`} />
                 )}
               </div>
             </button>

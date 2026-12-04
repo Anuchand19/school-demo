@@ -47,7 +47,7 @@ export default function EventsPage() {
               <ScrollReveal
                 key={idx}
                 delay={idx * 50}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center bg-[#F5F2EA] border border-[#131E18]/10 rounded-xl overflow-hidden p-6 sm:p-8 lg:p-10 card-sports"
+                className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center bg-[#F5F2EA] border border-[#131E18]/10 rounded-none overflow-hidden p-6 sm:p-8 lg:p-10 card-sports"
               >
                 {/* Visual */}
                 <div className={`lg:col-span-6 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}>
@@ -58,14 +58,13 @@ export default function EventsPage() {
                     badge={event.category}
                     interactive={true}
                     overlay={true}
-                    className="rounded-lg"
                   />
                 </div>
 
                 {/* Details */}
                 <div className={`lg:col-span-6 space-y-4 ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}>
                   <div className="flex items-center gap-3">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#131E18] text-[#FAF8F5] text-[10px] uppercase tracking-wider font-semibold font-sans rounded-sm">
+                    <span className="event-date-pill caption-pill gap-1.5 bg-[#131E18] text-[#FAF8F5] rounded-sm">
                       <Calendar className="w-3 h-3 text-[#C59A3F]" />
                       {event.date}
                     </span>

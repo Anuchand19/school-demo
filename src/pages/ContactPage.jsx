@@ -66,8 +66,8 @@ export default function ContactPage() {
         title="We welcome dialogue, questions, and personal visits."
         description={`Our campus is located at ${SCHOOL_INFO.fullAddress}. Connect directly with our admissions team and school administration.`}
         imageSrc={IMAGES.contactHero}
-        imageAlt="R.J school main entrance gate and administration reception"
-        imageCaption={`Campus Entrance & Visitors Reception · ${SCHOOL_INFO.locationBadge}`}
+        imageAlt="R.J school playground from above"
+        imageCaption={`School Playground & Campus Grounds · ${SCHOOL_INFO.locationBadge}`}
       />
 
       {/* Main Grid: Details + Polished Enquiry Form */}
@@ -142,7 +142,7 @@ export default function ContactPage() {
                       setSubmitted(false);
                       setFormData({ parentName: '', studentName: '', email: '', phone: '', grade: 'Primary (Std I–V)', message: '' });
                     }}
-                    className="w-full sm:w-auto px-6 py-3 min-h-[44px] bg-[#131E18] text-[#FAF8F5] text-xs uppercase tracking-[0.16em] font-semibold hover:bg-[#1A2821] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                    className="btn-primary w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
                   >
                     Submit Another Enquiry
                   </button>
@@ -333,7 +333,7 @@ export default function ContactPage() {
             </h2>
           </div>
 
-          <div className="relative w-full h-72 sm:h-96 border border-[#131E18]/20 overflow-hidden shadow-xl">
+          <div className="contact-map relative w-full h-72 sm:h-96 border border-[#131E18]/20 overflow-hidden shadow-sm">
             <iframe
               title="R.J Matriculation Higher Secondary School on Google Maps"
               src="https://www.google.com/maps?q=R.J+Matriculation+Higher+Secondary+School,+Villankurichi+Road,+Coimbatore+641035&output=embed"

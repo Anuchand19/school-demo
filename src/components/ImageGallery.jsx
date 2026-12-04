@@ -67,7 +67,7 @@ export default function ImageGallery({
     }
   };
 
-  // Dynamic column spans for balanced rhythm with 11 photographs
+  // Dynamic column spans for balanced rhythm with 7 photographs
   const getColSpan = (idx) => {
     if (idx === 0) return 'lg:col-span-7';
     if (idx === 1) return 'lg:col-span-5';
@@ -172,7 +172,7 @@ export default function ImageGallery({
               <span className="text-xs uppercase tracking-[0.24em] font-sans text-[#C59A3F] font-semibold">
                 R.J OFFICIAL GALLERY
               </span>
-              <span className="text-white/40 text-xs">•</span>
+              <span className="text-white/40 text-xs hidden sm:inline">•</span>
               <span className="text-xs tracking-widest text-white/70 font-sans">
                 {String(activeIdx + 1).padStart(2, '0')} / {String(images.length).padStart(2, '0')}
               </span>
@@ -206,7 +206,7 @@ export default function ImageGallery({
               <img
                 src={images[activeIdx].src}
                 alt={images[activeIdx].alt}
-                className="max-h-[72vh] max-w-full object-contain shadow-2xl transition-all duration-300"
+                className="max-h-[72vh] max-w-full object-contain shadow-xl transition-all duration-300"
                 style={{
                   imageRendering: 'auto'
                 }}

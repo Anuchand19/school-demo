@@ -7,8 +7,8 @@ import rjLogo from '../assets/rj-logo.png';
 
 export default function Footer() {
   return (
-    <footer className="bg-[#131E18] text-[#FAF8F5] pt-16 sm:pt-24 lg:pt-32 pb-12 sm:pb-16 border-t border-[#131E18]">
-      <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-12 sm:space-y-16 lg:space-y-24" delay={40}>
+    <footer className="bg-[#131E18] text-[#FAF8F5] pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 border-t border-[#131E18]">
+      <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-10 sm:space-y-14 lg:space-y-16" delay={40}>
         
         {/* Top Tier: Monumental Typography & Crest Statement */}
         <div className="space-y-6 pb-10 sm:pb-16 border-b border-white/10">
@@ -115,7 +115,7 @@ export default function Footer() {
               </p>
               <p className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#C59A3F] shrink-0" />
-                <a href={`mailto:${SCHOOL_INFO.email}`} className="hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
+                <a href={`mailto:${SCHOOL_INFO.email}`} className="hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] break-all min-w-0">
                   {SCHOOL_INFO.email}
                 </a>
               </p>
@@ -166,6 +166,7 @@ export default function Footer() {
             <div className="p-3 bg-white/5 border border-white/10 text-[11px] text-white/60 leading-relaxed font-sans">
               <span className="text-[#C59A3F] block font-semibold mb-1">{SCHOOL_INFO.name}</span>
               {SCHOOL_INFO.tagline}
+              <span className="block mt-1 text-white/45">Est. 2007 · Vilankurichi, Coimbatore</span>
             </div>
           </div>
 
@@ -180,7 +181,7 @@ export default function Footer() {
 
         {/* Demo notice */}
         <div className="pt-6 border-t border-white/10 text-center">
-          <p className="text-xs sm:text-sm uppercase tracking-[0.24em] text-white/50 font-sans">
+          <p className="text-xs sm:text-sm uppercase tracking-[0.24em] text-white/65 font-sans">
             This is a demo website
           </p>
         </div>

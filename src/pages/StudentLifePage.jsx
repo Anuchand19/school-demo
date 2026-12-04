@@ -43,7 +43,7 @@ export default function StudentLifePage() {
         </ScrollReveal>
 
         {/* Alternating Asymmetric Visual Sections */}
-        <div className="space-y-16 sm:space-y-24 lg:space-y-32">
+        <div className="space-y-16 sm:space-y-24 lg:space-y-24">
           {STUDENT_LIFE_DOMAINS.map((domain, idx) => {
             const isReversed = idx % 2 === 1;
             return (
@@ -57,7 +57,7 @@ export default function StudentLifePage() {
                 <div className={`lg:col-span-7 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}>
                   <EditorialMaskReveal direction={isReversed ? 'right-to-left' : 'left-to-right'} delay={60}>
                     <div 
-                      className="relative aspect-[16/10] overflow-hidden group card-sports flex items-center justify-center cursor-pointer"
+                      className="relative aspect-[16/10] overflow-hidden group card-sports flex items-center justify-center"
                     >
                       <img
                         src={domain.image}
@@ -134,7 +134,7 @@ export default function StudentLifePage() {
             {STUDENT_EVENTS.map((event, idx) => (
               <div
                 key={idx}
-                className="card-interactive py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-start sm:items-center hover:bg-[#FAF8F5]/60 transition-colors px-3 sm:px-4 cursor-pointer"
+                className="card-interactive py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-start sm:items-center hover:bg-[#FAF8F5]/60 transition-colors px-3 sm:px-4"
               >
                 <div className="sm:col-span-3">
                   <span className="font-serif text-xl sm:text-2xl text-[#C59A3F] font-normal block">
@@ -187,7 +187,7 @@ export default function StudentLifePage() {
                 className="card-interactive group p-5 sm:p-7 lg:p-8 bg-[#F5F2EA] border border-[#131E18]/10 hover:border-[#131E18]/25 hover:shadow-md transition-all duration-300 space-y-3 sm:space-y-4"
               >
                 <div 
-                  className="relative aspect-[16/10] overflow-hidden flex items-center justify-center cursor-pointer"
+                  className="relative aspect-[16/10] overflow-hidden flex items-center justify-center"
                 >
                   <img
                     src={story.image}

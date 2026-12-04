@@ -7,7 +7,8 @@ export function ScrollReveal({
   duration = 700,
   distance = '28px',
   threshold = 0.12,
-  triggerOnce = true
+  triggerOnce = true,
+  ...rest
 }) {
   const ref = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
@@ -44,7 +45,8 @@ export function ScrollReveal({
   return (
     <div
       ref={ref}
-      className={`will-change-[transform,opacity] ${className}`}
+      {...rest}
+      className={`${isVisible ? '' : 'will-change-[transform,opacity] '}${className}`}
       style={{
         opacity: isVisible ? 1 : 0,
         transform: isVisible ? 'translateY(0)' : `translateY(${distance})`,
@@ -64,12 +66,23 @@ export function AnimatedCounter({ value, end, duration = 1800, prefix = '', suff
   let parsedSuffix = suffix;
   let isStatic = false;
 
+  // A bare four-digit number (e.g. the year 2007) is not a quantity —
+  // render it statically instead of counting 0 → 2007.
+  if (targetNumber !== null && targetNumber >= 1000 && targetNumber <= 9999 && !prefix && !suffix) {
+    isStatic = true;
+  }
+
+  // A bare four-digit year (e.g. 2007) is not a quantity — render it
+  // statically instead of counting 0 → 2007.
   if (targetNumber === null && typeof value === 'string') {
     const match = value.match(/^([^0-9]*)(\d+)([^0-9]*)$/);
     if (match) {
       parsedPrefix = prefix || match[1];
       targetNumber = parseInt(match[2], 10);
       parsedSuffix = suffix || match[3];
+      if (/^\d{4}$/.test(match[2]) && !match[1] && !match[3]) {
+        isStatic = true;
+      }
     } else {
       isStatic = true;
     }
@@ -123,7 +136,7 @@ export function AnimatedCounter({ value, end, duration = 1800, prefix = '', suff
   }, [started, targetNumber, duration, isStatic]);
 
   if (isStatic) {
-    return <span>{value}</span>;
+    return <span>{value ?? `${parsedPrefix}${targetNumber ?? ''}${parsedSuffix}`}</span>;
   }
 
   return (

@@ -35,7 +35,7 @@ export default function LogoJourneyPreloader() {
         className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden transition-opacity duration-500"
         style={{ opacity: isAnticipating || isTraveling ? 0 : 1 }}
       >
-        <span className="font-serif text-[32vw] sm:text-[22vw] leading-none text-[#131E18]/[0.032] tracking-widest font-light transition-transform duration-1000 ease-out">
+        <span className="preloader-watermark font-serif text-[32vw] sm:text-[22vw] leading-none text-[#131E18]/[0.032] tracking-widest font-light transition-transform duration-1000 ease-out">
           R.J
         </span>
       </div>

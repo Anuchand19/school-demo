@@ -2,7 +2,6 @@ import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
-import ScrollToTop from './components/ScrollToTop';
 
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
@@ -27,7 +26,6 @@ function App() {
     <BrowserRouter>
       <PreloaderProvider>
         <LogoJourneyPreloader />
-        <ScrollToTop />
         {/* Accessible Skip to Content Link */}
         <a
           href="#main-content"

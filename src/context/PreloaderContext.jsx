@@ -46,6 +46,30 @@ export function PreloaderProvider({ children }) {
 
   // Choreographed Cinematic Loading Sequence
   useEffect(() => {
+    // Repeat visits skip the intro entirely — the splash plays once per
+    // browser session, then the site opens straight onto the page.
+    let seenBefore = false;
+    try {
+      seenBefore = window.sessionStorage.getItem('rj-preloader-seen') === '1';
+    } catch (e) {
+      seenBefore = false;
+    }
+    const markSeen = () => {
+      try {
+        window.sessionStorage.setItem('rj-preloader-seen', '1');
+      } catch (e) {
+        /* storage unavailable — the intro simply replays next load */
+      }
+    };
+
+    if (seenBefore) {
+      setPhase('settled');
+      setHeaderRevealed(true);
+      setHeroImageRevealed(true);
+      setHeroTextRevealed(true);
+      return;
+    }
+
     if (isReducedMotion) {
       // Reduced motion: instant reveal
       const timer = setTimeout(() => {
@@ -53,6 +77,7 @@ export function PreloaderProvider({ children }) {
         setHeaderRevealed(true);
         setHeroImageRevealed(true);
         setHeroTextRevealed(true);
+        markSeen();
       }, 150);
       return () => clearTimeout(timer);
     }
@@ -63,6 +88,7 @@ export function PreloaderProvider({ children }) {
       setHeaderRevealed(true);
       setHeroImageRevealed(true);
       setHeroTextRevealed(true);
+      markSeen();
     }, 2800);
 
     const introEnterDuration = 320;
@@ -106,6 +132,7 @@ export function PreloaderProvider({ children }) {
               // Step 5: Settle into exact header logo position
               setTimeout(() => {
                 setPhase('settled');
+                markSeen();
 
                 // Step 6: Hero typography & action buttons reveal
                 setTimeout(() => {

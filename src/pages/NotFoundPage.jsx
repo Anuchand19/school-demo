@@ -28,14 +28,14 @@ export default function NotFoundPage() {
         <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
           <Link
             to="/"
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#131E18] text-[#FAF8F5] text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#1A2821] transition-colors shadow-sm"
+            className="btn-primary"
           >
             <span>Return to Homepage</span>
             <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F]" />
           </Link>
           <Link
             to="/admissions"
-            className="inline-flex items-center gap-2 px-7 py-3.5 border border-[#131E18]/25 text-[#131E18] text-xs uppercase tracking-[0.18em] font-semibold hover:border-[#131E18] hover:bg-[#F5F2EA] transition-colors"
+            className="btn-secondary"
           >
             <span>Admissions</span>
           </Link>

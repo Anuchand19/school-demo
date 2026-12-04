@@ -43,7 +43,7 @@ export default function CampusPage() {
         </ScrollReveal>
 
         {/* 6 Tour Stops with Consistent Mobile Flow & Alternating Desktop Layouts */}
-        <div className="space-y-16 sm:space-y-24 lg:space-y-36">
+        <div className="space-y-16 sm:space-y-24 lg:space-y-24">
           {CAMPUS_AREAS.map((section, idx) => {
             const isReversed = idx % 2 === 1;
             return (
@@ -56,7 +56,7 @@ export default function CampusPage() {
                 {/* Image */}
                 <div className={`lg:col-span-7 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}>
                   <div 
-                    className="relative aspect-[16/10] overflow-hidden group card-sports flex items-center justify-center cursor-pointer"
+                    className="relative aspect-[16/10] overflow-hidden group card-sports flex items-center justify-center"
                   >
                     <img
                       src={section.image}
