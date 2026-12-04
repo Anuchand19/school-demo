@@ -56,16 +56,12 @@ export default function CampusPage() {
                 {/* Image */}
                 <div className={`lg:col-span-7 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}>
                   <div 
-                    className="relative aspect-[16/10] overflow-hidden bg-[#131E18] shadow-xl group card-sports rounded-xl flex items-center justify-center cursor-pointer"
+                    className="relative aspect-[16/10] overflow-hidden group card-sports flex items-center justify-center cursor-pointer"
                   >
-                    <div 
-                      className="absolute inset-0 bg-cover bg-center filter blur-xl opacity-20 scale-110 pointer-events-none"
-                      style={{ backgroundImage: `url(${section.image})` }}
-                    />
                     <img
                       src={section.image}
                       alt={section.title}
-                      className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] img-unified"
+                      className="absolute inset-0 w-full h-full object-cover filter brightness-[0.98] img-unified"
                       style={{ imageRendering: 'auto' }}
                       loading="lazy"
                     />

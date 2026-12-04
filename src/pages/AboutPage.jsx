@@ -57,15 +57,11 @@ export default function AboutPage() {
           </div>
 
           {/* Documentary Image: Preserves exact native ratio with zero crop or over-enlargement */}
-          <div className="mt-10 sm:mt-16 relative max-w-4xl mx-auto overflow-hidden bg-[#131E18] shadow-xl flex items-center justify-center min-h-[300px] sm:min-h-[420px]">
-            <div 
-              className="absolute inset-0 bg-cover bg-center filter blur-2xl opacity-20 scale-110 pointer-events-none"
-              style={{ backgroundImage: `url(${IMAGES.aboutCampusArch})` }}
-            />
+          <div className="mt-10 sm:mt-16 relative max-w-4xl mx-auto overflow-hidden aspect-[16/9]">
             <img
               src={IMAGES.aboutCampusArch}
               alt="R.J school main entrance gate and campus exterior"
-              className="relative z-10 max-h-[460px] w-auto max-w-full object-contain filter brightness-[0.98]"
+              className="absolute inset-0 w-full h-full object-cover filter brightness-[0.98]"
               style={{ imageRendering: 'auto' }}
               loading="lazy"
             />
@@ -180,11 +176,11 @@ export default function AboutPage() {
           {/* Featured Principal Introduction */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center bg-[#F5F2EA] border border-[#131E18]/10 p-6 sm:p-10 lg:p-12 mb-10 sm:mb-16">
             <div className="lg:col-span-5">
-              <div className="aspect-[4/3] max-w-md mx-auto lg:max-w-none overflow-hidden bg-[#131E18] shadow-md flex items-center justify-center">
+              <div className="aspect-[4/3] max-w-md mx-auto lg:max-w-none overflow-hidden flex items-center justify-center">
                 <img
                   src={LEADERSHIP_TEAM[0].image}
                   alt={LEADERSHIP_TEAM[0].name}
-                  className="w-full h-full object-contain filter brightness-[0.98]"
+                  className="w-full h-full object-cover filter brightness-[0.98]"
                   style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />
@@ -266,7 +262,7 @@ export default function AboutPage() {
                 <img
                   src={IMAGES.aboutFounders}
                   alt="R.J school faculty and staff community"
-                  className="w-full h-full object-contain filter brightness-[0.98]"
+                  className="w-full h-full object-cover filter brightness-[0.98]"
                   style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />
@@ -282,7 +278,7 @@ export default function AboutPage() {
                 <img
                   src={IMAGES.academicsSeminar}
                   alt="R.J classroom session and learners"
-                  className="w-full h-full object-contain filter brightness-[0.98]"
+                  className="w-full h-full object-cover filter brightness-[0.98]"
                   style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />
@@ -298,7 +294,7 @@ export default function AboutPage() {
                 <img
                   src={IMAGES.admissionsWalk}
                   alt="R.J school campus entrance with arch and green hedge"
-                  className="w-full h-full object-contain filter brightness-[0.98]"
+                  className="w-full h-full object-cover filter brightness-[0.98]"
                   style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />

@@ -168,16 +168,12 @@ export default function AcademicsPage() {
 
             {/* Context Image for Division */}
             <div className="lg:col-span-6 space-y-3 sm:space-y-4 pt-2 sm:pt-0">
-              <div className="relative aspect-[16/10] sm:aspect-[16/11] overflow-hidden bg-[#131E18] shadow-xl flex items-center justify-center">
-                <div 
-                  className="absolute inset-0 bg-cover bg-center filter blur-xl opacity-20 scale-110 pointer-events-none"
-                  style={{ backgroundImage: `url(${division.image})` }}
-                />
+              <div className="relative aspect-[16/10] sm:aspect-[16/11] overflow-hidden flex items-center justify-center">
                 <img
                   key={division.id}
                   src={division.image}
                   alt={division.title}
-                  className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] transition-opacity duration-500"
+                  className="absolute inset-0 w-full h-full object-cover filter brightness-[0.98] transition-opacity duration-500"
                   style={{ imageRendering: 'auto' }}
                   loading="lazy"
                 />

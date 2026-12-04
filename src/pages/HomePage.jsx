@@ -238,7 +238,7 @@ export default function HomePage() {
 
             {/* Right Column: Community & Staff Photograph */}
             <div className="lg:col-span-6">
-              <div className="relative aspect-[4/3] overflow-hidden bg-[#131E18] shadow-lg border border-[#131E18]/10 group">
+              <div className="relative aspect-[4/3] overflow-hidden group">
                 <img
                   src={IMAGES.aboutFounders}
                   alt="R.J School leadership, educators, and community"
@@ -369,7 +369,7 @@ export default function HomePage() {
           </div>
 
           {/* Section 14: One Large, Prominent School-Building Photograph */}
-          <div className="relative aspect-[16/9] sm:aspect-[21/9] overflow-hidden bg-[#131E18] shadow-xl border border-[#131E18]/10 group">
+          <div className="relative aspect-[16/9] overflow-hidden group">
             <img
               src="/images/maps/rj-maps-building-exterior.jpg"
               alt="R.J School Campus Entrance and Architectural Welcome Pavilion"
@@ -448,7 +448,7 @@ export default function HomePage() {
             
             {/* Primary Visual: Real Student Celebration Photograph */}
             <div className="lg:col-span-7">
-              <div className="relative aspect-[16/10] overflow-hidden bg-[#131E18] shadow-xl border border-[#131E18]/10 group card-sports rounded-xl">
+              <div className="relative aspect-[16/10] overflow-hidden group card-sports">
                 <img
                   src={IMAGES.studentsCelebration}
                   alt="R.J students celebrating achievements and community milestones"
@@ -633,7 +633,7 @@ export default function HomePage() {
 
             {/* Right Welcome Pavilion Visual */}
             <div className="lg:col-span-6">
-              <div className="relative aspect-[16/11] overflow-hidden bg-[#131E18] shadow-xl border border-[#131E18]/10 group">
+              <div className="relative aspect-[16/11] overflow-hidden group">
                 <img
                   src={IMAGES.schoolGate}
                   alt="R.J school campus entrance gate and welcome archway"

@@ -57,16 +57,12 @@ export default function StudentLifePage() {
                 <div className={`lg:col-span-7 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}>
                   <EditorialMaskReveal direction={isReversed ? 'right-to-left' : 'left-to-right'} delay={60}>
                     <div 
-                      className="relative aspect-[16/10] overflow-hidden bg-[#131E18] shadow-xl group card-sports rounded-xl flex items-center justify-center cursor-pointer"
+                      className="relative aspect-[16/10] overflow-hidden group card-sports flex items-center justify-center cursor-pointer"
                     >
-                      <div 
-                        className="absolute inset-0 bg-cover bg-center filter blur-xl opacity-20 scale-110 pointer-events-none"
-                        style={{ backgroundImage: `url(${domain.image})` }}
-                      />
                       <img
                         src={domain.image}
                         alt={domain.title}
-                        className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] img-unified"
+                        className="absolute inset-0 w-full h-full object-cover filter brightness-[0.98] img-unified"
                         style={{ imageRendering: 'auto' }}
                         loading="lazy"
                       />
@@ -197,16 +193,12 @@ export default function StudentLifePage() {
                 className="card-interactive group p-5 sm:p-7 lg:p-8 bg-[#F5F2EA] border border-[#131E18]/10 hover:border-[#131E18]/25 hover:shadow-md transition-all duration-300 space-y-3 sm:space-y-4"
               >
                 <div 
-                  className="relative aspect-[16/10] overflow-hidden bg-[#131E18] flex items-center justify-center cursor-pointer"
+                  className="relative aspect-[16/10] overflow-hidden flex items-center justify-center cursor-pointer"
                 >
-                  <div 
-                    className="absolute inset-0 bg-cover bg-center filter blur-xl opacity-20 scale-110 pointer-events-none"
-                    style={{ backgroundImage: `url(${story.image})` }}
-                  />
                   <img
                     src={story.image}
                     alt={story.title}
-                    className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] img-interactive"
+                    className="absolute inset-0 w-full h-full object-cover filter brightness-[0.98] img-interactive"
                     style={{ imageRendering: 'auto' }}
                     loading="lazy"
                   />

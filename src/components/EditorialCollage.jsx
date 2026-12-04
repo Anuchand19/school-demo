@@ -26,9 +26,9 @@ export default function EditorialCollage({
         <div
           onMouseEnter={() => setHoveredIdx(0)}
           onMouseLeave={() => setHoveredIdx(null)}
-          className={`absolute left-0 sm:left-4 lg:left-8 top-8 sm:top-12 w-[55%] sm:w-[46%] lg:w-[42%] aspect-[4/3] rounded-sm overflow-hidden bg-[#131E18] shadow-xl border border-white/20 transition-all duration-500 ease-out cursor-pointer ${
+          className={`absolute left-0 sm:left-4 lg:left-8 top-8 sm:top-12 w-[55%] sm:w-[46%] lg:w-[42%] aspect-[4/3] overflow-hidden transition-all duration-500 ease-out cursor-pointer ${
             hoveredIdx === 0
-              ? 'z-30 scale-105 rotate-0 shadow-2xl brightness-100'
+              ? 'z-30 scale-105 rotate-0 brightness-100'
               : hoveredIdx !== null
               ? 'z-10 scale-95 opacity-70 -rotate-3'
               : 'z-10 -rotate-2 hover:rotate-0 brightness-[0.96]'
@@ -49,9 +49,9 @@ export default function EditorialCollage({
         <div
           onMouseEnter={() => setHoveredIdx(2)}
           onMouseLeave={() => setHoveredIdx(null)}
-          className={`absolute right-0 sm:right-4 lg:right-8 bottom-6 sm:bottom-10 w-[55%] sm:w-[46%] lg:w-[42%] aspect-[4/3] rounded-sm overflow-hidden bg-[#131E18] shadow-xl border border-white/20 transition-all duration-500 ease-out cursor-pointer ${
+          className={`absolute right-0 sm:right-4 lg:right-8 bottom-6 sm:bottom-10 w-[55%] sm:w-[46%] lg:w-[42%] aspect-[4/3] overflow-hidden transition-all duration-500 ease-out cursor-pointer ${
             hoveredIdx === 2
-              ? 'z-30 scale-105 rotate-0 shadow-2xl brightness-100'
+              ? 'z-30 scale-105 rotate-0 brightness-100'
               : hoveredIdx !== null
               ? 'z-10 scale-95 opacity-70 rotate-3'
               : 'z-10 rotate-2 hover:rotate-0 brightness-[0.96]'
@@ -72,7 +72,7 @@ export default function EditorialCollage({
         <div
           onMouseEnter={() => setHoveredIdx(1)}
           onMouseLeave={() => setHoveredIdx(null)}
-          className={`relative w-[78%] sm:w-[68%] lg:w-[62%] aspect-[16/10] rounded-sm overflow-hidden bg-[#131E18] shadow-2xl border-2 border-white/30 transition-all duration-500 ease-out cursor-pointer ${
+          className={`relative w-[78%] sm:w-[68%] lg:w-[62%] aspect-[16/10] overflow-hidden transition-all duration-500 ease-out cursor-pointer ${
             hoveredIdx === 1
               ? 'z-30 scale-[1.03] rotate-0 shadow-[0_25px_60px_rgba(19,30,24,0.35)]'
               : hoveredIdx !== null

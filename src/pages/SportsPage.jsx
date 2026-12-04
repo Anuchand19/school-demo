@@ -98,7 +98,6 @@ export default function SportsPage() {
                 caption="Mentored training programs developing lifelong athletic character"
                 interactive={true}
                 overlay={true}
-                className="rounded-xl"
               />
             </div>
 
@@ -174,7 +173,7 @@ export default function SportsPage() {
               <ScrollReveal
                 key={sport.id}
                 delay={idx * 40}
-                className="group card-sports bg-[#FAF8F5] border border-[#131E18]/12 rounded-xl overflow-hidden flex flex-col justify-between shadow-sm cursor-pointer"
+                className="group card-sports bg-[#FAF8F5] overflow-hidden flex flex-col justify-between cursor-pointer"
               >
                 {/* Image Wrap with Unified Hover Zoom */}
                 <div className="img-unified-wrap aspect-[4/3] bg-[#131E18]">
@@ -295,7 +294,7 @@ export default function SportsPage() {
               <ScrollReveal
                 key={facility.id}
                 delay={idx * 50}
-                className="group card-sports bg-[#F5F2EA] border border-[#131E18]/12 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between cursor-pointer"
+                className="group card-sports bg-[#F5F2EA] overflow-hidden flex flex-col justify-between cursor-pointer"
               >
                 {/* Facility Image with Unified Zoom */}
                 <div className="img-unified-wrap aspect-[16/10] bg-[#131E18]">

@@ -102,7 +102,7 @@ export default function ImageGallery({
               <div
                 key={item.id || idx}
                 onClick={() => openLightbox(idx)}
-                className={`${colSpan} group card-sports cursor-pointer relative bg-[#131E18] rounded-xl overflow-hidden shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]`}
+                className={`${colSpan} group card-sports cursor-pointer relative overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]`}
                 tabIndex={0}
                 role="button"
                 aria-label={`View larger image: ${item.title}`}
@@ -113,19 +113,12 @@ export default function ImageGallery({
                   }
                 }}
               >
-                {/* Fixed container with uncropped, contained photo presentation */}
-                <div className="relative aspect-[16/11] sm:aspect-[16/10] overflow-hidden bg-[#131E18] flex items-center justify-center img-unified-wrap">
-                  {/* Ambient subtle color aura matching the photograph */}
-                  <div 
-                    className="absolute inset-0 bg-cover bg-center filter blur-xl opacity-20 scale-110 pointer-events-none"
-                    style={{ backgroundImage: `url(${item.src})` }}
-                  />
-
-                  {/* Complete, uncropped, razor-sharp photograph in exact natural ratio */}
+                {/* Photo fills its own native aspect ratio, edge-to-edge with the page */}
+                <div className={`relative ${item.aspect || 'aspect-[16/10]'} overflow-hidden flex items-center justify-center img-unified-wrap`}>
                   <img
                     src={item.src}
                     alt={item.alt}
-                    className="relative z-10 max-h-full max-w-full object-contain filter brightness-[0.98] img-unified"
+                    className="absolute inset-0 w-full h-full object-cover filter brightness-[0.98] img-unified"
                     style={{
                       imageRendering: 'auto'
                     }}

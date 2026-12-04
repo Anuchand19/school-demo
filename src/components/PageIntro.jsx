@@ -34,20 +34,14 @@ export default function PageIntro({
 
         {/* Supporting Visual Element: Preserves Natural Aspect Ratio & Maximum Clarity */}
         {imageSrc && (
-          <div 
-            className="group relative w-full max-w-5xl mx-auto rounded-none overflow-hidden bg-[#131E18] shadow-2xl animate-fade-up-delay-1 border border-[#131E18]/20 flex items-center justify-center min-h-[300px] sm:min-h-[420px] lg:min-h-[480px]"
+          <div
+            className="group relative w-full max-w-5xl mx-auto overflow-hidden animate-fade-up-delay-1 aspect-[16/9]"
           >
-            {/* Ambient subtle background fill to frame the uncropped photograph gracefully */}
-            <div 
-              className="absolute inset-0 bg-cover bg-center filter blur-3xl opacity-25 scale-110 pointer-events-none"
-              style={{ backgroundImage: `url(${imageSrc})` }}
-            />
-
-            {/* Crystal-Clear Uncropped Photograph in its True Aspect Ratio */}
+            {/* Photograph fills the frame edge-to-edge at its own ratio, blending with the page */}
             <img
               src={imageSrc}
               alt={imageAlt || title}
-              className="relative z-10 max-h-[360px] sm:max-h-[480px] lg:max-h-[540px] w-auto max-w-full object-contain mx-auto transition-transform duration-500 img-interactive"
+              className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 img-interactive"
               style={{
                 imageRendering: 'auto',
                 WebkitFontSmoothing: 'antialiased'

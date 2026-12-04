@@ -56,18 +56,12 @@ export default function UnifiedImage({
       style={{
         transitionDelay: `${delay}ms`
       }}
-      className={`group relative overflow-hidden bg-[#131E18] shadow-md ${aspectRatio} ${
+      className={`group relative overflow-hidden ${aspectRatio} ${
         interactive ? 'card-sports cursor-pointer' : ''
       } ${
         priority ? '' : `scroll-image-reveal ${isRevealed ? 'is-revealed' : ''}`
       } ${className}`}
     >
-      {/* Background Ambience Layer for letterbox/pillarbox prevention */}
-      <div
-        className="absolute inset-0 bg-cover bg-center filter blur-xl opacity-20 scale-110 pointer-events-none"
-        style={{ backgroundImage: `url(${src})` }}
-      />
-
       {/* Main Crisp Image with Symmetrical Transition */}
       <img
         src={src}

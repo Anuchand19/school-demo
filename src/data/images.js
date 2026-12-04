@@ -80,10 +80,10 @@ export const IMAGES = {
 export const SPORTS_CATEGORY_IMAGES = {
   football: "/images/maps/rj-maps-pavilion-playground.jpg",
   cricket: "/images/maps/rj-maps-pavilion-playground.jpg",
-  basketball: "/images/maps/rj-maps-courtyard.jpg",
+  basketball: "/images/maps/rj-maps-sports-day.jpg",
   volleyball: "/images/maps/rj-maps-pavilion-playground.jpg",
   badminton: "/images/maps/rj-maps-pavilion-playground.jpg",
-  tableTennis: "/images/maps/rj-maps-courtyard.jpg",
+  tableTennis: "/images/maps/rj-maps-pavilion-playground.jpg",
   athletics: "/images/maps/rj-maps-sports-day.jpg",
   swimming: "/images/sports/swimming.jpg"
 };
@@ -91,7 +91,7 @@ export const SPORTS_CATEGORY_IMAGES = {
 // Sports Facilities Image Directory — real R.J campus photos from Google Maps
 export const SPORTS_FACILITY_IMAGES = {
   footballGround: "/images/maps/rj-maps-pavilion-playground.jpg",
-  basketballCourt: "/images/maps/rj-maps-courtyard.jpg",
+  basketballCourt: "/images/maps/rj-maps-sports-day.jpg",
   cricketGround: "/images/maps/rj-maps-pavilion-playground.jpg",
   indoorSportsHall: "/images/maps/rj-maps-pavilion-playground.jpg",
   athleticsTrack: "/images/maps/rj-maps-sports-day.jpg",
@@ -106,7 +106,7 @@ export const RJ_GALLERY_IMAGES = [
     alt: "R.J school campus main architectural building",
     title: "Main Campus Architecture",
     category: "Campus Architecture",
-    aspect: "aspect-[8/7]" // 1.145:1 native
+    aspect: "aspect-[3/2]" // 2400x1600 native
   },
   {
     id: 8,
@@ -114,7 +114,7 @@ export const RJ_GALLERY_IMAGES = [
     alt: "R.J student academic recognition and book award presentation",
     title: "Academic Recognition & Honors",
     category: "Student Achievement",
-    aspect: "aspect-[21/9]" // 2.2:1 native
+    aspect: "aspect-[3/2]" // 1024x683 native
   },
   {
     id: 10,
