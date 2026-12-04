@@ -6,7 +6,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 import { IMAGES, RJ_GALLERY_IMAGES } from '../data/images';
 import { SCHOOL_INFO } from '../data/schoolData';
 
-/* Instagram logo badge — sits at the top-right corner of each reel tile and links to the reel on Instagram */
+/* Instagram logo — just the white camera glyph, no coloured background behind it */
 function InstagramBadge({ href, label }) {
   return (
     <a
@@ -14,8 +14,8 @@ function InstagramBadge({ href, label }) {
       target="_blank"
       rel="noreferrer"
       aria-label={label}
-      className="absolute right-2.5 top-2.5 z-10 block h-8 w-8 overflow-hidden rounded-[9px] shadow-md transition-transform duration-200 hover:scale-110"
-      style={{ background: 'linear-gradient(45deg, #f9ce34 0%, #ee2a7b 55%, #6228d7 100%)' }}
+      className="absolute right-2.5 top-2.5 z-10 block h-7 w-7 transition-transform duration-200 hover:scale-110"
+      style={{ filter: 'drop-shadow(0 1px 3px rgba(0,0,0,0.65))' }}
     >
       <svg viewBox="0 0 24 24" className="h-full w-full" fill="none" aria-hidden="true">
         <rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.2" stroke="white" strokeWidth="1.8" />
@@ -124,7 +124,7 @@ export default function GalleryPage() {
               Life at R.J, in reels
             </h2>
             <p className="text-sm sm:text-base text-[#131E18]/70 font-sans mt-2 sm:mt-3 leading-relaxed">
-              The school's latest reels — Chrysalis, Independence Day, sports day, Onam and admissions — playing right here, from its official Instagram.{' '}
+              The school's latest reels — Chrysalis, sports day, Onam and admissions — playing right here, from its official Instagram.{' '}
               <a href="https://instagram.com/rjmhss07" target="_blank" rel="noreferrer" className="text-[#C59A3F] font-semibold hover:underline underline-offset-4">
                 Follow @rjmhss07 on Instagram →
               </a>
@@ -134,44 +134,24 @@ export default function GalleryPage() {
           {/* Collage of reels — mixed tile sizes, like a reels feed; each tile carries the Instagram logo at the top-right corner */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
             {[
-              { code: 'Df1xateMX0E', title: 'Chrysalis 2026', span: 'lg:col-span-7', video: true },
-              { code: 'DcNZQXus3gS', title: 'Independence Day 2026', span: 'lg:col-span-5', video: false },
-              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27', span: 'lg:col-span-5', video: true },
-              { code: 'Ddniwoas9Ow', title: '20th Year Annual Sports Day — Day 1', span: 'lg:col-span-7', video: true },
-              { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2', span: 'lg:col-span-6', video: true },
-              { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026', span: 'lg:col-span-6', video: true },
+              { code: 'Df1xateMX0E', title: 'Chrysalis 2026', span: 'lg:col-span-7' },
+              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27', span: 'lg:col-span-5' },
+              { code: 'Ddniwoas9Ow', title: '20th Year Annual Sports Day — Day 1', span: 'lg:col-span-5' },
+              { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2', span: 'lg:col-span-7' },
+              { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026', span: 'lg:col-span-12' },
             ].map((reel) => (
               <div key={reel.code} className={`${reel.span} w-full`}>
-                {reel.video ? (
-                  <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10 bg-black">
-                    <video
-                      src={`/videos/${reel.code}.mp4`}
-                      poster={`/videos/posters/${reel.code}.jpg`}
-                      controls
-                      playsInline
-                      preload="metadata"
-                      className="h-full w-full object-cover"
-                    />
-                    <InstagramBadge href={`https://www.instagram.com/reel/${reel.code}/`} label={`${reel.title} on Instagram`} />
-                  </div>
-                ) : (
-                  <a
-                    href={`https://www.instagram.com/reel/${reel.code}/`}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="relative flex aspect-video w-full flex-col items-center justify-center gap-3 overflow-hidden border border-[#131E18]/10 bg-[#131E18] text-center"
-                  >
-                    <span className="flex h-14 w-14 items-center justify-center rounded-full border border-white/40 bg-white/10">
-                      <svg viewBox="0 0 24 24" className="ml-1 h-6 w-6 fill-white" aria-hidden="true">
-                        <path d="M8 5.5v13l11-6.5z" />
-                      </svg>
-                    </span>
-                    <span className="text-[11px] font-sans font-semibold tracking-[0.18em] uppercase text-white/85">
-                      Watch on Instagram
-                    </span>
-                    <InstagramBadge href={`https://www.instagram.com/reel/${reel.code}/`} label={`${reel.title} on Instagram`} />
-                  </a>
-                )}
+                <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10 bg-black">
+                  <video
+                    src={`/videos/${reel.code}.mp4`}
+                    poster={`/videos/posters/${reel.code}.jpg`}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    className="h-full w-full object-cover"
+                  />
+                  <InstagramBadge href={`https://www.instagram.com/reel/${reel.code}/`} label={`${reel.title} on Instagram`} />
+                </div>
                 <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans mt-3 text-center">{reel.title}</p>
               </div>
             ))}
