@@ -71,7 +71,7 @@ export default function ContactPage() {
       />
 
       {/* Main Grid: Details + Polished Enquiry Form */}
-      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
+      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-16 items-start">
           
           {/* Left Column: Campus Information */}
@@ -349,42 +349,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Styled Campus Map Canvas */}
-      <section className="py-16 sm:py-24 bg-[#F5F2EA]">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-          <div className="max-w-2xl mb-8 sm:mb-12">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.26em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
-              CAMPUS LOCATION
-            </span>
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18] font-normal">
-              Find Our Campus in {SCHOOL_INFO.cityCountry}
-            </h2>
-          </div>
-
-          <div className="contact-map relative w-full h-72 sm:h-96 border border-[#131E18]/20 overflow-hidden shadow-sm">
-            <iframe
-              title="R.J Matriculation Higher Secondary School on Google Maps"
-              src="https://www.google.com/maps?q=R.J+Matriculation+Higher+Secondary+School,+Villankurichi+Road,+Coimbatore+641035&output=embed"
-              className="absolute inset-0 w-full h-full border-0"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-          </div>
-          <div className="pt-4 flex flex-wrap items-center gap-3">
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=R.J+Matriculation+Higher+Secondary+School+Vilankurichi+Coimbatore+641035"
-              target="_blank"
-              rel="noreferrer"
-              className="btn-secondary group"
-            >
-              <span>OPEN IN GOOGLE MAPS</span>
-              <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
-            </a>
-            <span className="text-xs text-[#131E18]/60 font-sans">{SCHOOL_INFO.fullAddress}</span>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
