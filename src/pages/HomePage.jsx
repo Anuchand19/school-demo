@@ -116,6 +116,9 @@ export default function HomePage() {
               background: 'linear-gradient(to top, rgba(250, 248, 245, 0.94) 0%, rgba(250, 248, 245, 0.65) 50%, rgba(250, 248, 245, 0.15) 75%, rgba(250, 248, 245, 0) 100%)'
             }}
           />
+
+          {/* Bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */}
+          <div className="hero-dissolve-bottom absolute bottom-0 left-0 right-0 h-40 sm:h-48 pointer-events-none" />
         </div>
 
         {/* Hero Content Container */}

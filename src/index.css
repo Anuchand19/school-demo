@@ -461,6 +461,14 @@
 .dark .hero-keep-dark { color: #131E18; }
 .dark .hero-keep-dark-sub { color: color-mix(in oklab, #131E18 80%, transparent); }
 
+/* Hero bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */
+.hero-dissolve-bottom {
+  background: linear-gradient(to top, #FAF8F5 0%, rgba(250, 248, 245, 0.85) 30%, rgba(250, 248, 245, 0) 100%);
+}
+.dark .hero-dissolve-bottom {
+  background: linear-gradient(to top, #101713 0%, rgba(16, 23, 19, 0.85) 30%, rgba(16, 23, 19, 0) 100%);
+}
+
 /* Dark mode for the plain-CSS button system and scrollbar */
 .dark .btn-primary { background-color: #C59A3F; color: #131E18; border-color: #C59A3F; }
 .dark .btn-primary:hover { background-color: #D4A84D; }
