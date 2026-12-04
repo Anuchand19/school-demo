@@ -104,6 +104,34 @@ export default function ContactPage() {
               </p>
             </div>
 
+            {/* Small map card — tap to open in Google Maps */}
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=R.J+Matriculation+Higher+Secondary+School+Vilankurichi+Coimbatore+641035"
+              target="_blank"
+              rel="noreferrer"
+              className="group block border border-[#131E18]/15 bg-white shadow-sm overflow-hidden transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
+            >
+              <div className="relative">
+                <img
+                  src="/images/maps/rj-google-maps.jpg"
+                  alt="Map showing R.J Matriculation Higher Secondary School on Villankurichi Road, Coimbatore"
+                  className="w-full aspect-[4/3] object-cover"
+                  loading="lazy"
+                />
+                <span className="caption-pill absolute left-3 top-3 bg-[#131E18] text-white">Find us on the map</span>
+              </div>
+              <div className="flex items-center justify-between gap-3 px-4 py-3">
+                <span className="text-xs sm:text-sm font-sans text-[#131E18]">
+                  R.J School · Vilankurichi, Coimbatore
+                </span>
+                <span className="flex items-center gap-1.5 text-[11px] font-sans font-semibold uppercase tracking-wider text-[#C9A876] whitespace-nowrap">
+                  Open in Google Maps
+                  <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+                </span>
+              </div>
+              <p className="px-4 pb-3 -mt-1 text-[10px] font-sans text-[#131E18]/40">Map data © Google</p>
+            </a>
+
             <div className="p-5 sm:p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-2 text-xs font-sans">
               <div className="flex items-center gap-2 text-[#131E18] font-semibold uppercase tracking-wider">
                 <Clock className="w-4 h-4 text-[#C9A876]" />
@@ -353,7 +381,7 @@ export default function ContactPage() {
               <span>OPEN IN GOOGLE MAPS</span>
               <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
             </a>
-            <span className="text-xs text-[#131E18]/60 font-sans">{SCHOOL_INFO.fullAddress} · Plus code QWFG+QCJ</span>
+            <span className="text-xs text-[#131E18]/60 font-sans">{SCHOOL_INFO.fullAddress}</span>
           </div>
         </div>
       </section>
