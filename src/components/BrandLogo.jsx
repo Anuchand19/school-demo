@@ -199,7 +199,7 @@ export default function BrandLogo({
         className="flex flex-col text-left justify-center select-none"
       >
         <span className={`font-serif tracking-[0.14em] text-lg sm:text-xl font-bold leading-none transition-colors duration-700 ${
-          isLight ? 'text-[#FAF8F5] group-hover:text-[#D99B26]' : 'text-[#131E18] group-hover:text-[#B82025]'
+          isLight ? 'text-[#FAF8F5] group-hover:text-[#C9A876]' : 'text-[#131E18] group-hover:text-[#C9A876]'
         }`}>
           {SCHOOL_INFO.name}
         </span>
