@@ -13,7 +13,7 @@ export default function Footer() {
         {/* Top Tier: Monumental Typography & Crest Statement */}
         <div className="space-y-6 pb-10 sm:pb-16 border-b border-white/10">
           <div className="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-7">
-            <div className="w-16 h-16 sm:w-20 sm:h-20 shrink-0 rounded-full bg-white p-1 shadow-lg ring-2 ring-white/20 flex items-center justify-center">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 shrink-0 flex items-center justify-center">
               <img
                 src={rjLogo}
                 alt={`${SCHOOL_INFO.name} Crest`}

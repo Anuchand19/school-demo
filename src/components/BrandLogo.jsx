@@ -171,11 +171,7 @@ export default function BrandLogo({
         ref={logoSlotRef}
         className={`relative shrink-0 flex items-center justify-center transition-transform duration-300 ${
           isSettled ? 'group-hover:scale-105' : ''
-        } ${
-          isLight
-            ? 'w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 shadow-sm ring-1 ring-white/20'
-            : 'w-10 h-10 sm:w-11 sm:h-11'
-        }`}
+        } w-10 h-10 sm:w-11 sm:h-11`}
       >
         {/* The Continuous R.J Emblem Element (Center -> Header Journey) */}
         <div
@@ -189,9 +185,7 @@ export default function BrandLogo({
             <img
               src={rjLogo}
               alt={`${SCHOOL_INFO.name} Crest`}
-              className={`w-full h-full object-contain ${
-                isLight ? '' : 'mix-blend-multiply'
-              }`}
+              className="w-full h-full object-contain"
               loading="eager"
               fetchPriority="high"
             />
@@ -204,13 +198,13 @@ export default function BrandLogo({
         style={textStyle}
         className="flex flex-col text-left justify-center select-none"
       >
-        <span className={`font-serif tracking-[0.14em] text-lg sm:text-xl font-bold leading-none transition-colors duration-200 ${
+        <span className={`font-serif tracking-[0.14em] text-lg sm:text-xl font-bold leading-none transition-colors duration-700 ${
           isLight ? 'text-[#FAF8F5] group-hover:text-[#D99B26]' : 'text-[#131E18] group-hover:text-[#B82025]'
         }`}>
           {SCHOOL_INFO.name}
         </span>
         {showSubtitle && (
-          <span className={`text-[9px] sm:text-[10px] tracking-[0.12em] sm:tracking-[0.16em] uppercase font-sans font-medium mt-1 leading-none ${
+          <span className={`text-[9px] sm:text-[10px] tracking-[0.12em] sm:tracking-[0.16em] uppercase font-sans font-medium mt-1 leading-none transition-colors duration-700 ${
             compactMobile ? 'hidden sm:block' : 'block'
           } ${
             isLight ? 'text-white/70' : 'text-[#131E18]/70'

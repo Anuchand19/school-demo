@@ -21,8 +21,8 @@ function NavItem({ link, idx, location, headerRevealed, isSettled, overDark, kee
         opacity: headerRevealed ? 1 : 0,
         transform: headerRevealed ? 'translate3d(0, 0, 0)' : 'translate3d(0, -6px, 0)',
         transition: isSettled
-          ? 'color 200ms'
-          : `opacity 300ms ease-out ${40 + idx * 30}ms, transform 300ms ease-out ${40 + idx * 30}ms, color 200ms`
+          ? 'color 700ms cubic-bezier(0.22,1,0.36,1)'
+          : `opacity 300ms ease-out ${40 + idx * 30}ms, transform 300ms ease-out ${40 + idx * 30}ms, color 700ms cubic-bezier(0.22,1,0.36,1)`
       }}
       className={`group relative text-[10px] xl:text-[11px] 2xl:text-[11.5px] tracking-[0.14em] xl:tracking-[0.18em] uppercase font-semibold font-sans py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${keepDark ? 'header-keep-dark' : ''} ${
         isCurrentActive
@@ -47,6 +47,7 @@ function NavItem({ link, idx, location, headerRevealed, isSettled, overDark, kee
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
+  const [scrollY, setScrollY] = useState(0);
   const [hidden, setHidden] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const lastScrollY = useRef(0);
@@ -67,8 +68,10 @@ export default function Header() {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
 
-      // Determine whether scrolled past top threshold
-      setScrolled(currentScrollY > 30);
+      // Determine whether scrolled past top threshold (colours flip once
+      // the wash is about half faded in, so the change never snaps)
+      setScrolled(currentScrollY > 60);
+      setScrollY(currentScrollY);
 
       // The bar never hides on scroll: it stays visible and only changes
       // colour (dark over the dark hero, light over light content).
@@ -126,23 +129,28 @@ export default function Header() {
   // At the top of any other page the header sits over a bright photo/cream,
   // so in dark mode its text must stay dark to remain readable there.
   const atTopBright = !scrolled && !darkHeroPages.includes(location.pathname);
+  // The wash fades in gradually with scroll (0 at the top, full at 140px)
+  // instead of snapping on at a threshold.
+  const washOpacity = Math.min(scrollY / 140, 1);
 
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ease-out flex justify-center ${
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] flex justify-center ${
           hidden ? '-translate-y-full' : 'translate-y-0'
         } py-2 sm:py-2.5 px-3 sm:px-6`}
       >
         <div
-          className={`w-full transition-all duration-300 ease-out flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 border-0 shadow-none ${
-            scrolled && !overDarkHero
-              ? 'bg-[#FAF8F5]/80 backdrop-blur-md'
-              : 'bg-transparent'
-          }`}
+          className="relative w-full transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 border-0 shadow-none bg-transparent"
         >
+          {/* Scroll wash: fades in with scroll position, never snaps on */}
+          <div
+            aria-hidden
+            className="absolute inset-0 bg-[#FAF8F5]/85 backdrop-blur-md pointer-events-none"
+            style={{ opacity: washOpacity }}
+          />
           {/* LEFT: School Logo with Persistent Single-Element Journey Support */}
-          <div className={`flex items-center shrink-0 ${atTopBright ? 'header-keep-dark' : ''}`}>
+          <div className={`relative flex items-center shrink-0 ${atTopBright ? 'header-keep-dark' : ''}`}>
             <BrandLogo
               variant={overDarkHero ? 'light' : 'dark'}
               showSubtitle={true}
@@ -154,7 +162,7 @@ export default function Header() {
           {/* CENTER: Desktop Navigation (Styled with subtle magnetic feel & gold underline reveal) */}
           <nav
             aria-label="Main Navigation"
-            className="hidden lg:flex items-center space-x-3 xl:space-x-5 2xl:space-x-7"
+            className="relative hidden lg:flex items-center space-x-3 xl:space-x-5 2xl:space-x-7"
           >
             {navLinks.map((link, idx) => (
               <NavItem
@@ -172,7 +180,7 @@ export default function Header() {
 
           {/* RIGHT: Desktop Actions (THEME TOGGLE + VISIT US + APPLY ↗) */}
           <div 
-            className="hidden lg:flex items-center space-x-5 xl:space-x-7 shrink-0"
+            className="relative hidden lg:flex items-center space-x-5 xl:space-x-7 shrink-0"
             style={{
               opacity: headerRevealed ? 1 : 0,
               transform: headerRevealed ? 'translateY(0)' : 'translateY(-6px)',
@@ -182,7 +190,7 @@ export default function Header() {
             <ThemeToggle overDark={overDarkHero} keepDark={atTopBright} />
             <Link
               to="/admissions/visit"
-              className={`text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans hover:text-[#C59A3F] hover:-translate-y-0.5 transition-all duration-200 min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+              className={`text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans hover:text-[#C59A3F] hover:-translate-y-0.5 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
                 overDarkHero ? 'text-[#FAF8F5]/85' : 'text-[#131E18]/80'
               } ${atTopBright ? 'header-keep-dark' : ''}`}
             >
@@ -190,7 +198,7 @@ export default function Header() {
             </Link>
             <Link
               to="/admissions/apply"
-              className={`group relative inline-flex items-center gap-2.5 text-[11px] tracking-[0.2em] uppercase font-bold font-sans hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] px-5 py-2.5 min-h-[44px] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+              className={`group relative inline-flex items-center gap-2.5 text-[11px] tracking-[0.2em] uppercase font-bold font-sans hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] px-5 py-2.5 min-h-[44px] transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] shadow-sm hover:shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
                 overDarkHero
                   ? 'text-[#131E18] bg-[#C59A3F] hover:bg-[#D4A84D]'
                   : 'text-[#FAF8F5] bg-[#131E18] hover:bg-[#1A2821]'
@@ -202,11 +210,11 @@ export default function Header() {
           </div>
 
           {/* MOBILE: Theme Toggle + Refined Menu Button */}
-          <div className="flex items-center gap-1 lg:hidden">
+          <div className="relative flex items-center gap-1 lg:hidden">
             <ThemeToggle overDark={overDarkHero} keepDark={atTopBright} />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${atTopBright ? 'header-keep-dark' : ''} ${
+              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${atTopBright ? 'header-keep-dark' : ''} ${
                 overDarkHero
                   ? 'border-white/30 text-[#FAF8F5] hover:border-[#C59A3F]'
                   : 'border-[#131E18]/20 text-[#131E18] hover:border-[#131E18]'
