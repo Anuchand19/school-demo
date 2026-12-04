@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import BrandLogo from './BrandLogo';
+import ThemeToggle from './ThemeToggle';
 import { Menu, X, ArrowUpRight, Calendar, Compass } from 'lucide-react';
 import { SCHOOL_INFO } from '../data/schoolData';
 import { usePreloader } from '../context/PreloaderContext';
@@ -165,7 +166,7 @@ export default function Header() {
             ))}
           </nav>
 
-          {/* RIGHT: Desktop Actions (VISIT US + APPLY ↗) */}
+          {/* RIGHT: Desktop Actions (THEME TOGGLE + VISIT US + APPLY ↗) */}
           <div 
             className="hidden lg:flex items-center space-x-5 xl:space-x-7 shrink-0"
             style={{
@@ -174,6 +175,7 @@ export default function Header() {
               transition: isSettled ? 'none' : 'opacity 320ms ease-out 320ms, transform 320ms ease-out 320ms'
             }}
           >
+            <ThemeToggle overDark={overDarkHero} />
             <Link
               to="/admissions/visit"
               className={`text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans hover:text-[#C59A3F] hover:-translate-y-0.5 transition-all duration-200 min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
@@ -195,8 +197,9 @@ export default function Header() {
             </Link>
           </div>
 
-          {/* MOBILE: Refined Menu Button (Transforming between MENU and CLOSE) */}
-          <div className="flex items-center lg:hidden">
+          {/* MOBILE: Theme Toggle + Refined Menu Button */}
+          <div className="flex items-center gap-1 lg:hidden">
+            <ThemeToggle overDark={overDarkHero} />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${

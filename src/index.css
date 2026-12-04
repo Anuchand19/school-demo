@@ -28,7 +28,12 @@
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
   }
-  
+
+  html.dark {
+    color: #F2EFE8;
+    background-color: #101713;
+  }
+
   body {
     overflow-x: hidden;
     min-width: 320px;
@@ -396,3 +401,49 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #9C988F;
 }
+
+/* ---------- Dark mode: flip the site's cream/ink palette when .dark is on <html> ----------
+   The site uses hardcoded hex utilities, so these plain overrides remap them. Photos,
+   gold accents and already-dark sections are left alone. */
+.dark .bg-\[\#FAF8F5\] { background-color: #101713; }
+.dark .bg-\[\#FAF8F5\]\/60 { background-color: color-mix(in oklab, #101713 60%, transparent); }
+.dark .bg-\[\#FAF8F5\]\/80 { background-color: color-mix(in oklab, #101713 80%, transparent); }
+.dark .bg-\[\#FAF8F5\]\/85 { background-color: color-mix(in oklab, #101713 85%, transparent); }
+.dark .bg-\[\#FAF8F5\]\/96 { background-color: color-mix(in oklab, #101713 96%, transparent); }
+.dark .bg-\[\#FAF8F5\]\/10 { background-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
+.dark .bg-\[\#F5F2EA\], .dark .bg-\[\#F3EFE6\] { background-color: #182420; }
+.dark .bg-\[\#EAE4D6\], .dark .bg-\[\#ECEAE4\], .dark .bg-\[\#E7EDE7\] { background-color: #223129; }
+.dark .bg-white { background-color: #1C2922; }
+.dark .bg-\[\#131E18\] { background-color: #1E2A23; }
+.dark .bg-\[\#131E18\]\/85 { background-color: color-mix(in oklab, #101713 85%, transparent); }
+.dark .bg-\[\#131E18\]\/90 { background-color: color-mix(in oklab, #101713 90%, transparent); }
+.dark .bg-\[\#131E18\]\/96 { background-color: color-mix(in oklab, #101713 96%, transparent); }
+.dark .bg-\[\#131E18\]\/80 { background-color: color-mix(in oklab, #101713 80%, transparent); }
+.dark .bg-\[\#131E18\]\/70 { background-color: color-mix(in oklab, #101713 70%, transparent); }
+.dark .bg-\[\#131E18\]\/10 { background-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
+.dark .bg-\[\#131E18\]\/5 { background-color: color-mix(in oklab, #F2EFE8 5%, transparent); }
+.dark .bg-\[\#1A2821\] { background-color: #24332B; }
+.dark .text-\[\#131E18\] { color: #F2EFE8; }
+.dark .text-\[\#131E18\]\/80 { color: color-mix(in oklab, #F2EFE8 80%, transparent); }
+.dark .text-\[\#131E18\]\/75 { color: color-mix(in oklab, #F2EFE8 75%, transparent); }
+.dark .text-\[\#131E18\]\/70 { color: color-mix(in oklab, #F2EFE8 70%, transparent); }
+.dark .text-\[\#131E18\]\/65 { color: color-mix(in oklab, #F2EFE8 65%, transparent); }
+.dark .text-\[\#131E18\]\/60 { color: color-mix(in oklab, #F2EFE8 60%, transparent); }
+.dark .text-\[\#131E18\]\/50 { color: color-mix(in oklab, #F2EFE8 50%, transparent); }
+.dark .text-\[\#131E18\]\/40 { color: color-mix(in oklab, #F2EFE8 40%, transparent); }
+.dark .text-\[\#131E18\]\/30 { color: color-mix(in oklab, #F2EFE8 30%, transparent); }
+.dark .text-\[\#131E18\]\/20 { color: color-mix(in oklab, #F2EFE8 20%, transparent); }
+.dark .text-\[\#131E18\]\/85 { color: color-mix(in oklab, #F2EFE8 85%, transparent); }
+.dark .text-\[\#4A4742\] { color: #C9C4B8; }
+.dark .text-\[\#9C988F\] { color: #B9B4A8; }
+.dark .text-\[\#7C9283\] { color: #9DB3A4; }
+.dark .border-\[\#131E18\]\/10 { border-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
+.dark .border-\[\#131E18\]\/8 { border-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
+.dark .border-\[\#131E18\]\/12 { border-color: color-mix(in oklab, #F2EFE8 14%, transparent); }
+.dark .border-\[\#131E18\]\/15 { border-color: color-mix(in oklab, #F2EFE8 16%, transparent); }
+.dark .border-\[\#131E18\]\/20 { border-color: color-mix(in oklab, #F2EFE8 20%, transparent); }
+.dark .border-\[\#131E18\]\/25 { border-color: color-mix(in oklab, #F2EFE8 25%, transparent); }
+.dark .border-\[\#131E18\]\/30 { border-color: color-mix(in oklab, #F2EFE8 30%, transparent); }
+.dark .border-\[\#D1DDD2\] { border-color: color-mix(in oklab, #F2EFE8 15%, transparent); }
+.dark .divide-\[\#131E18\]\/10 > * + * { border-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
+.dark .ring-\[\#131E18\]\/10 { --tw-ring-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
