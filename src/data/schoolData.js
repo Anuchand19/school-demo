@@ -442,6 +442,35 @@ export const ADMISSIONS_FAQS = [
 ];
 
 // School Community & Faculty Leadership
+// School leadership: verified names only — founder (memorial plaque + the
+// school's own admissions reel), principal (UDISE+ records), secretary
+// (Chrysalis news report). No correspondent or vice-principal name was found.
+// Photos: only the founder has a real image (taken from the school's own
+// admissions reel); the others use monogram tiles until real photos are supplied.
+export const SCHOOL_LEADERSHIP = [
+  {
+    name: "R. Jayalakshmi",
+    role: "Founder",
+    initials: "RJ",
+    image: "/images/leadership/rj-founder-jayalakshmi.jpg",
+    bio: "Founded R.J Matriculation Higher Secondary School in Vilankurichi in 2007."
+  },
+  {
+    name: "Nirmala N",
+    role: "Principal",
+    initials: "NN",
+    image: null,
+    bio: "Heads the school, guiding learning and daily life from Pre-KG to Std XII."
+  },
+  {
+    name: "R. Anilkumar",
+    role: "School Secretary",
+    initials: "RA",
+    image: null,
+    bio: "School Secretary, supporting the administration and everyday running of the school."
+  }
+];
+
 export const LEADERSHIP_TEAM = [
   {
     name: "Our Teaching Faculty",

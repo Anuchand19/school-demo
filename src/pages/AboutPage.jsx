@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import PageIntro from '../components/PageIntro';
 import { usePageMeta } from '../hooks/usePageMeta';
-import { INSTITUTIONAL_VALUES, LEADERSHIP_TEAM, SCHOOL_INFO } from '../data/schoolData';
+import { INSTITUTIONAL_VALUES, LEADERSHIP_TEAM, SCHOOL_INFO, SCHOOL_LEADERSHIP } from '../data/schoolData';
 import { IMAGES } from '../data/images';
 
 export default function AboutPage() {
@@ -160,13 +160,66 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 04 TEACHING FACULTY: Faculty Teams Across Every Stage */}
+      {/* 04 LEADERSHIP: The people who lead R.J */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
           <div className="max-w-2xl mb-10 sm:mb-16">
             <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
-              04 — TEACHING FACULTY
+              04 — LEADERSHIP
+            </span>
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
+              The people who lead R.J
+            </h2>
+            <p className="text-sm sm:text-base text-[#131E18]/70 font-sans mt-2 sm:mt-3 leading-relaxed">
+              The founder, principal and secretary who guide the school — its vision, its classrooms and its everyday running.
+            </p>
+          </div>
+
+          {/* Leadership Cards */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-8">
+            {SCHOOL_LEADERSHIP.map((person) => (
+              <div key={person.name} className="space-y-4 border-t border-[#131E18]/15 pt-5 sm:pt-6">
+                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-[#F5F2EA] border border-[#131E18]/10 flex items-center justify-center">
+                  {person.image ? (
+                    <img
+                      src={person.image}
+                      alt={person.name}
+                      className="w-full h-full object-cover"
+                      style={{ objectPosition: 'center 30%' }}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <span className="font-serif text-2xl sm:text-3xl text-[#C59A3F]">
+                      {person.initials}
+                    </span>
+                  )}
+                </div>
+                <div>
+                  <h4 className="font-serif text-lg sm:text-xl text-[#131E18] font-normal">
+                    {person.name}
+                  </h4>
+                  <div className="text-xs uppercase tracking-wider text-[#C59A3F] font-sans font-medium mt-0.5">
+                    {person.role}
+                  </div>
+                </div>
+                <p className="text-xs sm:text-sm text-[#131E18]/75 font-sans leading-relaxed">
+                  {person.bio}
+                </p>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+      {/* 05 TEACHING FACULTY: Faculty Teams Across Every Stage */}
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+
+          <div className="max-w-2xl mb-10 sm:mb-16">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+              05 — TEACHING FACULTY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
               Educators across every stage of learning
@@ -216,7 +269,7 @@ export default function AboutPage() {
           
           <div className="max-w-2xl mb-10 sm:mb-16">
             <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
-              05 — OUR COMMUNITY
+              06 — OUR COMMUNITY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
               Students, teachers and families working together

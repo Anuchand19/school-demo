@@ -78,7 +78,7 @@ export default function HomePage() {
       {/* =========================================================================
           01 — HERO SECTION (Section 6 & 7: Simplified, balanced, photographic)
           ========================================================================= */}
-      <section className="relative min-h-[90vh] lg:min-h-screen flex items-center pt-28 pb-20 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 overflow-hidden border-b border-[#131E18]/10">
+      <section className="relative min-h-[90vh] lg:min-h-screen flex items-center pt-28 pb-20 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 overflow-hidden">
         
         {/* Photographic Canvas: Official R.J Campus Building */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
