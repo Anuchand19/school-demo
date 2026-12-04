@@ -47,7 +47,7 @@ export default function LogoJourneyPreloader() {
       >
         <div className="max-w-6xl mx-auto flex items-center justify-between border-b border-[#131E18]/8 pb-3">
           <div className="flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F]/70" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876]/70" />
             <span className="text-[9px] sm:text-[10px] font-sans font-medium tracking-[0.28em] uppercase text-[#131E18]/50">
               R.J School · Institutional Canvas
             </span>
@@ -63,10 +63,10 @@ export default function LogoJourneyPreloader() {
         className="absolute inset-8 sm:inset-14 pointer-events-none select-none transition-opacity duration-500 hidden md:block"
         style={{ opacity: isAnticipating || isTraveling ? 0 : 0.6 }}
       >
-        <span className="absolute top-0 left-0 text-[#C59A3F] font-mono text-xs">+</span>
-        <span className="absolute top-0 right-0 text-[#C59A3F] font-mono text-xs">+</span>
-        <span className="absolute bottom-0 left-0 text-[#C59A3F] font-mono text-xs">+</span>
-        <span className="absolute bottom-0 right-0 text-[#C59A3F] font-mono text-xs">+</span>
+        <span className="absolute top-0 left-0 text-[#C9A876] font-mono text-xs">+</span>
+        <span className="absolute top-0 right-0 text-[#C9A876] font-mono text-xs">+</span>
+        <span className="absolute bottom-0 left-0 text-[#C9A876] font-mono text-xs">+</span>
+        <span className="absolute bottom-0 right-0 text-[#C9A876] font-mono text-xs">+</span>
       </div>
 
       {/* =========================================================================
@@ -86,7 +86,7 @@ export default function LogoJourneyPreloader() {
           </h1>
           
           {/* Gold Accent Line */}
-          <div className="w-7 h-[1.5px] bg-[#C59A3F] mx-auto opacity-80" />
+          <div className="w-7 h-[1.5px] bg-[#C9A876] mx-auto opacity-80" />
 
           <p className="text-[9.5px] sm:text-[10.5px] font-sans font-semibold tracking-[0.28em] uppercase text-[#131E18]/70">
             EXCELLENCE THROUGH EDUCATION
@@ -118,7 +118,7 @@ export default function LogoJourneyPreloader() {
         {/* Razor-thin 1px Gold Line */}
         <div className="w-full h-[1px] bg-[#131E18]/10 relative overflow-hidden mt-2.5">
           <div 
-            className="h-full bg-[#C59A3F] transition-all duration-75 ease-out"
+            className="h-full bg-[#C9A876] transition-all duration-75 ease-out"
             style={{ width: `${progress}%` }}
           />
         </div>

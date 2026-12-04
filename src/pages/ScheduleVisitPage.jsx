@@ -76,7 +76,7 @@ export default function ScheduleVisitPage() {
         <div className="mb-6 sm:mb-8">
           <Link
             to="/admissions"
-            className="inline-flex items-center gap-2 text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#131E18]/70 hover:text-[#C59A3F] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+            className="inline-flex items-center gap-2 text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#131E18]/70 hover:text-[#C9A876] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
           >
             <span>← BACK TO ADMISSIONS</span>
           </Link>
@@ -88,8 +88,8 @@ export default function ScheduleVisitPage() {
           {/* LEFT COLUMN: Campus Visit Information & Tour Ethos */}
           <ScrollReveal className="lg:col-span-5 space-y-6 sm:space-y-8" delay={40}>
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#131E18]/5 border border-[#131E18]/10 text-[10px] font-sans font-semibold uppercase tracking-[0.26em] text-[#C59A3F] mb-3 sm:mb-4">
-                <Sparkles className="w-3 h-3 text-[#C59A3F]" />
+              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#131E18]/5 border border-[#131E18]/10 text-[10px] font-sans font-semibold uppercase tracking-[0.26em] text-[#C9A876] mb-3 sm:mb-4">
+                <Sparkles className="w-3 h-3 text-[#C9A876]" />
                 <span>{SCHOOL_INFO.name} · {SCHOOL_INFO.cityCountry.toUpperCase()}</span>
               </div>
               <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal leading-[1.15] tracking-tight">
@@ -102,7 +102,7 @@ export default function ScheduleVisitPage() {
 
             {/* Introductory Narrative on Campus Experience */}
             <div className="p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-4">
-              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C59A3F] block">
+              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block">
                 THE CAMPUS EXPERIENCE
               </span>
               <p className="text-xs sm:text-sm text-[#131E18]/80 font-sans leading-relaxed">
@@ -110,19 +110,19 @@ export default function ScheduleVisitPage() {
               </p>
               <ul className="space-y-2.5 text-xs sm:text-sm text-[#131E18]/80 font-sans">
                 <li className="flex items-start gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F] mt-2 shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876] mt-2 shrink-0" />
                   <span>Naturally illuminated studio classrooms and collaborative breakout spaces</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F] mt-2 shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876] mt-2 shrink-0" />
                   <span>Advanced scientific laboratories, creative arts ateliers, and performance venues</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F] mt-2 shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876] mt-2 shrink-0" />
                   <span>Open green courtyards, sports fields, and student wellness amenities</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F] mt-2 shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876] mt-2 shrink-0" />
                   <span>An informal discussion with our admissions team regarding curriculum and values</span>
                 </li>
               </ul>
@@ -130,13 +130,13 @@ export default function ScheduleVisitPage() {
 
             {/* Visiting Hours & Campus Address */}
             <div className="p-6 bg-white border border-[#131E18]/10 space-y-5">
-              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C59A3F] block">
+              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block">
                 VISITING SCHEDULE & DETAILS
               </span>
               
               <div className="space-y-3.5 text-xs sm:text-sm text-[#131E18]/80 font-sans">
                 <div className="flex items-start gap-3">
-                  <Clock className="w-4 h-4 text-[#C59A3F] shrink-0 mt-0.5" />
+                  <Clock className="w-4 h-4 text-[#C9A876] shrink-0 mt-0.5" />
                   <div>
                     <strong className="block text-[#131E18] font-medium">Visiting Hours:</strong>
                     <span className="text-[#131E18]/70 block">Monday – Saturday: 9:30 AM – 5:00 PM</span>
@@ -145,7 +145,7 @@ export default function ScheduleVisitPage() {
                 </div>
 
                 <div className="flex items-start gap-3 pt-2 border-t border-[#131E18]/10">
-                  <MapPin className="w-4 h-4 text-[#C59A3F] shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#C9A876] shrink-0 mt-0.5" />
                   <div>
                     <strong className="block text-[#131E18] font-medium">Campus Location:</strong>
                     <span className="text-[#131E18]/70">{SCHOOL_INFO.location}</span>
@@ -153,13 +153,13 @@ export default function ScheduleVisitPage() {
                 </div>
 
                 <div className="flex items-start gap-3 pt-2 border-t border-[#131E18]/10">
-                  <Phone className="w-4 h-4 text-[#C59A3F] shrink-0 mt-0.5" />
+                  <Phone className="w-4 h-4 text-[#C9A876] shrink-0 mt-0.5" />
                   <div>
                     <strong className="block text-[#131E18] font-medium">Admissions Desk Direct:</strong>
-                    <a href={`tel:${SCHOOL_INFO.phone}`} className="text-[#131E18]/70 hover:text-[#C59A3F] transition-colors block">
+                    <a href={`tel:${SCHOOL_INFO.phone}`} className="text-[#131E18]/70 hover:text-[#C9A876] transition-colors block">
                       {SCHOOL_INFO.phone}
                     </a>
-                    <a href={`mailto:${SCHOOL_INFO.email}`} className="text-[#131E18]/70 hover:text-[#C59A3F] transition-colors block">
+                    <a href={`mailto:${SCHOOL_INFO.email}`} className="text-[#131E18]/70 hover:text-[#C9A876] transition-colors block">
                       {SCHOOL_INFO.email}
                     </a>
                   </div>
@@ -168,14 +168,14 @@ export default function ScheduleVisitPage() {
             </div>
 
             {/* Direct Link to Application */}
-            <div className="p-4 bg-[#FAF8F5] border border-dashed border-[#C59A3F]/50 flex items-center justify-between gap-4 card-interactive">
+            <div className="p-4 bg-[#FAF8F5] border border-dashed border-[#C9A876]/50 flex items-center justify-between gap-4 card-interactive">
               <div>
                 <span className="block font-medium text-[#131E18] text-xs">Ready to initiate an application?</span>
                 <span className="block text-[11px] text-[#131E18]/60">Complete your student candidate profile directly.</span>
               </div>
               <Link
                 to="/admissions/apply"
-                className="btn-interactive shrink-0 text-xs font-semibold tracking-wider uppercase text-[#C59A3F] hover:text-[#131E18] transition-colors flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] py-1 px-2"
+                className="btn-interactive shrink-0 text-xs font-semibold tracking-wider uppercase text-[#C9A876] hover:text-[#131E18] transition-colors flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] py-1 px-2"
               >
                 <span>Apply Now</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -188,7 +188,7 @@ export default function ScheduleVisitPage() {
             <div className="bg-white border border-[#131E18]/15 shadow-sm relative overflow-hidden">
               {/* Gold Top Accent Line */}
               <div className="h-1.5 w-full bg-[#131E18] flex">
-                <div className="h-full w-1/3 bg-[#C59A3F]" />
+                <div className="h-full w-1/3 bg-[#C9A876]" />
               </div>
 
               {submitted ? (
@@ -199,7 +199,7 @@ export default function ScheduleVisitPage() {
                   </div>
 
                   <div className="space-y-2">
-                    <span className="text-[11px] uppercase tracking-[0.24em] text-[#C59A3F] font-sans font-semibold">
+                    <span className="text-[11px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold">
                       VISIT REQUEST REGISTERED
                     </span>
                     <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18]">
@@ -242,13 +242,13 @@ export default function ScheduleVisitPage() {
                   <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
                     <Link
                       to="/admissions"
-                      className="btn-primary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                      className="btn-primary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
                     >
                       Return to Admissions
                     </Link>
                     <button
                       onClick={handleReset}
-                      className="btn-secondary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                      className="btn-secondary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
                     >
                       Request Another Visit
                     </button>
@@ -279,13 +279,13 @@ export default function ScheduleVisitPage() {
                             type="button"
                             key={type.id}
                             onClick={() => setFormData({ ...formData, visitType: type.id })}
-                            className={`card-interactive p-3.5 text-left border transition-all cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+                            className={`card-interactive p-3.5 text-left border transition-all cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${
                               isSelected
-                                ? 'bg-[#131E18] text-[#FAF8F5] border-[#131E18] shadow-md ring-1 ring-[#C59A3F]/50 -translate-y-0.5'
-                                : 'bg-[#FAF8F5]/60 text-[#131E18] border-[#131E18]/20 hover:border-[#C59A3F] hover:bg-[#FAF8F5]'
+                                ? 'bg-[#131E18] text-[#FAF8F5] border-[#131E18] shadow-md ring-1 ring-[#C9A876]/50 -translate-y-0.5'
+                                : 'bg-[#FAF8F5]/60 text-[#131E18] border-[#131E18]/20 hover:border-[#C9A876] hover:bg-[#FAF8F5]'
                             }`}
                           >
-                            <span className={`block font-serif text-sm font-medium ${isSelected ? 'text-[#C59A3F]' : 'text-[#131E18]'}`}>
+                            <span className={`block font-serif text-sm font-medium ${isSelected ? 'text-[#C9A876]' : 'text-[#131E18]'}`}>
                               {type.title}
                             </span>
                             <span className={`block text-[11px] mt-1 leading-snug ${isSelected ? 'text-white/70' : 'text-[#131E18]/60'}`}>
@@ -313,7 +313,7 @@ export default function ScheduleVisitPage() {
                         value={formData.parentName}
                         onChange={(e) => setFormData({ ...formData, parentName: e.target.value })}
                         placeholder="e.g. Lakshmi Rao"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
 
@@ -331,7 +331,7 @@ export default function ScheduleVisitPage() {
                         value={formData.studentName}
                         onChange={(e) => setFormData({ ...formData, studentName: e.target.value })}
                         placeholder="e.g. Siddharth Rao"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
                   </div>
@@ -352,7 +352,7 @@ export default function ScheduleVisitPage() {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="name@domain.com"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
 
@@ -370,7 +370,7 @@ export default function ScheduleVisitPage() {
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         placeholder="+91 422 266 8806"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
                   </div>
@@ -388,7 +388,7 @@ export default function ScheduleVisitPage() {
                         id="visit-grade"
                         value={formData.currentGrade}
                         onChange={(e) => setFormData({ ...formData, currentGrade: e.target.value })}
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
                         <option value="Early Years (Pre-KG – UKG · Ages 3–5)">Early Years (Pre-KG – UKG · Ages 3–5)</option>
                         <option value="Primary (Std I–V)">Primary (Std I–V)</option>
@@ -409,7 +409,7 @@ export default function ScheduleVisitPage() {
                         id="visit-count"
                         value={formData.visitorCount}
                         onChange={(e) => setFormData({ ...formData, visitorCount: e.target.value })}
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
                         <option value="1 Visitor">1 Visitor (Student or Parent)</option>
                         <option value="2 Visitors">2 Visitors (Student + Parent)</option>
@@ -435,7 +435,7 @@ export default function ScheduleVisitPage() {
                         min={todayStr}
                         value={formData.preferredDate}
                         onChange={(e) => setFormData({ ...formData, preferredDate: e.target.value })}
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       />
                     </div>
 
@@ -450,7 +450,7 @@ export default function ScheduleVisitPage() {
                         id="visit-time"
                         value={formData.preferredTime}
                         onChange={(e) => setFormData({ ...formData, preferredTime: e.target.value })}
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
                         <option value="Morning · 10:00 AM">Morning · 10:00 AM</option>
                         <option value="Mid-day · 11:30 AM">Mid-day · 11:30 AM</option>
@@ -474,7 +474,7 @@ export default function ScheduleVisitPage() {
                       value={formData.notes}
                       onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
                       placeholder="Let us know what specific aspects of our campus, curriculum, arts facilities, or athletic centers you would especially like to explore..."
-                      className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 resize-none"
+                      className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 resize-none"
                     />
                   </div>
 

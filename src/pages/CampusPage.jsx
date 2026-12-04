@@ -29,8 +29,8 @@ export default function CampusPage() {
       <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-3xl mb-12 sm:mb-16 lg:mb-20" delay={40}>
           <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
-            <span className="w-5 h-[1.5px] bg-[#C59A3F] animate-draw-line" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+            <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
               CAMPUS AREAS
             </span>
           </div>
@@ -75,7 +75,7 @@ export default function CampusPage() {
                 {/* Narrative & Category Label */}
                 <div className={`lg:col-span-5 space-y-3 sm:space-y-4 ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}>
                   <div className="flex items-center gap-3">
-                    <span className="font-serif text-2xl sm:text-3xl text-[#C59A3F] font-light">
+                    <span className="font-serif text-2xl sm:text-3xl text-[#C9A876] font-light">
                       0{idx + 1}
                     </span>
                     <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.24em] uppercase text-[#131E18]/50">
@@ -92,7 +92,7 @@ export default function CampusPage() {
                   </p>
 
                   <div className="pt-2 text-xs font-sans text-[#131E18]/60 border-t border-[#131E18]/10 flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F] shrink-0" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876] shrink-0" />
                     <span>{section.caption}</span>
                   </div>
                 </div>
@@ -112,11 +112,11 @@ export default function CampusPage() {
       <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] text-center">
         <ScrollReveal className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6" delay={40}>
           <div className="flex items-center justify-center gap-2.5">
-            <span className="w-4 h-[1.5px] bg-[#C59A3F]" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block">
+            <span className="w-4 h-[1.5px] bg-[#C9A876]" />
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
               VISIT IN PERSON
             </span>
-            <span className="w-4 h-[1.5px] bg-[#C59A3F]" />
+            <span className="w-4 h-[1.5px] bg-[#C9A876]" />
           </div>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal">
             Experience our spaces firsthand

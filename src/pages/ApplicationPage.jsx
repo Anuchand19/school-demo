@@ -49,7 +49,7 @@ export default function ApplicationPage() {
         <div className="mb-6 sm:mb-8">
           <Link
             to="/admissions"
-            className="inline-flex items-center gap-2 text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#131E18]/70 hover:text-[#C59A3F] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+            className="inline-flex items-center gap-2 text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#131E18]/70 hover:text-[#C9A876] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
           >
             <span>← BACK TO ADMISSIONS</span>
           </Link>
@@ -61,8 +61,8 @@ export default function ApplicationPage() {
           {/* LEFT COLUMN: Institutional Overview & Application Guidance */}
           <ScrollReveal className="lg:col-span-5 space-y-6 sm:space-y-8" delay={40}>
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#131E18]/5 border border-[#131E18]/10 text-[10px] font-sans font-semibold uppercase tracking-[0.26em] text-[#C59A3F] mb-3 sm:mb-4">
-                <Sparkles className="w-3 h-3 text-[#C59A3F]" />
+              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#131E18]/5 border border-[#131E18]/10 text-[10px] font-sans font-semibold uppercase tracking-[0.26em] text-[#C9A876] mb-3 sm:mb-4">
+                <Sparkles className="w-3 h-3 text-[#C9A876]" />
                 <span>{SCHOOL_INFO.name} · {SCHOOL_INFO.cityCountry.toUpperCase()}</span>
               </div>
               <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal leading-[1.15] tracking-tight">
@@ -75,7 +75,7 @@ export default function ApplicationPage() {
 
             {/* Application Progression Guide */}
             <div className="p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-5">
-              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C59A3F] block">
+              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block">
                 APPLICATION STAGES
               </span>
               <div className="space-y-4">
@@ -124,27 +124,27 @@ export default function ApplicationPage() {
                   ADMISSIONS DESK ASSISTANCE
                 </span>
                 <p className="flex items-center gap-2.5 text-[#131E18]">
-                  <Phone className="w-4 h-4 text-[#C59A3F] shrink-0" />
-                  <a href={`tel:${SCHOOL_INFO.phone}`} className="hover:text-[#C59A3F] transition-colors">
+                  <Phone className="w-4 h-4 text-[#C9A876] shrink-0" />
+                  <a href={`tel:${SCHOOL_INFO.phone}`} className="hover:text-[#C9A876] transition-colors">
                     {SCHOOL_INFO.phone}
                   </a>
                 </p>
                 <p className="flex items-center gap-2.5 text-[#131E18]">
-                  <Mail className="w-4 h-4 text-[#C59A3F] shrink-0" />
-                  <a href={`mailto:${SCHOOL_INFO.email}`} className="hover:text-[#C59A3F] transition-colors">
+                  <Mail className="w-4 h-4 text-[#C9A876] shrink-0" />
+                  <a href={`mailto:${SCHOOL_INFO.email}`} className="hover:text-[#C9A876] transition-colors">
                     {SCHOOL_INFO.email}
                   </a>
                 </p>
               </div>
 
-              <div className="p-4 bg-[#FAF8F5] border border-dashed border-[#C59A3F]/50 flex items-center justify-between gap-4 card-interactive">
+              <div className="p-4 bg-[#FAF8F5] border border-dashed border-[#C9A876]/50 flex items-center justify-between gap-4 card-interactive">
                 <div>
                   <span className="block font-medium text-[#131E18] text-xs">Want to see the campus first?</span>
                   <span className="block text-[11px] text-[#131E18]/60">Book an in-person tour before submitting.</span>
                 </div>
                 <Link
                   to="/admissions/visit"
-                  className="btn-interactive shrink-0 text-xs font-semibold tracking-wider uppercase text-[#C59A3F] hover:text-[#131E18] transition-colors flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] py-1 px-2"
+                  className="btn-interactive shrink-0 text-xs font-semibold tracking-wider uppercase text-[#C9A876] hover:text-[#131E18] transition-colors flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] py-1 px-2"
                 >
                   <span>Schedule Visit</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -158,7 +158,7 @@ export default function ApplicationPage() {
             <div className="bg-white border border-[#131E18]/15 shadow-sm relative overflow-hidden">
               {/* Gold Top Accent Line */}
               <div className="h-1.5 w-full bg-[#131E18] flex">
-                <div className="h-full w-1/3 bg-[#C59A3F]" />
+                <div className="h-full w-1/3 bg-[#C9A876]" />
               </div>
 
               {submitted ? (
@@ -169,7 +169,7 @@ export default function ApplicationPage() {
                   </div>
 
                   <div className="space-y-2">
-                    <span className="text-[11px] uppercase tracking-[0.24em] text-[#C59A3F] font-sans font-semibold">
+                    <span className="text-[11px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold">
                       DOSSIER INITIATED
                     </span>
                     <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18]">
@@ -209,13 +209,13 @@ export default function ApplicationPage() {
                   <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
                     <Link
                       to="/admissions"
-                      className="btn-primary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                      className="btn-primary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
                     >
                       Return to Admissions
                     </Link>
                     <button
                       onClick={handleReset}
-                      className="btn-secondary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                      className="btn-secondary btn-interactive w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
                     >
                       Submit Another Application
                     </button>
@@ -249,7 +249,7 @@ export default function ApplicationPage() {
                         value={formData.studentName}
                         onChange={(e) => setFormData({ ...formData, studentName: e.target.value })}
                         placeholder="e.g. Siddharth Rao"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
 
@@ -267,7 +267,7 @@ export default function ApplicationPage() {
                         value={formData.parentName}
                         onChange={(e) => setFormData({ ...formData, parentName: e.target.value })}
                         placeholder="e.g. Lakshmi Rao"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
                   </div>
@@ -288,7 +288,7 @@ export default function ApplicationPage() {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="name@domain.com"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
 
@@ -306,7 +306,7 @@ export default function ApplicationPage() {
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         placeholder="+91 422 266 8806"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
                   </div>
@@ -324,7 +324,7 @@ export default function ApplicationPage() {
                         id="apply-stage"
                         value={formData.stageOfEntry}
                         onChange={(e) => setFormData({ ...formData, stageOfEntry: e.target.value })}
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
                         <option value="Early Years (Pre-KG – UKG · Ages 3–5)">Early Years (Pre-KG – UKG · Ages 3–5)</option>
                         <option value="Primary (Std I–V)">Primary (Std I–V)</option>
@@ -345,7 +345,7 @@ export default function ApplicationPage() {
                         id="apply-session"
                         value={formData.session}
                         onChange={(e) => setFormData({ ...formData, session: e.target.value })}
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
                         <option value="2026–2027 Session">2026–2027 Session (Current)</option>
                         <option value="2027–2028 Session">2027–2028 Session (Upcoming)</option>
@@ -368,7 +368,7 @@ export default function ApplicationPage() {
                       value={formData.notes}
                       onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
                       placeholder="Share details regarding the candidate’s interests, sports, arts passions, language preferences, or any specific questions for the admissions committee..."
-                      className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 resize-none"
+                      className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 resize-none"
                     />
                   </div>
 

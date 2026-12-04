@@ -135,12 +135,12 @@ export default function HomePage() {
               }}
             >
               <div className="flex items-center gap-3">
-                <span className="w-5 sm:w-6 h-[1.5px] bg-[#C59A3F] animate-draw-line" />
+                <span className="w-5 sm:w-6 h-[1.5px] bg-[#C9A876] animate-draw-line" />
                 <span className="text-xs sm:text-sm font-sans font-bold tracking-[0.24em] uppercase text-[#131E18]">
                   R.J
                 </span>
               </div>
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C59A3F] block pl-8 sm:pl-9">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block pl-8 sm:pl-9">
                 EXCELLENCE THROUGH EDUCATION
               </span>
             </div>
@@ -180,11 +180,11 @@ export default function HomePage() {
             >
               <Link to="/about" className="btn-primary group">
                 <span>EXPLORE R.J</span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
               <Link to="/admissions/apply" className="hero-keep-dark-btn btn-secondary group">
                 <span>ADMISSIONS</span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
               </Link>
             </div>
 
@@ -201,8 +201,8 @@ export default function HomePage() {
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
-              <span className="w-5 h-[1.5px] bg-[#C59A3F]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+              <span className="w-5 h-[1.5px] bg-[#C9A876]" />
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
                 ABOUT R.J
               </span>
             </div>
@@ -231,7 +231,7 @@ export default function HomePage() {
                     }`}
                   >
                     <span className={`font-serif text-2xl sm:text-3xl font-light shrink-0 ${
-                      isActive ? 'text-[#C59A3F]' : 'text-[#131E18]/30'
+                      isActive ? 'text-[#C9A876]' : 'text-[#131E18]/30'
                     }`}>
                       {pillar.number}
                     </span>
@@ -258,7 +258,7 @@ export default function HomePage() {
                   loading="lazy"
                 />
                 <div className="absolute bottom-4 left-4 right-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-4 py-2 border border-white/10 text-white">
-                  <span className="text-[10px] uppercase tracking-[0.24em] text-[#C59A3F] font-sans font-semibold block">
+                  <span className="text-[10px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold block">
                     EDUCATIONAL MENTORSHIP
                   </span>
                   <p className="font-serif text-sm font-normal text-white/90">
@@ -269,7 +269,7 @@ export default function HomePage() {
               <div className="pt-6">
                 <Link to="/about" className="btn-secondary group">
                   <span>LEARN MORE ABOUT OUR ETHOS</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+                  <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
                 </Link>
               </div>
             </div>
@@ -288,8 +288,8 @@ export default function HomePage() {
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
-              <span className="w-5 h-[1.5px] bg-[#C59A3F]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+              <span className="w-5 h-[1.5px] bg-[#C9A876]" />
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
                 ACADEMICS
               </span>
             </div>
@@ -317,7 +317,7 @@ export default function HomePage() {
                       className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                       loading="lazy"
                     />
-                    <div className="caption-pill absolute top-3 left-3 bg-[#131E18]/85 backdrop-blur-md text-[#C59A3F]">
+                    <div className="caption-pill absolute top-3 left-3 bg-[#131E18]/85 backdrop-blur-md text-[#C9A876]">
                       {stage.stage}
                     </div>
                   </div>
@@ -326,7 +326,7 @@ export default function HomePage() {
                     <h3 className="font-serif text-xl lg:text-2xl text-[#131E18] font-normal leading-snug">
                       {stage.title}
                     </h3>
-                    <div className="text-[11px] uppercase tracking-[0.16em] text-[#C59A3F] font-sans font-semibold">
+                    <div className="text-[11px] uppercase tracking-[0.16em] text-[#C9A876] font-sans font-semibold">
                       {stage.grades}
                     </div>
                     <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
@@ -338,10 +338,10 @@ export default function HomePage() {
                 <div className="pt-6 border-t border-[#131E18]/10 mt-6">
                   <Link 
                     to={stage.link}
-                    className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] font-semibold text-[#131E18] hover:text-[#C59A3F] transition-colors"
+                    className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] font-semibold text-[#131E18] hover:text-[#C9A876] transition-colors"
                   >
                     <span>EXPLORE STAGE</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+                    <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
                   </Link>
                 </div>
               </article>
@@ -351,7 +351,7 @@ export default function HomePage() {
           <div className="mt-12 text-center">
             <Link to="/academics" className="btn-primary group">
               <span>EXPLORE COMPLETE CURRICULUM</span>
-              <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+              <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
             </Link>
           </div>
 
@@ -367,8 +367,8 @@ export default function HomePage() {
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
-              <span className="w-5 h-[1.5px] bg-[#C59A3F]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+              <span className="w-5 h-[1.5px] bg-[#C9A876]" />
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
                 OUR CAMPUS
               </span>
             </div>
@@ -391,7 +391,7 @@ export default function HomePage() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#131E18]/85 via-transparent to-transparent pointer-events-none" />
             <div className="absolute bottom-6 left-6 right-6 sm:bottom-8 sm:left-8 z-20 flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-white">
               <div className="space-y-1">
-                <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C59A3F] font-sans font-semibold block">
+                <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C9A876] font-sans font-semibold block">
                   MAIN CAMPUS ARCHITECTURE
                 </span>
                 <p className="font-serif text-lg sm:text-2xl text-white font-normal">
@@ -400,29 +400,29 @@ export default function HomePage() {
               </div>
               <Link to="/campus" className="btn-secondary group !bg-white/10 !border-white/30 !text-white hover:!bg-white/20">
                 <span>VIEW CAMPUS SPACES</span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
             </div>
           </div>
 
           {/* Three Purposeful Architectural Highlights */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 pt-8 sm:pt-10">
-            <div className="border-l-2 border-[#C59A3F] pl-4 sm:pl-5 space-y-1.5">
-              <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#C59A3F] font-semibold">01 · STUDIOS</span>
+            <div className="border-l-2 border-[#C9A876] pl-4 sm:pl-5 space-y-1.5">
+              <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#C9A876] font-semibold">01 · STUDIOS</span>
               <h4 className="font-serif text-lg text-[#131E18] font-normal">Learning Studios & Library</h4>
               <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
                 Bright, light-filled rooms with furniture arranged for group work and focused study.
               </p>
             </div>
             <div className="border-l-2 border-[#131E18]/20 pl-4 sm:pl-5 space-y-1.5">
-              <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#C59A3F] font-semibold">02 · LABORATORIES</span>
+              <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#C9A876] font-semibold">02 · LABORATORIES</span>
               <h4 className="font-serif text-lg text-[#131E18] font-normal">Science & Technology Labs</h4>
               <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
                 Science and computer laboratories for practical learning.
               </p>
             </div>
             <div className="border-l-2 border-[#131E18]/20 pl-4 sm:pl-5 space-y-1.5">
-              <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#C59A3F] font-semibold">03 · GROUNDS</span>
+              <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#C9A876] font-semibold">03 · GROUNDS</span>
               <h4 className="font-serif text-lg text-[#131E18] font-normal">Courtyards & Gathering Grounds</h4>
               <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
                 Open-air community spaces for assemblies, athletic activity, and peer dialogue.
@@ -442,8 +442,8 @@ export default function HomePage() {
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
-              <span className="w-5 h-[1.5px] bg-[#C59A3F]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+              <span className="w-5 h-[1.5px] bg-[#C9A876]" />
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
                 STUDENT LIFE
               </span>
             </div>
@@ -468,7 +468,7 @@ export default function HomePage() {
                   loading="lazy"
                 />
                 <div className="img-unified-overlay" />
-                <div className="absolute top-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C59A3F] rounded-sm">
+                <div className="absolute top-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876] rounded-sm">
                   COMMUNITY & STUDENT SPIRIT
                 </div>
               </div>
@@ -477,7 +477,7 @@ export default function HomePage() {
             {/* Narrative & 3 Core Facets */}
             <div className="lg:col-span-5 space-y-6">
               <div className="space-y-4">
-                <div className="border-l-2 border-[#C59A3F] pl-4 space-y-1">
+                <div className="border-l-2 border-[#C9A876] pl-4 space-y-1">
                   <h4 className="font-serif text-xl text-[#131E18] font-normal">Athletics & Well-being</h4>
                   <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
                     Athletics, football and team games on the school playground, cultivating resilience, discipline, and healthy team spirit.
@@ -524,8 +524,8 @@ export default function HomePage() {
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
-              <span className="w-5 h-[1.5px] bg-[#C59A3F]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+              <span className="w-5 h-[1.5px] bg-[#C9A876]" />
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
                 EVENTS & COMMUNITY
               </span>
             </div>
@@ -549,14 +549,14 @@ export default function HomePage() {
                   className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                   loading="lazy"
                 />
-                <div className="absolute top-3 left-3 bg-[#131E18]/90 backdrop-blur-md px-3 py-1 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C59A3F]">
+                <div className="absolute top-3 left-3 bg-[#131E18]/90 backdrop-blur-md px-3 py-1 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876]">
                   FEATURED EVENT
                 </div>
               </div>
 
               <div className="space-y-2 pt-1">
                 <div className="flex items-center gap-3 text-[10px] font-sans uppercase tracking-[0.2em]">
-                  <span className="text-[#C59A3F] font-semibold">{STUDENT_EVENTS[0].category}</span>
+                  <span className="text-[#C9A876] font-semibold">{STUDENT_EVENTS[0].category}</span>
                   <span className="text-[#131E18]/30">•</span>
                   <span className="text-[#131E18]/60">{STUDENT_EVENTS[0].date}</span>
                 </div>
@@ -579,10 +579,10 @@ export default function HomePage() {
                 {STUDENT_EVENTS.slice(1, 4).map((evt, idx) => (
                   <div key={idx} className="py-4 space-y-1.5 group">
                     <div className="flex items-center justify-between text-[10px] font-sans uppercase tracking-[0.18em]">
-                      <span className="text-[#C59A3F] font-semibold">{evt.category}</span>
+                      <span className="text-[#C9A876] font-semibold">{evt.category}</span>
                       <span className="text-[#131E18]/50">{evt.date}</span>
                     </div>
-                    <h4 className="font-serif text-base sm:text-lg text-[#131E18] font-normal leading-snug group-hover:text-[#C59A3F] transition-colors">
+                    <h4 className="font-serif text-base sm:text-lg text-[#131E18] font-normal leading-snug group-hover:text-[#C9A876] transition-colors">
                       {evt.title}
                     </h4>
                     <p className="text-xs text-[#131E18]/65 font-sans leading-relaxed">
@@ -595,7 +595,7 @@ export default function HomePage() {
               <div className="pt-4">
                 <Link to="/events" className="btn-secondary group w-full justify-center">
                   <span>VIEW ALL EVENTS & TRADITIONS</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+                  <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
                 </Link>
               </div>
             </div>
@@ -616,8 +616,8 @@ export default function HomePage() {
             {/* Left Narrative */}
             <div className="lg:col-span-6 space-y-6">
               <div className="flex items-center gap-3">
-                <span className="w-5 h-[1.5px] bg-[#C59A3F]" />
-                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+                <span className="w-5 h-[1.5px] bg-[#C9A876]" />
+                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
                   ADMISSIONS
                 </span>
               </div>
@@ -634,11 +634,11 @@ export default function HomePage() {
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
                 <Link to="/admissions/apply" className="btn-primary group">
                   <span>START YOUR APPLICATION</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+                  <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
                 </Link>
                 <Link to="/admissions/visit" className="btn-secondary group">
                   <span>SCHEDULE A VISIT</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
+                  <ArrowUpRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
                 </Link>
               </div>
             </div>
@@ -652,7 +652,7 @@ export default function HomePage() {
                   className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                   loading="lazy"
                 />
-                <div className="absolute bottom-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C59A3F]">
+                <div className="absolute bottom-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876]">
                   R.J CAMPUS · WELCOME PAVILION
                 </div>
               </div>

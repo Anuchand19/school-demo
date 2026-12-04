@@ -13,7 +13,7 @@ export default function NotFoundPage() {
   return (
     <div className="min-h-[70vh] flex items-center justify-center pt-32 pb-20 px-6 sm:px-8 bg-[#FAF8F5]">
       <div className="max-w-xl mx-auto text-center space-y-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#F5F2EA] border border-[#131E18]/10 text-[#C59A3F] text-xs font-sans uppercase tracking-[0.24em] font-semibold">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#F5F2EA] border border-[#131E18]/10 text-[#C9A876] text-xs font-sans uppercase tracking-[0.24em] font-semibold">
           <span>Error 404</span>
         </div>
 
@@ -31,7 +31,7 @@ export default function NotFoundPage() {
             className="btn-primary"
           >
             <span>Return to Homepage</span>
-            <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F]" />
+            <ArrowRight className="w-3.5 h-3.5 text-[#C9A876]" />
           </Link>
           <Link
             to="/admissions"

@@ -10,8 +10,8 @@
   --color-brand-cream: #FAF8F5;
   --color-brand-cream-muted: #F5F2EA;
   --color-brand-cream-dark: #EAE4D6;
-  --color-brand-gold: #C59A3F;
-  --color-brand-gold-hover: #B38933;
+  --color-brand-gold: #C9A876;
+  --color-brand-gold-hover: #B29468;
   --color-brand-sage: #7C9283;
   --color-brand-sage-light: #E7EDE7;
   --color-brand-sage-border: #D1DDD2;
@@ -360,7 +360,7 @@ html.dark { --mask-bg: #101713; }
 .group:hover .card-arrow-shift,
 .card-sports:hover .card-arrow-shift {
   transform: translateX(4px);
-  color: #C59A3F;
+  color: #C9A876;
 }
 
 /* Image Scroll Reveal State (0 -> 1 opacity, 0.97 -> 1 scale, 24px -> 0 translateY) */
@@ -431,7 +431,7 @@ html.dark { --mask-bg: #101713; }
 
 /* Subtle selection & scrollbar */
 ::selection {
-  background-color: rgba(197, 154, 63, 0.25);
+  background-color: rgba(201, 168, 118, 0.25);
   color: #131E18;
 }
 
@@ -517,7 +517,7 @@ html.dark { --mask-bg: #101713; }
 }
 
 /* Dark mode for the plain-CSS button system and scrollbar */
-.dark .btn-primary { background-color: #C59A3F; color: #131E18; border-color: #C59A3F; }
+.dark .btn-primary { background-color: #C9A876; color: #131E18; border-color: #C9A876; }
 .dark .btn-primary:hover { background-color: #D4A84D; }
 .dark .btn-secondary { color: #F2EFE8; border-color: rgba(242, 239, 232, 0.35); }
 .dark .btn-secondary:hover { border-color: #F2EFE8; background-color: #1E2A23; }
@@ -540,7 +540,7 @@ html.dark { --mask-bg: #101713; }
 .dark footer .text-white\/60 { color: rgba(255, 255, 255, 0.8); }
 
 /* Events date pill: the dark ink pill vanishes against the dark card — lift it with a gold edge */
-.dark .event-date-pill { background-color: #24332B; border: 1px solid rgba(197, 154, 63, 0.45); }
+.dark .event-date-pill { background-color: #24332B; border: 1px solid rgba(201, 168, 118, 0.45); }
 
 /* Contact map: dim the bright embed in dark mode so it stops clashing with the page */
 .dark .contact-map iframe { filter: brightness(0.85) contrast(0.95); }

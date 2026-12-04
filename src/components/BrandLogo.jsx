@@ -163,7 +163,7 @@ export default function BrandLogo({
   return (
     <Link 
       to="/" 
-      className="group inline-flex items-center gap-3 sm:gap-3.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+      className="group inline-flex items-center gap-3 sm:gap-3.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
       aria-label={`${SCHOOL_INFO.name} - ${SCHOOL_INFO.tagline}`}
     >
       {/* Official R.J School Crest / Emblem Reserved Slot */}

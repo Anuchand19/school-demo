@@ -29,7 +29,7 @@ export default function EventsPage() {
       {/* Featured Institutional Events List */}
       <section className="py-16 sm:py-24 lg:py-32 border-b border-[#131E18]/10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <ScrollReveal className="max-w-2xl mb-12 sm:mb-16">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-2">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
             ANNUAL FIXTURES
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -65,10 +65,10 @@ export default function EventsPage() {
                 <div className={`lg:col-span-6 space-y-4 ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}>
                   <div className="flex items-center gap-3">
                     <span className="event-date-pill caption-pill gap-1.5 bg-[#131E18] text-[#FAF8F5] rounded-sm">
-                      <Calendar className="w-3 h-3 text-[#C59A3F]" />
+                      <Calendar className="w-3 h-3 text-[#C9A876]" />
                       {event.date}
                     </span>
-                    <span className="text-[11px] uppercase tracking-wider font-sans text-[#C59A3F] font-semibold">
+                    <span className="text-[11px] uppercase tracking-wider font-sans text-[#C9A876] font-semibold">
                       {event.category}
                     </span>
                   </div>
@@ -82,7 +82,7 @@ export default function EventsPage() {
                   </p>
 
                   <div className="pt-2 flex items-center gap-2 text-xs font-sans text-[#131E18]/60">
-                    <MapPin className="w-3.5 h-3.5 text-[#C59A3F]" />
+                    <MapPin className="w-3.5 h-3.5 text-[#C9A876]" />
                     <span>R.J Main Campus · Coimbatore</span>
                   </div>
                 </div>
@@ -95,7 +95,7 @@ export default function EventsPage() {
       {/* Logical User Journey Next Step */}
       <section className="py-16 sm:py-24 bg-[#FAF8F5] text-center">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
             VISIT AN EVENT
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#131E18] font-normal">

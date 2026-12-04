@@ -43,8 +43,8 @@ export default function SportsPage() {
         {/* Hero Content Container */}
         <div className="relative z-10 max-w-5xl mx-auto px-5 sm:px-8 lg:px-12 py-20 sm:py-32 text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 bg-[#FAF8F5]/10 backdrop-blur-md border border-white/15 text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] mb-6 sm:mb-8 rounded-full animate-fade-up">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F] animate-pulse" />
+          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 bg-[#FAF8F5]/10 backdrop-blur-md border border-white/15 text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] mb-6 sm:mb-8 rounded-full animate-fade-up">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876] animate-pulse" />
             <span>{SPORTS_PROGRAM_DATA.hero.tagline}</span>
           </div>
 
@@ -77,7 +77,7 @@ export default function SportsPage() {
         </div>
 
         {/* Bottom Editorial Accent Strip */}
-        <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#C59A3F]/50 to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#C9A876]/50 to-transparent" />
       </section>
 
       {/* ==================================================
@@ -104,7 +104,7 @@ export default function SportsPage() {
             {/* Right Column: Heading, Narrative & 6 Athletic Virtues */}
             <div className="lg:col-span-6 space-y-6 sm:space-y-8">
               <ScrollReveal delay={50}>
-                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-2">
+                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
                   01 — ATHLETIC PHILOSOPHY
                 </span>
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal leading-tight tracking-tight">
@@ -120,7 +120,7 @@ export default function SportsPage() {
                 {SPORTS_PROGRAM_DATA.introduction.values.map((v, idx) => (
                   <div key={idx} className="p-3.5 bg-[#F5F2EA] border border-[#131E18]/10 rounded-none space-y-1">
                     <div className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F]" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876]" />
                       <h4 className="font-sans font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#131E18]">
                         {v.name}
                       </h4>
@@ -156,7 +156,7 @@ export default function SportsPage() {
           
           {/* Section Header */}
           <ScrollReveal className="max-w-3xl mb-12 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
               02 — SPORTS DISCIPLINES
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -189,14 +189,14 @@ export default function SportsPage() {
                     {sport.season}
                   </div>
                   <div className="absolute bottom-3 right-3 z-30 card-arrow-shift text-white/90">
-                    <ArrowRight className="w-4 h-4 text-[#C59A3F]" />
+                    <ArrowRight className="w-4 h-4 text-[#C9A876]" />
                   </div>
                 </div>
 
                 {/* Card Content with Subtle Upward Motion on Hover */}
                 <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-3 card-text-shift">
                   <div>
-                    <div className="text-[10px] uppercase tracking-[0.2em] text-[#C59A3F] font-sans font-semibold mb-1">
+                    <div className="text-[10px] uppercase tracking-[0.2em] text-[#C9A876] font-sans font-semibold mb-1">
                       {sport.grades}
                     </div>
                     <h3 className="font-serif text-xl sm:text-2xl text-[#131E18] font-normal leading-snug">
@@ -233,7 +233,7 @@ export default function SportsPage() {
           
           {/* Header */}
           <ScrollReveal className="max-w-3xl mb-12 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
               03 — R.J IN NUMBERS
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#FAF8F5] font-normal tracking-tight">
@@ -252,7 +252,7 @@ export default function SportsPage() {
                 delay={idx * 60}
                 className="space-y-2 p-5 sm:p-6 bg-white/[0.04] border border-white/10 rounded-none backdrop-blur-sm card-sports"
               >
-                <div className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#C59A3F] font-normal tracking-tight flex items-baseline">
+                <div className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#C9A876] font-normal tracking-tight flex items-baseline">
                   <AnimatedCounter end={item.number} suffix={item.suffix} />
                 </div>
                 <div className="text-xs uppercase tracking-[0.18em] font-sans font-semibold text-white/90">
@@ -277,7 +277,7 @@ export default function SportsPage() {
           
           {/* Header */}
           <ScrollReveal className="max-w-3xl mb-12 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
               04 — INFRASTRUCTURE
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -314,7 +314,7 @@ export default function SportsPage() {
                 {/* Facility Narrative */}
                 <div className="p-6 space-y-3 flex-1 flex flex-col justify-between card-text-shift">
                   <div className="space-y-1.5">
-                    <span className="text-[10px] uppercase tracking-[0.2em] text-[#C59A3F] font-sans font-semibold block">
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-[#C9A876] font-sans font-semibold block">
                       {facility.specs}
                     </span>
                     <h3 className="font-serif text-xl sm:text-2xl text-[#131E18] font-normal">
@@ -328,7 +328,7 @@ export default function SportsPage() {
                   <div className="pt-3 border-t border-[#131E18]/10 flex items-center justify-between text-xs text-[#131E18]/60 font-sans">
                     <span>{facility.category}</span>
                     <span className="card-arrow-shift text-[#131E18] font-medium flex items-center gap-1">
-                      View Ground <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F]" />
+                      View Ground <ArrowRight className="w-3.5 h-3.5 text-[#C9A876]" />
                     </span>
                   </div>
                 </div>
@@ -359,7 +359,7 @@ export default function SportsPage() {
 
         {/* Content */}
         <div className="relative z-10 max-w-3xl mx-auto px-5 sm:px-8 space-y-6">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-[#C59A3F] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-[#C9A876] block">
             NEXT STEPS
           </span>
           <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-[#FAF8F5] font-normal tracking-tight">
@@ -371,7 +371,7 @@ export default function SportsPage() {
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               to="/admissions/visit"
-              className="w-full sm:w-auto btn-primary !bg-[#C59A3F] !border-[#C59A3F] !text-[#131E18] hover:!bg-[#D4A84D]"
+              className="w-full sm:w-auto btn-primary !bg-[#C9A876] !border-[#C9A876] !text-[#131E18] hover:!bg-[#D4A84D]"
             >
               <span>Explore Our Sports Programme</span>
               <span className="btn-arrow !text-[#131E18]" aria-hidden="true">→</span>

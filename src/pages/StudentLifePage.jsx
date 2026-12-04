@@ -29,8 +29,8 @@ export default function StudentLifePage() {
       <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-2xl mb-12 sm:mb-16" delay={40}>
           <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
-            <span className="w-5 h-[1.5px] bg-[#C59A3F] animate-draw-line" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+            <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
               ACTIVITIES & PROGRAMS
             </span>
           </div>
@@ -77,7 +77,7 @@ export default function StudentLifePage() {
                 {/* Narrative */}
                 <div className={`lg:col-span-5 space-y-3 sm:space-y-4 ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}>
                   <div className="flex items-center gap-3">
-                    <span className="font-serif text-2xl sm:text-3xl text-[#C59A3F] font-light">
+                    <span className="font-serif text-2xl sm:text-3xl text-[#C9A876] font-light">
                       0{idx + 1}
                     </span>
                     <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.24em] uppercase text-[#131E18]/50">
@@ -89,7 +89,7 @@ export default function StudentLifePage() {
                     {domain.title}
                   </h3>
 
-                  <div className="py-2 px-3 sm:px-3.5 bg-[#F5F2EA] border-l-2 border-[#C59A3F] text-xs font-sans font-medium text-[#131E18]">
+                  <div className="py-2 px-3 sm:px-3.5 bg-[#F5F2EA] border-l-2 border-[#C9A876] text-xs font-sans font-medium text-[#131E18]">
                     {domain.subcategories}
                   </div>
 
@@ -119,8 +119,8 @@ export default function StudentLifePage() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 sm:mb-16 pb-4 sm:pb-6 border-b border-[#131E18]/15">
             <div>
               <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
-                <span className="w-5 h-[1.5px] bg-[#C59A3F] animate-draw-line" />
-                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+                <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
+                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
                   CAMPUS CALENDAR
                 </span>
               </div>
@@ -137,7 +137,7 @@ export default function StudentLifePage() {
                 className="card-interactive py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-start sm:items-center hover:bg-[#FAF8F5]/60 transition-colors px-3 sm:px-4"
               >
                 <div className="sm:col-span-3">
-                  <span className="font-serif text-xl sm:text-2xl text-[#C59A3F] font-normal block">
+                  <span className="font-serif text-xl sm:text-2xl text-[#C9A876] font-normal block">
                     {event.date}
                   </span>
                   <span className="text-[10px] uppercase tracking-[0.2em] font-sans text-[#131E18]/50">
@@ -167,8 +167,8 @@ export default function StudentLifePage() {
           
           <div className="max-w-2xl mb-10 sm:mb-16">
             <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
-              <span className="w-5 h-[1.5px] bg-[#C59A3F] animate-draw-line" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+              <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
                 STORIES FROM CAMPUS
               </span>
             </div>
@@ -201,11 +201,11 @@ export default function StudentLifePage() {
                   </div>
                 </div>
                 <div className="flex items-center gap-3 text-[10px] uppercase tracking-wider font-sans">
-                  <span className="text-[#C59A3F] font-semibold">{story.category}</span>
+                  <span className="text-[#C9A876] font-semibold">{story.category}</span>
                   <span className="text-[#131E18]/40">•</span>
                   <span className="text-[#131E18]/60">{story.date}</span>
                 </div>
-                <h3 className="font-serif text-lg sm:text-xl lg:text-2xl text-[#131E18] font-normal leading-snug group-hover:text-[#C59A3F] transition-colors">
+                <h3 className="font-serif text-lg sm:text-xl lg:text-2xl text-[#131E18] font-normal leading-snug group-hover:text-[#C9A876] transition-colors">
                   {story.title}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#131E18]/75 font-sans leading-relaxed">
@@ -222,11 +222,11 @@ export default function StudentLifePage() {
       <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] text-center">
         <ScrollReveal className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6" delay={40}>
           <div className="flex items-center justify-center gap-2.5">
-            <span className="w-4 h-[1.5px] bg-[#C59A3F]" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block">
+            <span className="w-4 h-[1.5px] bg-[#C9A876]" />
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
               READY TO JOIN US?
             </span>
-            <span className="w-4 h-[1.5px] bg-[#C59A3F]" />
+            <span className="w-4 h-[1.5px] bg-[#C9A876]" />
           </div>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal">
             Your journey begins with admissions

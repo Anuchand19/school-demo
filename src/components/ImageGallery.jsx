@@ -81,7 +81,7 @@ export default function ImageGallery({
         {/* Gallery Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 sm:mb-16 pb-4 sm:pb-6 border-b border-[#131E18]/15">
           <div>
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
               CAMPUS & COMMUNITY GALLERY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -102,7 +102,7 @@ export default function ImageGallery({
               <div
                 key={item.id || idx}
                 onClick={() => openLightbox(idx)}
-                className={`${colSpan} group card-sports cursor-pointer relative overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]`}
+                className={`${colSpan} group card-sports cursor-pointer relative overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]`}
                 tabIndex={0}
                 role="button"
                 aria-label={`View larger image: ${item.title}`}
@@ -129,8 +129,8 @@ export default function ImageGallery({
                   <div className="img-unified-overlay z-15" />
 
                   {/* Interactive VIEW -> Badge on Hover */}
-                  <div className="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 px-3 py-1.5 rounded-full bg-[#131E18]/85 backdrop-blur-md text-[#FAF8F5] border border-[#C59A3F]/40 opacity-0 group-hover:opacity-100 -translate-y-1 group-hover:translate-y-0 transition-all duration-300 flex items-center gap-1.5 shadow-lg">
-                    <span className="text-[10px] font-sans font-bold tracking-[0.16em] uppercase text-[#C59A3F]">
+                  <div className="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 px-3 py-1.5 rounded-full bg-[#131E18]/85 backdrop-blur-md text-[#FAF8F5] border border-[#C9A876]/40 opacity-0 group-hover:opacity-100 -translate-y-1 group-hover:translate-y-0 transition-all duration-300 flex items-center gap-1.5 shadow-lg">
+                    <span className="text-[10px] font-sans font-bold tracking-[0.16em] uppercase text-[#C9A876]">
                       VIEW
                     </span>
                     <span className="text-xs text-[#FAF8F5] card-arrow-shift">
@@ -140,7 +140,7 @@ export default function ImageGallery({
 
                   {/* Card Label Lockup with subtle upward lift */}
                   <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 right-3 z-20 text-[#FAF8F5] space-y-0.5 pointer-events-none card-text-shift">
-                    <span className="text-[9px] sm:text-[10px] tracking-[0.2em] uppercase text-[#C59A3F] font-sans font-semibold block">
+                    <span className="text-[9px] sm:text-[10px] tracking-[0.2em] uppercase text-[#C9A876] font-sans font-semibold block">
                       {item.category}
                     </span>
                     <h3 className="font-serif text-base sm:text-lg text-white font-normal truncate">
@@ -169,7 +169,7 @@ export default function ImageGallery({
           {/* Top Bar: Counter & Close */}
           <div className="flex items-center justify-between text-white max-w-7xl mx-auto w-full pb-3 border-b border-white/10">
             <div className="flex items-center gap-3">
-              <span className="text-xs uppercase tracking-[0.24em] font-sans text-[#C59A3F] font-semibold">
+              <span className="text-xs uppercase tracking-[0.24em] font-sans text-[#C9A876] font-semibold">
                 R.J OFFICIAL GALLERY
               </span>
               <span className="text-white/40 text-xs hidden sm:inline">•</span>
@@ -180,7 +180,7 @@ export default function ImageGallery({
 
             <button
               onClick={closeLightbox}
-              className="p-2 min-h-[44px] min-w-[44px] flex items-center justify-center text-white/70 hover:text-white hover:bg-white/10 rounded-full transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+              className="p-2 min-h-[44px] min-w-[44px] flex items-center justify-center text-white/70 hover:text-white hover:bg-white/10 rounded-full transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
               aria-label="Close image lightbox"
             >
               <X className="w-6 h-6" />
@@ -195,7 +195,7 @@ export default function ImageGallery({
                 e.stopPropagation();
                 showPrev();
               }}
-              className="absolute left-2 sm:left-4 z-10 p-2 sm:p-3 min-h-[44px] min-w-[44px] rounded-full bg-[#131E18]/80 hover:bg-[#131E18] text-white/80 hover:text-[#C59A3F] border border-white/15 transition-all cursor-pointer flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+              className="absolute left-2 sm:left-4 z-10 p-2 sm:p-3 min-h-[44px] min-w-[44px] rounded-full bg-[#131E18]/80 hover:bg-[#131E18] text-white/80 hover:text-[#C9A876] border border-white/15 transition-all cursor-pointer flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
               aria-label="Previous photograph"
             >
               <ChevronLeft className="w-6 h-6 sm:w-7 sm:h-7" />
@@ -219,7 +219,7 @@ export default function ImageGallery({
                 e.stopPropagation();
                 showNext();
               }}
-              className="absolute right-2 sm:right-4 z-10 p-2 sm:p-3 min-h-[44px] min-w-[44px] rounded-full bg-[#131E18]/80 hover:bg-[#131E18] text-white/80 hover:text-[#C59A3F] border border-white/15 transition-all cursor-pointer flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+              className="absolute right-2 sm:right-4 z-10 p-2 sm:p-3 min-h-[44px] min-w-[44px] rounded-full bg-[#131E18]/80 hover:bg-[#131E18] text-white/80 hover:text-[#C9A876] border border-white/15 transition-all cursor-pointer flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
               aria-label="Next photograph"
             >
               <ChevronRight className="w-6 h-6 sm:w-7 sm:h-7" />

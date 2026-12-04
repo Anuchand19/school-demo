@@ -34,7 +34,7 @@ export default function AdmissionsPage() {
       {/* Why Families Choose R.J */}
       <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
         <div className="max-w-2xl mb-10 sm:mb-16">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
             THE {SCHOOL_INFO.name} EXPERIENCE
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -44,7 +44,7 @@ export default function AdmissionsPage() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-10 divide-y md:divide-y-0 md:divide-x divide-[#131E18]/15">
           <div className="space-y-2.5 sm:space-y-3 pt-3 md:pt-0 md:pr-8">
-            <span className="text-xs uppercase tracking-widest text-[#C59A3F] font-sans font-semibold">
+            <span className="text-xs uppercase tracking-widest text-[#C9A876] font-sans font-semibold">
               01 · Curiosity & Character
             </span>
             <h3 className="font-serif text-xl sm:text-2xl text-[#131E18] font-normal">
@@ -56,7 +56,7 @@ export default function AdmissionsPage() {
           </div>
 
           <div className="space-y-2.5 sm:space-y-3 pt-5 md:pt-0 md:px-8">
-            <span className="text-xs uppercase tracking-widest text-[#C59A3F] font-sans font-semibold">
+            <span className="text-xs uppercase tracking-widest text-[#C9A876] font-sans font-semibold">
               02 · Pre-KG to Std XII
             </span>
             <h3 className="font-serif text-xl sm:text-2xl text-[#131E18] font-normal">
@@ -68,7 +68,7 @@ export default function AdmissionsPage() {
           </div>
 
           <div className="space-y-2.5 sm:space-y-3 pt-5 md:pt-0 md:pl-8">
-            <span className="text-xs uppercase tracking-widest text-[#C59A3F] font-sans font-semibold">
+            <span className="text-xs uppercase tracking-widest text-[#C9A876] font-sans font-semibold">
               03 · Purposeful Environment
             </span>
             <h3 className="font-serif text-xl sm:text-2xl text-[#131E18] font-normal">
@@ -86,7 +86,7 @@ export default function AdmissionsPage() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
               ADMISSIONS PROCESS
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -100,7 +100,7 @@ export default function AdmissionsPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 border-t border-[#131E18]/15 pt-6 sm:pt-8">
             {ADMISSIONS_4_STEPS.map((step) => (
               <div key={step.step} className="space-y-2.5 sm:space-y-3 p-5 sm:p-6 bg-[#FAF8F5] border border-[#131E18]/10">
-                <span className="font-serif text-3xl sm:text-5xl text-[#C59A3F] font-light block">
+                <span className="font-serif text-3xl sm:text-5xl text-[#C9A876] font-light block">
                   {step.step}
                 </span>
                 <h3 className="font-serif text-xl sm:text-2xl text-[#131E18] font-normal tracking-wide">
@@ -121,7 +121,7 @@ export default function AdmissionsPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start">
           
           <div className="lg:col-span-5 space-y-3 sm:space-y-4">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
               CHECKLIST
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18] font-normal leading-tight">
@@ -135,7 +135,7 @@ export default function AdmissionsPage() {
           <div className="lg:col-span-7 bg-[#F5F2EA] p-6 sm:p-8 lg:p-10 border border-[#131E18]/10 space-y-3">
             {REQUIRED_DOCUMENTS_LIST.map((doc, idx) => (
               <div key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-[#131E18]/80 font-sans">
-                <CheckCircle2 className="w-4 h-4 text-[#C59A3F] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-4 h-4 text-[#C9A876] shrink-0 mt-0.5" />
                 <span>{doc}</span>
               </div>
             ))}
@@ -147,7 +147,7 @@ export default function AdmissionsPage() {
       {/* FREQUENTLY ASKED QUESTIONS */}
       <section className="py-16 sm:py-24 lg:py-32 max-w-4xl mx-auto px-5 sm:px-8 border-b border-[#131E18]/10">
         <div className="text-center mb-10 sm:mb-16">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
             QUESTIONS & ANSWERS
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -165,14 +165,14 @@ export default function AdmissionsPage() {
               >
                 <button
                   onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
-                  className="w-full p-4 sm:p-6 text-left flex items-center justify-between gap-4 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] min-h-[44px]"
+                  className="w-full p-4 sm:p-6 text-left flex items-center justify-between gap-4 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] min-h-[44px]"
                   aria-expanded={isOpen}
                 >
                   <span className="font-serif text-base sm:text-lg lg:text-xl text-[#131E18] font-normal leading-snug">
                     {faq.q}
                   </span>
                   <span className="p-1 rounded-full text-[#131E18]/60 shrink-0">
-                    {isOpen ? <ChevronUp className="w-4 h-4 sm:w-5 sm:h-5 text-[#C59A3F]" /> : <ChevronDown className="w-4 h-4 sm:w-5 sm:h-5" />}
+                    {isOpen ? <ChevronUp className="w-4 h-4 sm:w-5 sm:h-5 text-[#C9A876]" /> : <ChevronDown className="w-4 h-4 sm:w-5 sm:h-5" />}
                   </span>
                 </button>
 
@@ -195,7 +195,7 @@ export default function AdmissionsPage() {
       {/* Finish with: BOOK A VISIT & START AN APPLICATION */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] text-center">
         <div className="max-w-3xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
             TAKE THE NEXT STEP
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal">

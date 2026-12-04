@@ -77,7 +77,7 @@ export default function ContactPage() {
           {/* Left Column: Campus Information */}
           <div className="lg:col-span-5 space-y-6 sm:space-y-8">
             <div className="space-y-2">
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
                 CAMPUS DETAILS
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18] font-normal">
@@ -87,18 +87,18 @@ export default function ContactPage() {
 
             <div className="space-y-4 text-sm sm:text-base text-[#131E18]/80 font-sans leading-relaxed">
               <p className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-[#C59A3F] shrink-0 mt-1" />
+                <MapPin className="w-4 h-4 text-[#C9A876] shrink-0 mt-1" />
                 <span>{SCHOOL_INFO.fullAddress}</span>
               </p>
               <p className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-[#C59A3F] shrink-0" />
-                <a href={`tel:${SCHOOL_INFO.phone}`} className="hover:text-[#C59A3F] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
+                <Phone className="w-4 h-4 text-[#C9A876] shrink-0" />
+                <a href={`tel:${SCHOOL_INFO.phone}`} className="hover:text-[#C9A876] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">
                   {SCHOOL_INFO.phone}
                 </a>
               </p>
               <p className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-[#C59A3F] shrink-0" />
-                <a href={`mailto:${SCHOOL_INFO.email}`} className="hover:text-[#C59A3F] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
+                <Mail className="w-4 h-4 text-[#C9A876] shrink-0" />
+                <a href={`mailto:${SCHOOL_INFO.email}`} className="hover:text-[#C9A876] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">
                   {SCHOOL_INFO.email}
                 </a>
               </p>
@@ -106,7 +106,7 @@ export default function ContactPage() {
 
             <div className="p-5 sm:p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-2 text-xs font-sans">
               <div className="flex items-center gap-2 text-[#131E18] font-semibold uppercase tracking-wider">
-                <Clock className="w-4 h-4 text-[#C59A3F]" />
+                <Clock className="w-4 h-4 text-[#C9A876]" />
                 <span>Admissions Office Hours</span>
               </div>
               <p className="text-[#131E18]/70 leading-relaxed pl-6">
@@ -142,7 +142,7 @@ export default function ContactPage() {
                       setSubmitted(false);
                       setFormData({ parentName: '', studentName: '', email: '', phone: '', grade: 'Primary (Std I–V)', message: '' });
                     }}
-                    className="btn-primary w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                    className="btn-primary w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
                   >
                     Submit Another Enquiry
                   </button>
@@ -151,7 +151,7 @@ export default function ContactPage() {
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-6" noValidate>
                 <div className="space-y-1">
-                  <span className="text-[10px] uppercase tracking-[0.26em] text-[#C59A3F] font-sans font-semibold block">
+                  <span className="text-[10px] uppercase tracking-[0.26em] text-[#C9A876] font-sans font-semibold block">
                     ONLINE ENQUIRY
                   </span>
                   <h3 className="font-serif text-xl sm:text-2xl lg:text-3xl text-[#131E18] font-normal">
@@ -325,7 +325,7 @@ export default function ContactPage() {
       <section className="py-16 sm:py-24 bg-[#F5F2EA]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="max-w-2xl mb-8 sm:mb-12">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.26em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.26em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
               CAMPUS LOCATION
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18] font-normal">
@@ -351,7 +351,7 @@ export default function ContactPage() {
               className="btn-secondary group"
             >
               <span>OPEN IN GOOGLE MAPS</span>
-              <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+              <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
             </a>
             <span className="text-xs text-[#131E18]/60 font-sans">{SCHOOL_INFO.fullAddress} · Plus code QWFG+QCJ</span>
           </div>

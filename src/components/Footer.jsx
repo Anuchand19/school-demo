@@ -25,7 +25,7 @@ export default function Footer() {
               <span className="font-serif text-5xl sm:text-7xl md:text-8xl font-light tracking-[0.08em] sm:tracking-[0.12em] text-[#FAF8F5] leading-none">
                 {SCHOOL_INFO.name}
               </span>
-              <span className="text-xs sm:text-sm uppercase tracking-[0.24em] font-sans text-[#C59A3F] font-semibold mt-2.5 sm:mt-3">
+              <span className="text-xs sm:text-sm uppercase tracking-[0.24em] font-sans text-[#C9A876] font-semibold mt-2.5 sm:mt-3">
                 {SCHOOL_INFO.tagline}
               </span>
             </div>
@@ -39,14 +39,14 @@ export default function Footer() {
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
               <Link
                 to="/admissions/visit"
-                className="btn-interactive group w-full sm:w-auto px-6 py-3.5 min-h-[44px] border border-white/20 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] hover:border-[#C59A3F] hover:text-[#C59A3F] transition-all cursor-pointer flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                className="btn-interactive group w-full sm:w-auto px-6 py-3.5 min-h-[44px] border border-white/20 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-all cursor-pointer flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
               >
                 <span>Book a Visit</span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
               <Link
                 to="/admissions/apply"
-                className="btn-interactive group w-full sm:w-auto px-7 py-3.5 min-h-[44px] bg-[#C59A3F] text-[#131E18] text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#D4A84D] transition-all cursor-pointer shadow-sm flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5]"
+                className="btn-interactive group w-full sm:w-auto px-7 py-3.5 min-h-[44px] bg-[#C9A876] text-[#131E18] text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#D4A84D] transition-all cursor-pointer shadow-sm flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5]"
               >
                 <span>Apply Now</span>
                 <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -60,62 +60,62 @@ export default function Footer() {
           
           {/* Navigation Links */}
           <div className="lg:col-span-3 space-y-3 sm:space-y-4">
-            <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C59A3F] font-sans font-semibold">
+            <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C9A876] font-sans font-semibold">
               NAVIGATION
             </h4>
             <ul className="grid grid-cols-2 sm:grid-cols-1 gap-y-1.5 text-xs sm:text-sm text-white/70 font-sans">
               <li>
-                <Link to="/" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Home</Link>
+                <Link to="/" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Home</Link>
               </li>
               <li>
-                <Link to="/about" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">About</Link>
+                <Link to="/about" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">About</Link>
               </li>
               <li>
-                <Link to="/academics" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Academics</Link>
+                <Link to="/academics" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Academics</Link>
               </li>
               <li>
-                <Link to="/sports" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Sports</Link>
+                <Link to="/sports" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Sports</Link>
               </li>
               <li>
-                <Link to="/facilities" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Facilities</Link>
+                <Link to="/facilities" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Facilities</Link>
               </li>
               <li>
-                <Link to="/events" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Events</Link>
+                <Link to="/events" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Events</Link>
               </li>
               <li>
-                <Link to="/gallery" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Gallery</Link>
+                <Link to="/gallery" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Gallery</Link>
               </li>
               <li>
-                <Link to="/student-life" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Student Life</Link>
+                <Link to="/student-life" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Student Life</Link>
               </li>
               <li>
-                <Link to="/admissions" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Admissions</Link>
+                <Link to="/admissions" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Admissions</Link>
               </li>
               <li>
-                <Link to="/contact" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Contact</Link>
+                <Link to="/contact" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">Contact</Link>
               </li>
             </ul>
           </div>
 
           {/* Direct Institutional Contacts */}
           <div className="lg:col-span-4 space-y-3 sm:space-y-4">
-            <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C59A3F] font-sans font-semibold">
+            <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C9A876] font-sans font-semibold">
               CONTACT DETAILS
             </h4>
             <div className="space-y-3 text-xs sm:text-sm text-white/70 font-sans leading-relaxed">
               <p className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#C59A3F] shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#C9A876] shrink-0 mt-0.5" />
                 <span>{SCHOOL_INFO.fullAddress}</span>
               </p>
               <p className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#C59A3F] shrink-0" />
-                <a href={`tel:${SCHOOL_INFO.phone}`} className="hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
+                <Phone className="w-4 h-4 text-[#C9A876] shrink-0" />
+                <a href={`tel:${SCHOOL_INFO.phone}`} className="hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">
                   {SCHOOL_INFO.phone}
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#C59A3F] shrink-0" />
-                <a href={`mailto:${SCHOOL_INFO.email}`} className="hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] break-all min-w-0">
+                <Mail className="w-4 h-4 text-[#C9A876] shrink-0" />
+                <a href={`mailto:${SCHOOL_INFO.email}`} className="hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] break-all min-w-0">
                   {SCHOOL_INFO.email}
                 </a>
               </p>
@@ -124,35 +124,35 @@ export default function Footer() {
 
           {/* Quick Actions & Social Icons */}
           <div className="lg:col-span-3 space-y-3 sm:space-y-4">
-            <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C59A3F] font-sans font-semibold">
+            <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C9A876] font-sans font-semibold">
               QUICK ACTIONS
             </h4>
             <div className="space-y-2 font-sans text-xs sm:text-sm">
               <Link
                 to="/admissions/visit"
-                className="block py-1 text-white/80 hover:text-[#C59A3F] transition-colors text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                className="block py-1 text-white/80 hover:text-[#C9A876] transition-colors text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
               >
                 → Book a Campus Visit
               </Link>
               <Link
                 to="/admissions/apply"
-                className="block py-1 text-white/80 hover:text-[#C59A3F] transition-colors text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                className="block py-1 text-white/80 hover:text-[#C9A876] transition-colors text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
               >
                 → Start Admission Application
               </Link>
               <Link
                 to="/admissions"
-                className="block py-1 text-white/80 hover:text-[#C59A3F] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                className="block py-1 text-white/80 hover:text-[#C9A876] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
               >
                 → Review Admissions Roadmap
               </Link>
             </div>
 
             <div className="pt-3 border-t border-white/10 flex items-center space-x-5 text-xs text-white/60">
-              <a href="https://instagram.com/rjmhss07" target="_blank" rel="noreferrer" className="hover:text-[#C59A3F] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
+              <a href="https://instagram.com/rjmhss07" target="_blank" rel="noreferrer" className="hover:text-[#C9A876] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">
                 Instagram
               </a>
-              <a href="https://youtube.com/@rjmhss" target="_blank" rel="noreferrer" className="hover:text-[#C59A3F] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
+              <a href="https://youtube.com/@rjmhss" target="_blank" rel="noreferrer" className="hover:text-[#C9A876] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]">
                 YouTube
               </a>
             </div>
@@ -160,11 +160,11 @@ export default function Footer() {
 
           {/* Institution Status & Identity */}
           <div className="lg:col-span-2 space-y-3">
-            <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C59A3F] font-sans font-semibold">
+            <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C9A876] font-sans font-semibold">
               INSTITUTION
             </h4>
             <div className="p-3 bg-white/5 border border-white/10 text-[11px] text-white/60 leading-relaxed font-sans">
-              <span className="text-[#C59A3F] block font-semibold mb-1">{SCHOOL_INFO.name}</span>
+              <span className="text-[#C9A876] block font-semibold mb-1">{SCHOOL_INFO.name}</span>
               {SCHOOL_INFO.tagline}
               <span className="block mt-1 text-white/45">Est. 2007 · Vilankurichi, Coimbatore</span>
             </div>

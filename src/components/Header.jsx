@@ -24,7 +24,7 @@ function NavItem({ link, idx, location, headerRevealed, isSettled, overDark, kee
           ? 'color 300ms cubic-bezier(0.22,1,0.36,1)'
           : `opacity 300ms ease-out ${40 + idx * 30}ms, transform 300ms ease-out ${40 + idx * 30}ms, color 300ms cubic-bezier(0.22,1,0.36,1)`
       }}
-      className={`group relative text-[10px] xl:text-[11px] 2xl:text-[11.5px] tracking-[0.14em] xl:tracking-[0.18em] uppercase font-semibold font-sans py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${keepDark ? 'header-keep-dark' : ''} ${
+      className={`group relative text-[10px] xl:text-[11px] 2xl:text-[11.5px] tracking-[0.14em] xl:tracking-[0.18em] uppercase font-semibold font-sans py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${keepDark ? 'header-keep-dark' : ''} ${
         isCurrentActive
           ? overDark ? 'text-[#FAF8F5]' : 'text-[#131E18]'
           : overDark ? 'text-[#FAF8F5]/70 hover:text-[#FAF8F5]' : 'text-[#131E18]/70 hover:text-[#131E18]'
@@ -35,11 +35,11 @@ function NavItem({ link, idx, location, headerRevealed, isSettled, overDark, kee
       </span>
       {/* Active Solid Underline */}
       {isCurrentActive && (
-        <span className={`absolute -bottom-1 left-0 right-0 h-[2px] transition-all duration-200 ${overDark ? 'bg-[#C59A3F]' : 'bg-[#131E18]'}`} />
+        <span className={`absolute -bottom-1 left-0 right-0 h-[2px] transition-all duration-200 ${overDark ? 'bg-[#C9A876]' : 'bg-[#131E18]'}`} />
       )}
       {/* Hover Animated Gold Underline (Expands smoothly from left) */}
       {!isCurrentActive && (
-        <span className="absolute -bottom-1 left-0 w-0 h-[1.5px] bg-[#C59A3F] transition-all duration-300 ease-out group-hover:w-full" />
+        <span className="absolute -bottom-1 left-0 w-0 h-[1.5px] bg-[#C9A876] transition-all duration-300 ease-out group-hover:w-full" />
       )}
     </NavLink>
   );
@@ -214,7 +214,7 @@ export default function Header() {
             <ThemeToggle overDark={overDark} keepDark={atTopBright} />
             <Link
               to="/admissions/visit"
-              className={`text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans hover:text-[#C59A3F] hover:-translate-y-0.5 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+              className={`text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans hover:text-[#C9A876] hover:-translate-y-0.5 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${
                 overDark ? 'text-[#FAF8F5]/85' : 'text-[#131E18]/80'
               } ${atTopBright ? 'header-keep-dark' : ''}`}
             >
@@ -222,14 +222,14 @@ export default function Header() {
             </Link>
             <Link
               to="/admissions/apply"
-              className={`group relative inline-flex items-center gap-2.5 text-[11px] tracking-[0.2em] uppercase font-bold font-sans hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] px-5 py-2.5 min-h-[44px] transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] shadow-sm hover:shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+              className={`group relative inline-flex items-center gap-2.5 text-[11px] tracking-[0.2em] uppercase font-bold font-sans hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] px-5 py-2.5 min-h-[44px] transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] shadow-sm hover:shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${
                 overDark
-                  ? 'text-[#131E18] bg-[#C59A3F] hover:bg-[#D4A84D]'
+                  ? 'text-[#131E18] bg-[#C9A876] hover:bg-[#D4A84D]'
                   : 'text-[#FAF8F5] bg-[#131E18] hover:bg-[#1A2821]'
               }`}
             >
               <span>APPLY</span>
-              <ArrowUpRight className={`w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-0.5 ${overDark ? 'text-[#131E18]' : 'text-[#C59A3F]'}`} />
+              <ArrowUpRight className={`w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-0.5 ${overDark ? 'text-[#131E18]' : 'text-[#C9A876]'}`} />
             </Link>
           </div>
 
@@ -238,9 +238,9 @@ export default function Header() {
             <ThemeToggle overDark={overDark} keepDark={atTopBright} />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${atTopBright ? 'header-keep-dark' : ''} ${
+              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${atTopBright ? 'header-keep-dark' : ''} ${
                 overDark
-                  ? 'border-white/30 text-[#FAF8F5] hover:border-[#C59A3F]'
+                  ? 'border-white/30 text-[#FAF8F5] hover:border-[#C9A876]'
                   : 'border-[#131E18]/20 text-[#131E18] hover:border-[#131E18]'
               }`}
               aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
@@ -252,7 +252,7 @@ export default function Header() {
               </span>
               <div className="w-4 h-4 relative flex items-center justify-center">
                 {mobileMenuOpen ? (
-                  <X className="w-4 h-4 text-[#C59A3F]" />
+                  <X className="w-4 h-4 text-[#C9A876]" />
                 ) : (
                   <Menu className={`w-4 h-4 ${overDark ? 'text-[#FAF8F5]' : 'text-[#131E18]'}`} />
                 )}
@@ -276,20 +276,20 @@ export default function Header() {
           <BrandLogo variant="light" isHeaderLogo={false} />
           <button
             onClick={() => setMobileMenuOpen(false)}
-            className="min-h-[44px] min-w-[44px] px-3 py-2 flex items-center justify-center gap-2 border border-white/20 text-[#FAF8F5] hover:border-[#C59A3F] hover:text-[#C59A3F] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+            className="min-h-[44px] min-w-[44px] px-3 py-2 flex items-center justify-center gap-2 border border-white/20 text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
             aria-label="Close navigation menu"
           >
             <span className="text-[11px] font-sans font-semibold tracking-[0.2em] uppercase">
               CLOSE
             </span>
-            <X className="w-4 h-4 text-[#C59A3F]" />
+            <X className="w-4 h-4 text-[#C9A876]" />
           </button>
         </div>
 
         {/* Navigation List & Actions */}
         <div className="flex-1 overflow-y-auto px-6 sm:px-8 py-8 flex flex-col justify-between space-y-8">
           <div className="space-y-6">
-            <span className="text-[10px] tracking-[0.3em] uppercase text-[#C59A3F] font-sans font-semibold block">
+            <span className="text-[10px] tracking-[0.3em] uppercase text-[#C9A876] font-sans font-semibold block">
               INSTITUTIONAL NAVIGATION
             </span>
             <nav className="space-y-1.5">
@@ -304,11 +304,11 @@ export default function Header() {
                     <NavLink
                       to={link.path}
                       onClick={() => setMobileMenuOpen(false)}
-                      className={`min-h-[44px] flex items-center font-serif text-2xl sm:text-3xl transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] px-2 py-1 ${
-                        isCurrentActive ? 'text-[#C59A3F] italic pl-4' : 'text-[#FAF8F5]/90 hover:text-[#C59A3F]'
+                      className={`min-h-[44px] flex items-center font-serif text-2xl sm:text-3xl transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] px-2 py-1 ${
+                        isCurrentActive ? 'text-[#C9A876] italic pl-4' : 'text-[#FAF8F5]/90 hover:text-[#C9A876]'
                       }`}
                     >
-                      <span className="text-xs font-sans tracking-widest text-[#C59A3F]/70 mr-3 shrink-0">
+                      <span className="text-xs font-sans tracking-widest text-[#C9A876]/70 mr-3 shrink-0">
                         0{idx + 1}
                       </span>
                       <span>{link.name}</span>
@@ -325,15 +325,15 @@ export default function Header() {
               <Link
                 to="/admissions/visit"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-5 border border-white/25 text-xs tracking-[0.18em] uppercase font-medium text-[#FAF8F5] hover:border-[#C59A3F] hover:text-[#C59A3F] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-5 border border-white/25 text-xs tracking-[0.18em] uppercase font-medium text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
               >
-                <Calendar className="w-4 h-4 text-[#C59A3F]" />
+                <Calendar className="w-4 h-4 text-[#C9A876]" />
                 <span>Book a Visit</span>
               </Link>
               <Link
                 to="/admissions/apply"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-5 bg-[#C59A3F] text-[#131E18] text-xs tracking-[0.18em] uppercase font-semibold hover:bg-[#D4A84D] transition-colors cursor-pointer shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5]"
+                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-5 bg-[#C9A876] text-[#131E18] text-xs tracking-[0.18em] uppercase font-semibold hover:bg-[#D4A84D] transition-colors cursor-pointer shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5]"
               >
                 <Compass className="w-4 h-4" />
                 <span>Apply Now</span>

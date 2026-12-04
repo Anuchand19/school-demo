@@ -31,7 +31,7 @@ export default function AcademicsPage() {
       <section className="sticky top-[72px] sm:top-[84px] z-30 bg-[#FAF8F5]/96 backdrop-blur-md border-y border-[#131E18]/15 py-2.5 sm:py-3">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center justify-between gap-4">
-            <span className="text-[10px] uppercase tracking-[0.24em] text-[#C59A3F] font-sans font-semibold shrink-0 hidden sm:inline">
+            <span className="text-[10px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold shrink-0 hidden sm:inline">
               STAGES:
             </span>
             <div className="flex items-center space-x-4 sm:space-x-8 overflow-x-auto no-scrollbar py-1 w-full sm:w-auto -mx-5 px-5 sm:mx-0 sm:px-0">
@@ -41,7 +41,7 @@ export default function AcademicsPage() {
                   <button
                     key={div.id}
                     onClick={() => setActiveDivisionIndex(idx)}
-                    className={`text-xs sm:text-sm uppercase tracking-[0.18em] font-sans transition-all duration-200 cursor-pointer py-2 px-1 relative shrink-0 min-h-[44px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+                    className={`text-xs sm:text-sm uppercase tracking-[0.18em] font-sans transition-all duration-200 cursor-pointer py-2 px-1 relative shrink-0 min-h-[44px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${
                       isSelected
                         ? 'text-[#131E18] font-bold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#131E18]'
                         : 'text-[#131E18]/50 hover:text-[#131E18]'
@@ -54,7 +54,7 @@ export default function AcademicsPage() {
             </div>
             <Link
               to="/admissions/visit"
-              className="text-[11px] uppercase tracking-[0.16em] text-[#131E18] font-semibold hover:text-[#C59A3F] transition-colors shrink-0 hidden md:inline-flex min-h-[44px] px-2 items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]"
+              className="text-[11px] uppercase tracking-[0.16em] text-[#131E18] font-semibold hover:text-[#C9A876] transition-colors shrink-0 hidden md:inline-flex min-h-[44px] px-2 items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
             >
               Observe a Class →
             </Link>
@@ -69,7 +69,7 @@ export default function AcademicsPage() {
           {/* Header Overview */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start lg:items-end border-b border-[#131E18]/10 pb-6 sm:pb-8">
             <div className="lg:col-span-8 space-y-1.5 sm:space-y-2">
-              <span className="text-[11px] sm:text-xs uppercase tracking-[0.2em] text-[#C59A3F] font-semibold font-sans">
+              <span className="text-[11px] sm:text-xs uppercase tracking-[0.2em] text-[#C9A876] font-semibold font-sans">
                 STAGE 0{activeDivisionIndex + 1} · {division.grades} ({division.ageRange})
               </span>
               <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -92,7 +92,7 @@ export default function AcademicsPage() {
             <div className="lg:col-span-6 space-y-6 sm:space-y-8">
               {/* Focus Areas */}
               <div className="p-4 sm:p-5 bg-[#F5F2EA] border border-[#131E18]/10 space-y-1.5 sm:space-y-2">
-                <span className="text-[10px] uppercase tracking-[0.24em] text-[#C59A3F] font-sans font-semibold block">
+                <span className="text-[10px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold block">
                   CORE FOCUS AREAS
                 </span>
                 <p className="text-sm font-sans text-[#131E18] font-medium leading-relaxed">
@@ -102,7 +102,7 @@ export default function AcademicsPage() {
 
               {/* Learning Approach */}
               <div className="space-y-1.5 sm:space-y-2">
-                <h3 className="text-xs uppercase tracking-[0.2em] text-[#C59A3F] font-sans font-semibold">
+                <h3 className="text-xs uppercase tracking-[0.2em] text-[#C9A876] font-sans font-semibold">
                   Learning Approach
                 </h3>
                 <p className="text-sm sm:text-base text-[#131E18]/80 font-sans leading-relaxed">
@@ -112,13 +112,13 @@ export default function AcademicsPage() {
 
               {/* Core Subjects */}
               <div className="space-y-2.5 sm:space-y-3">
-                <h3 className="text-xs uppercase tracking-[0.2em] text-[#C59A3F] font-sans font-semibold">
+                <h3 className="text-xs uppercase tracking-[0.2em] text-[#C9A876] font-sans font-semibold">
                   Key Subjects & Disciplines
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {division.coreSubjects.map((sub, sIdx) => (
                     <div key={sIdx} className="flex items-center gap-2.5 text-xs sm:text-sm text-[#131E18]/75 font-sans">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#C59A3F] shrink-0" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876] shrink-0" />
                       <span>{sub}</span>
                     </div>
                   ))}
@@ -127,13 +127,13 @@ export default function AcademicsPage() {
 
               {/* Activities */}
               <div className="space-y-2.5 sm:space-y-3">
-                <h3 className="text-xs uppercase tracking-[0.2em] text-[#C59A3F] font-sans font-semibold">
+                <h3 className="text-xs uppercase tracking-[0.2em] text-[#C9A876] font-sans font-semibold">
                   Co-Curricular Projects & Exploration
                 </h3>
                 <div className="space-y-2">
                   {division.activities.map((act, aIdx) => (
                     <div key={aIdx} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#131E18]/75 font-sans">
-                      <CheckCircle2 className="w-4 h-4 text-[#C59A3F] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-4 h-4 text-[#C9A876] shrink-0 mt-0.5" />
                       <span>{act}</span>
                     </div>
                   ))}
@@ -142,7 +142,7 @@ export default function AcademicsPage() {
 
               {/* Learning Environment */}
               <div className="space-y-1.5 sm:space-y-2 pt-2 border-t border-[#131E18]/10">
-                <h3 className="text-xs uppercase tracking-[0.2em] text-[#C59A3F] font-sans font-semibold">
+                <h3 className="text-xs uppercase tracking-[0.2em] text-[#C9A876] font-sans font-semibold">
                   Learning Environment
                 </h3>
                 <p className="text-xs sm:text-sm text-[#131E18]/75 font-sans leading-relaxed">
@@ -188,7 +188,7 @@ export default function AcademicsPage() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
               ACADEMIC PHILOSOPHY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -203,7 +203,7 @@ export default function AcademicsPage() {
             {ACADEMIC_PHILOSOPHY_BLOCKS.map((block) => (
               <div key={block.id} className="p-5 sm:p-7 lg:p-8 bg-[#FAF8F5] border border-[#131E18]/10 space-y-2.5 sm:space-y-3">
                 <div className="flex items-center justify-between">
-                  <span className="font-serif text-2xl sm:text-3xl text-[#C59A3F] font-light">
+                  <span className="font-serif text-2xl sm:text-3xl text-[#C9A876] font-light">
                     {block.step}
                   </span>
                   <span className="text-[10px] sm:text-[11px] font-sans uppercase tracking-[0.22em] text-[#131E18]/50 font-semibold">
@@ -226,7 +226,7 @@ export default function AcademicsPage() {
       {/* Logical User Journey Next Step */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] text-center">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
             CONTINUE YOUR EXPLORATION
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal">

@@ -15,8 +15,8 @@ export default function PageIntro({
         {/* Intro Typography Lockup */}
         <div className="max-w-3xl space-y-4 mb-8 sm:mb-12 lg:mb-16 animate-fade-up">
           <div className="flex items-center gap-3">
-            <span className="w-5 sm:w-6 h-[1.5px] bg-[#C59A3F] animate-draw-line" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F]">
+            <span className="w-5 sm:w-6 h-[1.5px] bg-[#C9A876] animate-draw-line" />
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
               {label}
             </span>
           </div>
