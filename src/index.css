@@ -447,3 +447,25 @@
 .dark .border-\[\#D1DDD2\] { border-color: color-mix(in oklab, #F2EFE8 15%, transparent); }
 .dark .divide-\[\#131E18\]\/10 > * + * { border-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
 .dark .ring-\[\#131E18\]\/10 { --tw-ring-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
+.dark .bg-\[\#F5F2EA\]\/30 { background-color: color-mix(in oklab, #182420 30%, transparent); }
+.dark .bg-\[\#F5F2EA\]\/40 { background-color: color-mix(in oklab, #182420 40%, transparent); }
+.dark .bg-\[\#F5F2EA\]\/70 { background-color: color-mix(in oklab, #182420 70%, transparent); }
+.dark .bg-\[\#F3EFE6\]\/60 { background-color: color-mix(in oklab, #182420 60%, transparent); }
+.dark .bg-\[\#1A2821\]\/95 { background-color: color-mix(in oklab, #101713 95%, transparent); }
+.dark .hover\:bg-\[\#F5F2EA\]\/30:hover { background-color: color-mix(in oklab, #182420 30%, transparent); }
+.dark .hover\:bg-\[\#F5F2EA\]\/40:hover { background-color: color-mix(in oklab, #182420 40%, transparent); }
+.dark .hover\:bg-\[\#FAF8F5\]\/60:hover { background-color: color-mix(in oklab, #101713 60%, transparent); }
+.dark .divide-\[\#131E18\]\/15 > * + * { border-color: color-mix(in oklab, #F2EFE8 16%, transparent); }
+
+/* Hero headline sits over a bright photo in both modes, so it stays dark in dark mode too */
+.dark .hero-keep-dark { color: #131E18; }
+.dark .hero-keep-dark-sub { color: color-mix(in oklab, #131E18 80%, transparent); }
+
+/* Dark mode for the plain-CSS button system and scrollbar */
+.dark .btn-primary { background-color: #C59A3F; color: #131E18; border-color: #C59A3F; }
+.dark .btn-primary:hover { background-color: #D4A84D; }
+.dark .btn-secondary { color: #F2EFE8; border-color: rgba(242, 239, 232, 0.35); }
+.dark .btn-secondary:hover { border-color: #F2EFE8; background-color: #1E2A23; }
+.dark ::-webkit-scrollbar-track { background: #101713; }
+.dark ::-webkit-scrollbar-thumb { background: #2E4036; }
+.dark ::selection { color: #F2EFE8; }

@@ -135,7 +135,7 @@ export default function HomePage() {
 
             {/* Main Institutional Headline */}
             <h1 
-              className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-[64px] text-[#131E18] font-normal leading-[1.12] tracking-tight transition-all duration-500 ease-out"
+              className="hero-keep-dark font-serif text-3xl sm:text-5xl md:text-6xl lg:text-[64px] text-[#131E18] font-normal leading-[1.12] tracking-tight transition-all duration-500 ease-out"
               style={{
                 opacity: heroTextRevealed ? 1 : 0,
                 transform: heroTextRevealed ? 'translateY(0)' : 'translateY(18px)',
@@ -147,7 +147,7 @@ export default function HomePage() {
 
             {/* Supporting Description */}
             <p 
-              className="text-sm sm:text-base md:text-lg text-[#131E18]/80 font-sans leading-relaxed max-w-lg font-normal transition-all duration-500 ease-out"
+              className="hero-keep-dark-sub text-sm sm:text-base md:text-lg text-[#131E18]/80 font-sans leading-relaxed max-w-lg font-normal transition-all duration-500 ease-out"
               style={{
                 opacity: heroTextRevealed ? 1 : 0,
                 transform: heroTextRevealed ? 'translateY(0)' : 'translateY(14px)',
