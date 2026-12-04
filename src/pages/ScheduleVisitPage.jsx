@@ -60,7 +60,7 @@ export default function ScheduleVisitPage() {
     {
       id: 'Admissions Meeting',
       title: 'Admissions Meeting',
-      desc: 'One-on-one session with our admissions director'
+      desc: 'One-on-one session with our admissions team'
     },
     {
       id: 'General Enquiry',
@@ -139,9 +139,8 @@ export default function ScheduleVisitPage() {
                   <Clock className="w-4 h-4 text-[#C59A3F] shrink-0 mt-0.5" />
                   <div>
                     <strong className="block text-[#131E18] font-medium">Visiting Hours:</strong>
-                    <span className="text-[#131E18]/70 block">Monday – Friday: 9:00 AM – 4:00 PM</span>
-                    <span className="text-[#131E18]/70 block">Saturday (by appointment): 9:30 AM – 1:00 PM</span>
-                    <span className="text-[#131E18]/50 block text-[11px] mt-0.5">Sunday & Public Holidays: Closed</span>
+                    <span className="text-[#131E18]/70 block">Monday – Saturday: 9:30 AM – 5:00 PM</span>
+                    <span className="text-[#131E18]/50 block text-[11px] mt-0.5">Sunday & Public Holidays: Closed · Visits by appointment</span>
                   </div>
                 </div>
 
@@ -209,7 +208,7 @@ export default function ScheduleVisitPage() {
                   </div>
 
                   <p className="text-sm sm:text-base text-[#131E18]/75 max-w-lg mx-auto leading-relaxed">
-                    Thank you, <strong className="text-[#131E18]">{formData.parentName}</strong>. Our admissions office will confirm the visit time and send visitor parking & entry details to{' '}
+                    Thank you, <strong className="text-[#131E18]">{formData.parentName}</strong>. Our admissions office will confirm the visit time and send visit & entry details to{' '}
                     <strong className="text-[#131E18]">{formData.email}</strong>.
                   </p>
 

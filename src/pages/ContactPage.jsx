@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { MapPin, Phone, Mail, Clock, ArrowRight, CheckCircle2, Navigation, AlertCircle } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, ArrowRight, CheckCircle2, AlertCircle } from 'lucide-react';
 import PageIntro from '../components/PageIntro';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { SCHOOL_INFO } from '../data/schoolData';
@@ -246,7 +246,7 @@ export default function ContactPage() {
                         setFormData({ ...formData, phone: e.target.value });
                         if (errors.phone) setErrors({ ...errors, phone: null });
                       }}
-                      placeholder="+91 422 266 8806"
+                      placeholder="+91 98765 43210"
                       className={`w-full px-3.5 py-3 min-h-[44px] bg-white border text-base sm:text-sm text-[#131E18] focus:outline-none transition-colors ${
                         errors.phone ? 'border-red-500' : 'border-[#131E18]/20 focus:border-[#131E18]'
                       }`}
@@ -333,28 +333,27 @@ export default function ContactPage() {
             </h2>
           </div>
 
-          <div className="relative w-full h-72 sm:h-96 bg-[#131E18] border border-[#131E18]/20 overflow-hidden shadow-xl flex flex-col justify-between p-5 sm:p-8 text-[#FAF8F5]">
-            <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#FAF8F5_1px,transparent_1px)] [background-size:20px_20px]" />
-            <div className="relative z-10 flex items-center justify-between">
-              <div className="inline-flex items-center gap-2 bg-[#FAF8F5]/10 backdrop-blur-md px-3 py-1.5 sm:px-3.5 border border-white/10 text-[11px] sm:text-xs">
-                <Navigation className="w-3.5 h-3.5 text-[#C59A3F] shrink-0" />
-                <span className="tracking-wider truncate">{SCHOOL_INFO.fullAddress}</span>
-              </div>
-            </div>
-
-            <div className="relative z-10 max-w-sm bg-[#1A2821]/95 border border-[#C59A3F]/40 p-4 sm:p-6 shadow-2xl backdrop-blur-md">
-              <div className="flex items-center gap-2 text-[#C59A3F] text-[10px] tracking-widest uppercase font-semibold mb-1">
-                <span className="w-2 h-2 rounded-full bg-[#C59A3F] animate-pulse" />
-                {SCHOOL_INFO.name}
-              </div>
-              <p className="text-xs text-white/70 font-sans leading-relaxed">
-                {SCHOOL_INFO.fullAddress}
-              </p>
-            </div>
-
-            <div className="relative z-10 text-[11px] sm:text-xs text-white/60 font-sans">
-              School buses serve the campus · Vilankurichi, Coimbatore
-            </div>
+          <div className="relative w-full h-72 sm:h-96 border border-[#131E18]/20 overflow-hidden shadow-xl">
+            <iframe
+              title="R.J Matriculation Higher Secondary School on Google Maps"
+              src="https://www.google.com/maps?q=R.J+Matriculation+Higher+Secondary+School,+Villankurichi+Road,+Coimbatore+641035&output=embed"
+              className="absolute inset-0 w-full h-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
+          <div className="pt-4 flex flex-wrap items-center gap-3">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=R.J+Matriculation+Higher+Secondary+School+Vilankurichi+Coimbatore+641035"
+              target="_blank"
+              rel="noreferrer"
+              className="btn-secondary group"
+            >
+              <span>OPEN IN GOOGLE MAPS</span>
+              <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
+            </a>
+            <span className="text-xs text-[#131E18]/60 font-sans">{SCHOOL_INFO.fullAddress} · Plus code QWFG+QCJ</span>
           </div>
         </div>
       </section>

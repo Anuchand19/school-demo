@@ -30,7 +30,7 @@ export default function SportsPage() {
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <img
             src={IMAGES.sportsHero}
-            alt="R.J athletes on the running track"
+            alt="R.J school playground and pavilion"
             className="w-full h-full object-cover filter brightness-[0.42] contrast-[1.05] animate-hero-cinematic"
             style={{ imageRendering: 'auto' }}
             loading="eager"
@@ -92,10 +92,10 @@ export default function SportsPage() {
             <div className="lg:col-span-6">
               <UnifiedImage
                 src={IMAGES.sportsIntro}
-                alt="R.J athletes training with coach on sports field"
+                alt="R.J students at the sports day start"
                 aspectRatio="aspect-[4/3]"
                 badge="ATHLETIC CULTURE"
-                caption="Mentored training programs developing lifelong athletic character"
+                caption="Sports and games on the school playground, developing lifelong athletic character"
                 interactive={true}
                 overlay={true}
               />
@@ -349,7 +349,7 @@ export default function SportsPage() {
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <img
             src={IMAGES.sportsCta}
-            alt="R.J athletic stadium"
+            alt="R.J school sports day"
             className="w-full h-full object-cover filter brightness-[0.38] contrast-[1.05] animate-hero-cinematic"
             style={{ imageRendering: 'auto' }}
             loading="lazy"

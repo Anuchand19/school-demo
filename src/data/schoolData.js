@@ -87,7 +87,7 @@ export const PILLARS = [
     title: "CURIOSITY",
     subtitle: "Inquiry without boundaries",
     description: "Questions are the beginning of meaningful learning. Students are encouraged to investigate, experiment and look beyond the obvious.",
-    image: "/images/rj/rj-classroom-session.png"
+    image: "/images/maps/rj-maps-classroom.jpg"
   },
   {
     number: "02",
@@ -132,7 +132,7 @@ export const ACADEMIC_DIVISIONS = [
       "Daily circle reflection and expressive arts"
     ],
     environment: "Bright classrooms with child-height materials, dedicated outdoor play spaces, and cozy reading corners.",
-    image: "/images/maps/rj-maps-sports-day.jpg"
+    image: "/images/maps/rj-maps-classroom.jpg"
   },
   {
     id: "primary",
@@ -159,7 +159,7 @@ export const ACADEMIC_DIVISIONS = [
       "Games and physical education"
     ],
     environment: "Light-filled classrooms with writeable surfaces, class mini-libraries, and immediate access to outdoor green courtyards.",
-    image: "/images/maps/rj-maps-stage-event.jpg"
+    image: "/images/maps/rj-maps-courtyard.jpg"
   },
   {
     id: "middle-school",
@@ -186,7 +186,7 @@ export const ACADEMIC_DIVISIONS = [
       "Athletics and team games"
     ],
     environment: "Science and computer laboratories, design and activity rooms, collaborative study spaces, and quiet reading areas.",
-    image: "/images/rj/rj-classroom-session.png"
+    image: "/images/maps/rj-maps-pavilion-playground.jpg"
   },
   {
     id: "secondary",
@@ -256,8 +256,8 @@ export const CAMPUS_AREAS = [
     tag: "LEARNING SPACES",
     title: "THE CLASSROOMS",
     description: "Bright, flexible spaces designed for discussion and focused study, with adaptable furniture for both collaborative teamwork and independent study.",
-    caption: "Classroom Presentation & Academic Lecture Hall · R.J School",
-    image: "/images/rj/rj-classroom-session.png"
+    caption: "Classroom · R.J School",
+    image: "/images/maps/rj-maps-classroom.jpg"
   },
   {
     id: "library",
@@ -265,7 +265,7 @@ export const CAMPUS_AREAS = [
     title: "THE LIBRARY & STUDY AREAS",
     description: "A quiet heart of the school with a library, reading areas and study zones, where students browse books and read in calm corners.",
     caption: "Library & Study Areas · R.J School",
-    image: "/images/maps/rj-maps-stage-event.jpg"
+    image: "/images/maps/rj-maps-classroom.jpg"
   },
   {
     id: "science-tech",
@@ -327,7 +327,7 @@ export const STUDENT_LIFE_DOMAINS = [
     title: "STUDENT SOCIETIES",
     label: "Academic Recognition & Projects",
     subcategories: "Science · Reading · Debate · Creative Clubs",
-    description: "Weekly student-run societies and academic forums recognising student milestones and intellectual dedication.",
+    description: "Student societies and academic forums recognising student milestones and intellectual dedication.",
     image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
@@ -336,7 +336,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Student Voice & Presentations",
     subcategories: "Student Council · Peer Mentoring · Presentations",
     description: "Through collaborative seminars and lecture presentations, students build the poise and clarity to express ideas with confidence.",
-    image: "/images/rj/rj-classroom-session.png"
+    image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
     id: "community",
@@ -344,7 +344,7 @@ export const STUDENT_LIFE_DOMAINS = [
     label: "Faculty Mentorship & Family Partnerships",
     subcategories: "Mentorship · Community Celebrations · Parent Dialogues",
     description: "Engaged mentorship between experienced educators, caring staff, and families supporting every student's learning journey.",
-    image: "/images/rj/rj-staff-community.png"
+    image: "/images/maps/rj-maps-pavilion-playground.jpg"
   },
   {
     id: "trips",
@@ -370,13 +370,13 @@ export const STUDENT_EVENTS = [
     title: "PRE-KG ADMISSIONS OPEN",
     category: "Admissions",
     description: "Pre-KG admissions open around Vijayadashami each year — the school's traditional start for its youngest learners.",
-    image: "/images/maps/rj-maps-sports-day.jpg"
+    image: "/images/maps/rj-maps-entrance-gate.jpg"
   },
   {
     date: "THROUGH THE YEAR",
     title: "STUDENT TALENT COMPETITIONS",
     category: "Cultural & Academic",
-    description: "Talent competitions and cultural contests where students perform, compete and are recognised with medals, trophies and prizes.",
+    description: "Talent competitions and cultural contests where students perform and compete before the school community.",
     image: "/images/maps/rj-maps-stage-event.jpg"
   },
   {
@@ -384,7 +384,7 @@ export const STUDENT_EVENTS = [
     title: "TWENTY YEARS OF R.J",
     category: "School Milestone",
     description: "Founded in 2007, R.J marked its 20th year in 2026 — two decades of schooling in Vilankurichi, Coimbatore.",
-    image: "/images/maps/rj-maps-entrance-gate.jpg"
+    image: "/images/maps/rj-maps-building-exterior.jpg"
   }
 ];
 
@@ -393,7 +393,7 @@ export const ADMISSIONS_4_STEPS = [
   {
     step: "01",
     title: "ENQUIRE",
-    description: "Reach out to learn more about the school, request prospectus materials, and ask any initial questions."
+    description: "Reach out to learn more about the school and ask any initial questions."
   },
   {
     step: "02",
@@ -449,7 +449,7 @@ export const LEADERSHIP_TEAM = [
     degrees: "Experienced Educators & Subject Specialists",
     quote: "Our goal is to nurture thoughtful, capable young people who are ready to make a positive contribution to the world.",
     bio: "The faculty at R.J bring together experienced educators committed to academic depth, character formation, and patient mentorship.",
-    image: "/images/rj/rj-staff-community.png"
+    image: "/images/maps/rj-maps-pavilion-playground.jpg"
   },
   {
     name: "Secondary & Higher Secondary Teachers",
@@ -457,7 +457,7 @@ export const LEADERSHIP_TEAM = [
     degrees: "Subject Specialists",
     quote: "Older students thrive when treated with intellectual respect and given real ownership of their learning.",
     bio: "Guiding students through the Matriculation and Higher Secondary curriculum, board examination preparation, and higher studies.",
-    image: "/images/rj/rj-classroom-session.png"
+    image: "/images/maps/rj-maps-classroom.jpg"
   },
   {
     name: "Primary & Early Years Teachers",
@@ -493,9 +493,9 @@ export const EDITORIAL_NEWS = [
     featured: false,
     date: "ACADEMICS",
     category: "PRESENTATIONS",
-    title: "Interactive Classroom Sessions & Seminar Presentations",
-    summary: "Inside our lecture auditorium where learners engage in lively dialogue, multimedia presentations, and collaborative academic discovery.",
-    image: "/images/rj/rj-classroom-session.png"
+    title: "Classroom Learning & Seminar Presentations",
+    summary: "Inside our classrooms, where learners engage in lively dialogue, presentations, and collaborative academic discovery.",
+    image: "/images/maps/rj-maps-classroom.jpg"
   },
   {
     id: "news-3",
@@ -528,8 +528,8 @@ export const STUDENT_LIFE_TABS = [
     id: "clubs",
     title: "LEARNING SESSIONS",
     label: "Lectures, Seminars & Presentations",
-    image: "/images/rj/rj-classroom-session.png",
-    description: "Interactive multimedia lectures and collaborative academic seminars in our dedicated presentation auditoriums."
+    image: "/images/maps/rj-maps-classroom.jpg",
+    description: "Interactive learning and collaborative academic seminars in our classrooms."
   },
   {
     id: "leadership",
@@ -541,9 +541,9 @@ export const STUDENT_LIFE_TABS = [
   {
     id: "community",
     title: "FESTIVALS",
-    label: "Campus Illuminations & Evening Events",
-    image: "/images/rj/rj-illuminated-entrance.png",
-    description: "Evening community gatherings, illuminated festival arches, and vibrant celebrations that light up the campus."
+    label: "Festivals & Evening Events",
+    image: "/images/maps/rj-maps-entrance-gate.jpg",
+    description: "Festive gatherings and celebrations on campus."
   }
 ];
 
@@ -552,8 +552,8 @@ export const CAMPUS_ASYMMETRIC_GRID = [
   {
     label: "LEARNING STUDIOS",
     size: "large",
-    image: "/images/rj/rj-classroom-session.png",
-    caption: "Academic classrooms and seminar halls supporting interactive presentations and collaborative inquiry."
+    image: "/images/maps/rj-maps-classroom.jpg",
+    caption: "Academic classrooms supporting interactive presentations and collaborative inquiry."
   },
   {
     label: "MAIN BUILDING",
@@ -720,11 +720,11 @@ export const SPORTS_FACILITIES = [
   {
     id: "football-ground",
     title: "Football Ground",
-    category: "Outdoor Arena",
+    category: "Open Ground",
     specs: "Outdoor Ground",
     description: "The school playground, used for football, athletics and daily games and physical education.",
     image: "/images/sports/facility-football.jpg",
-    badge: "OUTDOOR ARENA"
+    badge: "OPEN GROUND"
   },
   {
     id: "basketball-court",
@@ -733,16 +733,16 @@ export const SPORTS_FACILITIES = [
     specs: "Outdoor & Indoor Courts",
     description: "The school basketball court, used for practice, physical education and inter-class games.",
     image: "/images/sports/facility-basketball.jpg",
-    badge: "REGULATION HARDCOURT"
+    badge: "OUTDOOR COURT"
   },
   {
     id: "cricket-ground",
-    title: "Cricket Ground & Nets",
-    category: "Turf Oval",
+    title: "Cricket Ground",
+    category: "Open Ground",
     specs: "Outdoor Ground",
     description: "Space on the school ground for cricket practice and friendly matches.",
     image: "/images/sports/facility-cricket.jpg",
-    badge: "TURF OVAL"
+    badge: "OPEN GROUND"
   },
   {
     id: "indoor-sports-hall",
@@ -751,16 +751,16 @@ export const SPORTS_FACILITIES = [
     specs: "Indoor Area",
     description: "The covered indoor sports area on campus, used for badminton, table tennis and indoor games.",
     image: "/images/sports/facility-indoor-hall.jpg",
-    badge: "MULTI-SPORT COMPLEX"
+    badge: "INDOOR AREA"
   },
   {
     id: "athletics-track",
-    title: "Athletics Track",
+    title: "Athletics Ground",
     category: "Track & Field",
     specs: "Outdoor Ground",
     description: "Running and athletics on the school playground, used for sports days and daily physical education.",
     image: "/images/sports/facility-track.jpg",
-    badge: "ALL-WEATHER TRACK"
+    badge: "OPEN GROUND"
   },
   {
     id: "playground",

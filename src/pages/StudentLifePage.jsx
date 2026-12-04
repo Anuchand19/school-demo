@@ -21,7 +21,7 @@ export default function StudentLifePage() {
         title="Student Life at R.J"
         description={`Education at ${SCHOOL_INFO.name} extends far beyond the academic curriculum. Students discover passions, build friendships and develop character through a vibrant mix of activities.`}
         imageSrc={IMAGES.studentLifeHero}
-        imageAlt="R.J students celebrating with arms raised"
+        imageAlt="R.J students at the sports day start"
         imageCaption="Student Community & Celebration · R.J School"
       />
 
@@ -38,7 +38,7 @@ export default function StudentLifePage() {
             Six areas of exploration
           </h2>
           <p className="text-sm sm:text-base text-[#131E18]/70 font-sans mt-2 sm:mt-3 leading-relaxed">
-            From competitive athletics and classical arts to student clubs and outdoor expeditions.
+            From competitive athletics and classical arts to student clubs and outdoor activities.
           </p>
         </ScrollReveal>
 
@@ -69,9 +69,6 @@ export default function StudentLifePage() {
                       <div className="img-unified-overlay" />
                       <div className="absolute top-3.5 left-3.5 sm:top-4 sm:left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-sans text-white/90 border border-white/10 rounded-sm">
                         {domain.title}
-                      </div>
-                      <div className="absolute bottom-3.5 right-3.5 z-20 bg-[#131E18]/85 backdrop-blur-md text-[#FAF8F5] text-[10px] tracking-wider uppercase px-2.5 py-1 card-arrow-shift pointer-events-none hidden sm:block rounded-sm">
-                        VIEW ACTIVITY →
                       </div>
                     </div>
                   </EditorialMaskReveal>
@@ -128,12 +125,9 @@ export default function StudentLifePage() {
                 </span>
               </div>
               <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
-                Upcoming school gatherings
+                School gatherings through the year
               </h2>
             </div>
-            <p className="text-xs uppercase tracking-[0.2em] font-sans text-[#131E18]/50 mt-2 sm:mt-0">
-              * Demonstration Schedule
-            </p>
           </div>
 
           <div className="divide-y divide-[#131E18]/15 border-y border-[#131E18]/15">
@@ -203,7 +197,7 @@ export default function StudentLifePage() {
                     loading="lazy"
                   />
                   <div className="absolute bottom-3 right-3 z-20 bg-[#131E18]/85 backdrop-blur-md text-[#FAF8F5] text-[10px] tracking-wider uppercase px-2.5 py-1 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 pointer-events-none hidden sm:block">
-                    VIEW DISPATCH →
+                    {story.category}
                   </div>
                 </div>
                 <div className="flex items-center gap-3 text-[10px] uppercase tracking-wider font-sans">

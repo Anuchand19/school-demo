@@ -24,7 +24,7 @@ export default function AcademicsPage() {
         description="Our curriculum encourages students to think critically, explore ideas across disciplines and apply what they learn to real situations."
         imageSrc={IMAGES.academicsHero}
         imageAlt="R.J classroom session and academic presentation"
-        imageCaption="Academic Lecture & Presentation Hall · R.J School"
+        imageCaption="Classroom · R.J School"
       />
 
       {/* Persistent Academic Navigation with Touch-Friendly Horizontal Scrolling */}

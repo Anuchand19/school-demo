@@ -160,61 +160,31 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 04 LEADERSHIP: Principal & Academic Team */}
+      {/* 04 TEACHING FACULTY: Faculty Teams Across Every Stage */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-          
+
           <div className="max-w-2xl mb-10 sm:mb-16">
             <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
-              04 — LEADERSHIP
+              04 — TEACHING FACULTY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
-              Stewards of institutional vision
+              Educators across every stage of learning
             </h2>
+            <p className="text-sm sm:text-base text-[#131E18]/70 font-sans mt-2 sm:mt-3 leading-relaxed">
+              Experienced educators and subject specialists guide students from Pre-KG through Std XII — in the classroom, on the stage and on the sports ground.
+            </p>
           </div>
 
-          {/* Featured Principal Introduction */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center bg-[#F5F2EA] border border-[#131E18]/10 p-6 sm:p-10 lg:p-12 mb-10 sm:mb-16">
-            <div className="lg:col-span-5">
-              <div className="aspect-[4/3] max-w-md mx-auto lg:max-w-none overflow-hidden flex items-center justify-center">
-                <img
-                  src={LEADERSHIP_TEAM[0].image}
-                  alt={LEADERSHIP_TEAM[0].name}
-                  className="w-full h-full object-cover filter brightness-[0.98]"
-                  style={{ imageRendering: 'auto' }}
-                  loading="lazy"
-                />
-              </div>
-            </div>
-
-            <div className="lg:col-span-7 space-y-3 sm:space-y-4">
-              <span className="text-[11px] sm:text-xs uppercase tracking-[0.2em] text-[#C59A3F] font-semibold font-sans">
-                {LEADERSHIP_TEAM[0].role}
-              </span>
-              <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18] font-normal">
-                {LEADERSHIP_TEAM[0].name}
-              </h3>
-              <p className="text-xs text-[#131E18]/60 font-sans">
-                {LEADERSHIP_TEAM[0].degrees}
-              </p>
-              <blockquote className="font-serif text-base sm:text-lg lg:text-xl text-[#131E18]/85 italic leading-snug pt-1 sm:pt-2">
-                “{LEADERSHIP_TEAM[0].quote}”
-              </blockquote>
-              <p className="text-sm sm:text-base text-[#131E18]/80 font-sans leading-relaxed pt-1 sm:pt-2">
-                {LEADERSHIP_TEAM[0].bio}
-              </p>
-            </div>
-          </div>
-
-          {/* Academic Coordinators */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
-            {LEADERSHIP_TEAM.slice(1).map((leader, idx) => (
+          {/* Faculty Teams */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+            {LEADERSHIP_TEAM.map((leader, idx) => (
               <div key={idx} className="space-y-3 sm:space-y-4 border-t border-[#131E18]/15 pt-5 sm:pt-6">
-                <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center">
+                <div className="aspect-[4/3] overflow-hidden flex items-center justify-center">
                   <img
                     src={leader.image}
                     alt={leader.name}
-                    className="w-full h-full object-contain filter grayscale hover:grayscale-0 transition-all duration-500"
+                    className="w-full h-full object-cover filter brightness-[0.98]"
                     style={{ imageRendering: 'auto' }}
                     loading="lazy"
                   />

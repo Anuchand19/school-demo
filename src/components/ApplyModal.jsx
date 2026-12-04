@@ -120,7 +120,7 @@ export default function ApplyModal({ isOpen, onClose, initialMode = 'apply' }) {
                 {mode === 'apply' ? 'Application Initiated' : 'Visit Requested'}
               </h4>
               <p className="text-sm text-[#131E18]/70 max-w-md mx-auto leading-relaxed">
-                Thank you for your interest in {SCHOOL_INFO.name}. A confirmation message and sample prospectus have been generated for{' '}
+                Thank you for your interest in {SCHOOL_INFO.name}. A confirmation message has been generated for{' '}
                 <strong className="text-[#131E18]">{formData.email || 'your email'}</strong>.
               </p>
               <p className="text-xs text-[#131E18]/50 pt-1">

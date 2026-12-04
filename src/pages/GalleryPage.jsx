@@ -18,7 +18,7 @@ export default function GalleryPage() {
       <PageIntro
         label="PHOTOGRAPHIC ARCHIVE"
         title="Life & Spaces at R.J"
-        description="A visual journey across our classrooms, grounds, performances, sports arenas, and vibrant community traditions."
+        description="A visual journey across our classrooms, grounds, performances, sports ground, and vibrant community traditions."
         imageSrc={IMAGES.campusBuilding}
         imageAlt={`${SCHOOL_INFO.name} School Campus and Community`}
         imageCaption={`Main Academic Campus · ${SCHOOL_INFO.locationBadge}`}
@@ -30,6 +30,68 @@ export default function GalleryPage() {
         title="Photographic Archive"
         subtitle="Moments, spaces, and community celebrations across R.J"
       />
+
+      {/* School Videos — from the official R.J YouTube channel */}
+      <section id="videos" className="py-16 sm:py-24 bg-[#FAF8F5] border-t border-[#131E18]/10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+          <div className="max-w-2xl mb-10 sm:mb-14">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C59A3F] block mb-1.5 sm:mb-2">
+              WATCH R.J
+            </span>
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
+              The school, on film
+            </h2>
+            <p className="text-sm sm:text-base text-[#131E18]/70 font-sans mt-2 sm:mt-3 leading-relaxed">
+              Annual Day performances, the sports meet, Pongal and Onam celebrations — filmed by the school and shared on its official YouTube channel.{' '}
+              <a href="https://youtube.com/@rjmhss" target="_blank" rel="noreferrer" className="text-[#C59A3F] font-semibold hover:underline underline-offset-4">
+                Watch on YouTube → @rjmhss
+              </a>
+            </p>
+          </div>
+
+          {/* Featured: 19th Annual Day, Part 1 */}
+          <div className="mb-8 sm:mb-10">
+            <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10">
+              <iframe
+                title="R.J School 19th Annual Day — Kalakriti 2025-26, Part 1"
+                src="https://www.youtube-nocookie.com/embed/qJKYTNfRqd4"
+                className="absolute inset-0 w-full h-full border-0"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+            <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans mt-3">
+              <span className="text-[#C59A3F] font-semibold uppercase tracking-[0.18em] text-[10px]">Featured · </span>
+              19th Annual Day — Kalakriti 2025-26, Part 1
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            {[
+              { id: 'gm0NmhdetN8', title: '19th Annual Day — Kalakriti 2025-26, Part 2' },
+              { id: '9Ch6IDC3zqw', title: 'R.J Sports Meet 2024-25' },
+              { id: 'vLPrqWck06g', title: 'Pongal Celebration 2024-25' },
+              { id: 'NPowtoAxq9k', title: 'Onam Celebration 2026' },
+              { id: 'pY4u8BEIAnY', title: 'Annual Report 2025-26' },
+            ].map((video) => (
+              <div key={video.id}>
+                <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10">
+                  <iframe
+                    title={video.title}
+                    src={`https://www.youtube-nocookie.com/embed/${video.id}`}
+                    className="absolute inset-0 w-full h-full border-0"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  />
+                </div>
+                <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans mt-3">{video.title}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Logical User Journey Next Step */}
       <section className="py-16 sm:py-24 bg-[#F5F2EA] text-center border-t border-[#131E18]/10">

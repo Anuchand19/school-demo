@@ -179,7 +179,7 @@ export default function ApplicationPage() {
 
                   <p className="text-sm sm:text-base text-[#131E18]/75 max-w-lg mx-auto leading-relaxed">
                     Thank you for applying to <strong className="text-[#131E18]">{SCHOOL_INFO.name}</strong> for{' '}
-                    <strong className="text-[#131E18]">{formData.studentName}</strong>. A confirmation summary and preliminary prospectus have been recorded for{' '}
+                    <strong className="text-[#131E18]">{formData.studentName}</strong>. A confirmation summary has been recorded for{' '}
                     <strong className="text-[#131E18]">{formData.email}</strong>.
                   </p>
 
@@ -347,8 +347,8 @@ export default function ApplicationPage() {
                         onChange={(e) => setFormData({ ...formData, session: e.target.value })}
                         className="w-full px-4 py-3 min-h-[44px] bg-[#FAF8F5]/60 border border-[#131E18]/20 focus:border-[#C59A3F] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C59A3F] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
-                        <option value="2026–2027 Session">2026–2027 Session (Upcoming)</option>
-                        <option value="2027–2028 Session">2027–2028 Session</option>
+                        <option value="2026–2027 Session">2026–2027 Session (Current)</option>
+                        <option value="2027–2028 Session">2027–2028 Session (Upcoming)</option>
                         <option value="Immediate Mid-Term Transfer">Immediate Mid-Term Transfer</option>
                       </select>
                     </div>

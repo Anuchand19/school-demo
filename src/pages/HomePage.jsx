@@ -32,15 +32,15 @@ export default function HomePage() {
   // Active Pillar for Introduction Section
   const [activePillar, setActivePillar] = useState(0);
 
-  // 3 Structured Academic Divisions (Section 13)
+  // 4 Structured Academic Divisions — matches the Academics page
   const academicStages = [
     {
-      id: "foundation",
+      id: "early-years",
       stage: "STAGE 01",
-      title: "FOUNDATION",
-      grades: "Pre-KG – Kindergarten · Ages 3 – 5",
-      description: "Curiosity, sensory exploration, early language acquisition, and social discovery through purposeful guided play.",
-      image: IMAGES.studentsCelebration,
+      title: "EARLY YEARS",
+      grades: "Pre-KG – UKG · Ages 3 – 5",
+      description: "Curiosity, movement, conversation and discovery through structured play, storytelling and hands-on investigation.",
+      image: "/images/maps/rj-maps-classroom.jpg",
       link: "/academics"
     },
     {
@@ -49,16 +49,25 @@ export default function HomePage() {
       title: "PRIMARY",
       grades: "Std I – V · Ages 6 – 10",
       description: "Foundational literacy, mathematical reasoning, scientific inquiry, digital literacy, and collaborative problem-solving.",
-      image: IMAGES.classroomSession,
+      image: "/images/maps/rj-maps-courtyard.jpg",
+      link: "/academics"
+    },
+    {
+      id: "middle-school",
+      stage: "STAGE 03",
+      title: "MIDDLE SCHOOL",
+      grades: "Std VI – VIII · Ages 11 – 13",
+      description: "Independent learning, research and problem solving, guided by subject specialists in the sciences, mathematics and languages.",
+      image: "/images/maps/rj-maps-pavilion-playground.jpg",
       link: "/academics"
     },
     {
       id: "secondary",
-      stage: "STAGE 03",
-      title: "SECONDARY",
-      grades: "Std VI – XII · Ages 11 – 18",
+      stage: "STAGE 04",
+      title: "SECONDARY & HIGHER SECONDARY",
+      grades: "Std IX – XII · Ages 14 – 18",
       description: "Advanced subject mastery, laboratory sciences, analytical writing and Matriculation and Higher Secondary preparation under the Tamil Nadu State Board.",
-      image: IMAGES.studentAchievement,
+      image: "/images/maps/rj-maps-stage-dance.jpg",
       link: "/academics"
     }
   ];
@@ -78,7 +87,7 @@ export default function HomePage() {
             onError={(e) => {
               if (!e.currentTarget.dataset.fallback) {
                 e.currentTarget.dataset.fallback = 'true';
-                e.currentTarget.src = '/images/rj/rj-hero-campus.png';
+                e.currentTarget.src = '/images/maps/rj-maps-building-exterior.jpg';
               }
             }}
             alt="R.J School Campus Architecture"
@@ -289,8 +298,8 @@ export default function HomePage() {
             </p>
           </div>
 
-          {/* 3 Clear Academic Stage Cards (Section 13: Foundation, Primary, Secondary) */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          {/* 4 Academic Stage Cards — same four divisions as the Academics page */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {academicStages.map((stage) => (
               <article 
                 key={stage.id} 
@@ -451,7 +460,7 @@ export default function HomePage() {
               <div className="relative aspect-[16/10] overflow-hidden group card-sports">
                 <img
                   src={IMAGES.studentsCelebration}
-                  alt="R.J students celebrating achievements and community milestones"
+                  alt="R.J students at the sports day start, with the school flag"
                   className="w-full h-full object-cover img-unified filter brightness-[0.98]"
                   loading="lazy"
                 />
@@ -482,7 +491,7 @@ export default function HomePage() {
                 <div className="border-l-2 border-[#131E18]/20 pl-4 space-y-1">
                   <h4 className="font-serif text-xl text-[#131E18] font-normal">Leadership & Community Service</h4>
                   <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans leading-relaxed">
-                    Student council, scientific debate societies, and active environmental outreach initiatives.
+                    Student council, clubs and societies, and community activities.
                   </p>
                 </div>
               </div>
@@ -560,7 +569,7 @@ export default function HomePage() {
             {/* Upcoming Event Highlights */}
             <div className="lg:col-span-5 space-y-4">
               <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#131E18]/50 font-sans font-semibold block pb-1 border-b border-[#131E18]/10">
-                UPCOMING COMMUNITY CALENDAR
+                SCHOOL CALENDAR & TRADITIONS
               </span>
 
               <div className="divide-y divide-[#131E18]/10">

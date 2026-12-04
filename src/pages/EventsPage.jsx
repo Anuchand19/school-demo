@@ -23,7 +23,7 @@ export default function EventsPage() {
         description="Throughout the academic year, our school gathers for Annual Day performances, talent competitions and community events."
         imageSrc={IMAGES.stagePerformance}
         imageAlt="R.J school student stage performance"
-        imageCaption={`Main Auditorium & Performance Stage · ${SCHOOL_INFO.locationBadge}`}
+        imageCaption={`School Stage & Performance Venue · ${SCHOOL_INFO.locationBadge}`}
       />
 
       {/* Featured Institutional Events List */}
@@ -100,7 +100,7 @@ export default function EventsPage() {
             VISIT AN EVENT
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#131E18] font-normal">
-            Join Us for Community Open Day
+            Join Us at a School Event
           </h2>
           <p className="text-sm sm:text-base text-[#131E18]/75 font-sans leading-relaxed">
             Interested prospective families are warmly welcomed to attend school events or schedule a personal weekday visit.

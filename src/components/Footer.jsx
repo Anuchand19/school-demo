@@ -74,7 +74,7 @@ export default function Footer() {
                 <Link to="/academics" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Academics</Link>
               </li>
               <li>
-                <Link to="/sports" className="inline-block py-1 text-[#C59A3F] font-semibold hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Sports</Link>
+                <Link to="/sports" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Sports</Link>
               </li>
               <li>
                 <Link to="/facilities" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Facilities</Link>
@@ -84,6 +84,12 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/gallery" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Gallery</Link>
+              </li>
+              <li>
+                <Link to="/student-life" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Student Life</Link>
+              </li>
+              <li>
+                <Link to="/admissions" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Admissions</Link>
               </li>
               <li>
                 <Link to="/contact" className="inline-block py-1 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">Contact</Link>
@@ -99,7 +105,7 @@ export default function Footer() {
             <div className="space-y-3 text-xs sm:text-sm text-white/70 font-sans leading-relaxed">
               <p className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#C59A3F] shrink-0 mt-0.5" />
-                <span>{SCHOOL_INFO.name}, {SCHOOL_INFO.cityCountry}</span>
+                <span>{SCHOOL_INFO.fullAddress}</span>
               </p>
               <p className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-[#C59A3F] shrink-0" />
@@ -143,17 +149,11 @@ export default function Footer() {
             </div>
 
             <div className="pt-3 border-t border-white/10 flex items-center space-x-5 text-xs text-white/60">
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-[#C59A3F] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
-                LinkedIn
-              </a>
-              <a href="https://instagram.com" target="_blank" rel="noreferrer" className="hover:text-[#C59A3F] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
+              <a href="https://instagram.com/rjmhss07" target="_blank" rel="noreferrer" className="hover:text-[#C59A3F] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
                 Instagram
               </a>
-              <a href="https://youtube.com" target="_blank" rel="noreferrer" className="hover:text-[#C59A3F] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
+              <a href="https://youtube.com/@rjmhss" target="_blank" rel="noreferrer" className="hover:text-[#C59A3F] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
                 YouTube
-              </a>
-              <a href="https://x.com" target="_blank" rel="noreferrer" className="hover:text-[#C59A3F] transition-colors min-h-[36px] flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F]">
-                X
               </a>
             </div>
           </div>
@@ -172,13 +172,9 @@ export default function Footer() {
         </div>
 
         {/* Bottom Tier: Minimal Legal & Copyright */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/40 font-sans text-center sm:text-left">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-xs text-white/40 font-sans text-center">
           <div>
             © {new Date().getFullYear()} R.J. All rights reserved.
-          </div>
-          <div className="flex flex-wrap justify-center sm:justify-end items-center gap-4 sm:gap-6 text-[10px] sm:text-[11px] tracking-wider uppercase">
-            <span>Privacy Policy</span>
-            <span>Terms of Enrolment</span>
           </div>
         </div>
 

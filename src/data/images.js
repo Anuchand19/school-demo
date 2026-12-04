@@ -1,5 +1,9 @@
 // Official photographic and institutional assets for R.J School
-// Derived exclusively from verified R.J school photographs with 100% clarity and exact native aspect ratios.
+// Real photographs of R.J Matriculation Higher Secondary School from its
+// Google Maps listing (15, Villankurichi Rd, Coimbatore, 641035).
+// Downloaded at full resolution from the Maps photos and stored locally in
+// public/images/maps/ — every image referenced below is a real photo of the
+// school or its campus. The old AI-generated placeholders are no longer used.
 
 // Real photographs of R.J Matriculation Higher Secondary School from its
 // Google Maps listing (15, Villankurichi Rd, Coimbatore, 641035).
@@ -11,6 +15,7 @@ export const MAPS_IMAGES = {
   pavilionPlayground: "/images/maps/rj-maps-pavilion-playground.jpg",
   playgroundAerial: "/images/maps/rj-maps-playground-aerial.png",
   courtyard: "/images/maps/rj-maps-courtyard.jpg",
+  classroom: "/images/maps/rj-maps-classroom.jpg",
   stageEvent: "/images/maps/rj-maps-stage-event.jpg",
   stageDance: "/images/maps/rj-maps-stage-dance.jpg",
   sportsDay: "/images/maps/rj-maps-sports-day.jpg"
@@ -21,19 +26,19 @@ export const IMAGES = {
   hero: "/images/maps/rj-maps-building-exterior.jpg",
   heroBuilding: "/images/maps/rj-maps-building-exterior.jpg",
   heroCampus: "/images/maps/rj-maps-building-exterior.jpg",
-  
-  // Featured Story: Inside the classroom / Academic Session (media_1790259308712)
-  featuredStory: "/images/rj/rj-classroom-session.png",
-  
+
+  // Featured Story: Inside the classroom / Academic Session
+  featuredStory: "/images/maps/rj-maps-classroom.jpg",
+
   // About Page Photography
   aboutHero: "/images/maps/rj-maps-building-exterior.jpg",
   aboutCampusArch: "/images/maps/rj-maps-entrance-gate.jpg",
-  aboutFounders: "/images/rj/rj-staff-community.png",
-  
+  aboutFounders: "/images/maps/rj-maps-pavilion-playground.jpg",
+
   // Academics Page
-  academicsHero: "/images/rj/rj-classroom-session.png",
-  academicsLab: "/images/rj/rj-classroom-session.png",
-  academicsSeminar: "/images/rj/rj-classroom-session.png",
+  academicsHero: "/images/maps/rj-maps-classroom.jpg",
+  academicsLab: "/images/maps/rj-maps-classroom.jpg",
+  academicsSeminar: "/images/maps/rj-maps-classroom.jpg",
 
   // Campus Page
   campusHero: "/images/maps/rj-maps-entrance-gate.jpg",
@@ -48,8 +53,8 @@ export const IMAGES = {
 
   // Student Life Page
   studentLifeHero: "/images/maps/rj-maps-sports-day.jpg",
-  studentLifeOrchestra: "/images/rj/rj-stage-performance.png",
-  studentLifeRobotics: "/images/rj/rj-student-achievement.png",
+  studentLifeOrchestra: "/images/maps/rj-maps-stage-dance.jpg",
+  studentLifeRobotics: "/images/maps/rj-maps-stage-event.jpg",
 
   // Contact Page
   contactHero: "/images/maps/rj-maps-entrance-gate.jpg",
@@ -60,17 +65,17 @@ export const IMAGES = {
   sportsCta: "/images/maps/rj-maps-sports-day.jpg",
 
   // Verified Uploaded Asset Registry (High-Definition PNGs)
-  heroCampusBuilding: "/images/rj/rj-hero-campus.png",
-  entranceDay: "/images/rj/rj-campus-entrance-day.png",
+  heroCampusBuilding: "/images/maps/rj-maps-building-exterior.jpg",
+  entranceDay: "/images/maps/rj-maps-entrance-gate.jpg",
   schoolGate: "/images/maps/rj-maps-entrance-gate.jpg",
   campusBuilding: "/images/maps/rj-maps-building-exterior.jpg",
   studentsCelebration: "/images/maps/rj-maps-sports-day.jpg",
-  staffCommunity: "/images/rj/rj-staff-community.png",
+  staffCommunity: "/images/maps/rj-maps-pavilion-playground.jpg",
   stagePerformance: "/images/maps/rj-maps-stage-dance.jpg",
   studentAchievement: "/images/maps/rj-maps-stage-event.jpg",
-  classroomSession: "/images/rj/rj-classroom-session.png",
-  illuminatedEntrance: "/images/rj/rj-illuminated-entrance.png",
-  eveningCampus: "/images/rj/rj-evening-campus.png"
+  classroomSession: "/images/maps/rj-maps-classroom.jpg",
+  illuminatedEntrance: "/images/maps/rj-maps-entrance-gate.jpg",
+  eveningCampus: "/images/maps/rj-maps-building-exterior.jpg"
 };
 
 // Sports Categories Image Directory — real R.J playground / campus photos from Google Maps
@@ -98,7 +103,8 @@ export const SPORTS_FACILITY_IMAGES = {
   swimmingPool: "/images/sports/facility-pool.jpg"
 };
 
-// All 11 Official R.J School Photographs with precise aspect ratios and descriptions:
+// Real photographs of R.J School from its Google Maps listing — 8 unique photos,
+// each used once, with precise aspect ratios and descriptions:
 export const RJ_GALLERY_IMAGES = [
   {
     id: 1,
@@ -107,39 +113,6 @@ export const RJ_GALLERY_IMAGES = [
     title: "Main Campus Architecture",
     category: "Campus Architecture",
     aspect: "aspect-[3/2]" // 2400x1600 native
-  },
-  {
-    id: 8,
-    src: "/images/maps/rj-maps-stage-event.jpg",
-    alt: "R.J student academic recognition and book award presentation",
-    title: "Academic Recognition & Honors",
-    category: "Student Achievement",
-    aspect: "aspect-[3/2]" // 1024x683 native
-  },
-  {
-    id: 10,
-    src: "/images/rj/rj-illuminated-entrance.png",
-    alt: "R.J illuminated fairy-light entrance arch at night",
-    title: "Evening Campus Illumination",
-    category: "Campus Events",
-    aspect: "aspect-[3/2]" // 3:2 native
-  },
-  {
-    id: 11,
-    src: "/images/rj/rj-evening-campus.png",
-    alt: "R.J campus entrance at dusk with pine trees and ambient lighting",
-    title: "Twilight Campus View",
-    category: "Campus Grounds",
-    aspect: "aspect-[3/2]" // 3:2 native
-  },
-  // Real photographs from the school's Google Maps listing
-  {
-    id: 12,
-    src: "/images/maps/rj-maps-building-exterior.jpg",
-    alt: "R.J Matriculation Higher Secondary School main building, Villankurichi Road, Coimbatore",
-    title: "Main School Building",
-    category: "Campus Architecture",
-    aspect: "aspect-[3/2]"
   },
   {
     id: 13,
