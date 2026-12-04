@@ -23,8 +23,8 @@ export default function AcademicsPage() {
         title="Academics at R.J"
         description="Our curriculum encourages students to think critically, explore ideas across disciplines and apply what they learn to real situations."
         imageSrc={IMAGES.academicsHero}
-        imageAlt="R.J main academic building"
-        imageCaption="Main Academic Campus · R.J School"
+        imageAlt="R.J students presenting on stage"
+        imageCaption="Student Presentations · R.J School"
       />
 
       {/* Persistent Academic Navigation with Touch-Friendly Horizontal Scrolling */}

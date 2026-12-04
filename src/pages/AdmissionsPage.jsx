@@ -27,8 +27,8 @@ export default function AdmissionsPage() {
         title="Admissions at R.J"
         description="We welcome families who share our belief in a curious, balanced and thoughtful education. Learn about our admissions process and how to apply."
         imageSrc={IMAGES.admissionsHero}
-        imageAlt="R.J students performing on stage"
-        imageCaption="Student Life & Celebration · Coimbatore, Tamil Nadu"
+        imageAlt="R.J students at the annual sports day"
+        imageCaption="Sports Day · R.J School, Coimbatore"
       />
 
       {/* Why Families Choose R.J */}

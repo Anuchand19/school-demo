@@ -40,8 +40,8 @@ export default function GalleryPage() {
         title="Life & Spaces at R.J"
         description="A visual journey across our classrooms, grounds, performances, sports ground, and vibrant community traditions."
         imageSrc={IMAGES.campusBuilding}
-        imageAlt={`${SCHOOL_INFO.name} School Campus and Community`}
-        imageCaption={`Main Academic Campus · ${SCHOOL_INFO.locationBadge}`}
+        imageAlt="R.J school cultural dance performance on stage"
+        imageCaption="Cultural Performance · R.J School"
       />
 
       {/* Official Editorial Image Gallery with Lightbox */}

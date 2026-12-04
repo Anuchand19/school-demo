@@ -34,7 +34,7 @@ export const IMAGES = {
   aboutFounders: "/images/maps/rj-maps-sports-day.jpg",
 
   // Academics Page
-  academicsHero: "/images/maps/rj-maps-building-exterior.jpg",
+  academicsHero: "/images/maps/rj-maps-stage-event.jpg",
   academicsLab: "/images/maps/rj-maps-stage-event.jpg",
   academicsSeminar: "/images/maps/rj-maps-pavilion-playground.jpg",
 
@@ -46,7 +46,7 @@ export const IMAGES = {
   campusSports: "/images/maps/rj-maps-pavilion-playground.jpg",
 
   // Admissions Page
-  admissionsHero: "/images/maps/rj-maps-stage-event.jpg",
+  admissionsHero: "/images/maps/rj-maps-sports-day.jpg",
   admissionsWalk: "/images/maps/rj-maps-sports-day.jpg",
 
   // Student Life Page
@@ -66,7 +66,7 @@ export const IMAGES = {
   heroCampusBuilding: "/images/maps/rj-maps-building-exterior.jpg",
   entranceDay: "/images/maps/rj-maps-entrance-gate.jpg",
   schoolGate: "/images/maps/rj-maps-entrance-gate.jpg",
-  campusBuilding: "/images/maps/rj-maps-building-exterior.jpg",
+  campusBuilding: "/images/maps/rj-maps-stage-dance.jpg",
   studentsCelebration: "/images/maps/rj-maps-sports-day.jpg",
   staffCommunity: "/images/maps/rj-maps-pavilion-playground.jpg",
   stagePerformance: "/images/maps/rj-maps-stage-dance.jpg",
