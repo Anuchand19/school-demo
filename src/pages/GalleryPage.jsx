@@ -131,17 +131,17 @@ export default function GalleryPage() {
             </p>
           </div>
 
-          {/* Collage of reels — mixed tile sizes, like a reels feed; each tile carries the Instagram logo at the top-right corner */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+          {/* Reels as cards — one uniform card per reel: video on top, title and date below */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
-              { code: 'Df1xateMX0E', title: 'Chrysalis 2026', span: 'lg:col-span-7' },
-              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27', span: 'lg:col-span-5' },
-              { code: 'Ddniwoas9Ow', title: '20th Year Annual Sports Day — Day 1', span: 'lg:col-span-5' },
-              { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2', span: 'lg:col-span-7' },
-              { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026', span: 'lg:col-span-12' },
+              { code: 'Df1xateMX0E', title: 'Chrysalis 2026', date: '17 Nov 2026' },
+              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27', date: '12 Oct 2026' },
+              { code: 'Ddniwoas9Ow', title: '20th Year Annual Sports Day — Day 1', date: '22 Sep 2026' },
+              { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2', date: '24 Sep 2026' },
+              { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026', date: '1 Sep 2026' },
             ].map((reel) => (
-              <div key={reel.code} className={`${reel.span} w-full`}>
-                <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10 bg-black">
+              <div key={reel.code} className="overflow-hidden border border-[#131E18]/10 bg-white">
+                <div className="relative aspect-video w-full overflow-hidden bg-black">
                   <video
                     src={`/videos/${reel.code}.mp4`}
                     poster={`/videos/posters/${reel.code}.jpg`}
@@ -152,7 +152,10 @@ export default function GalleryPage() {
                   />
                   <InstagramBadge href={`https://www.instagram.com/reel/${reel.code}/`} label={`${reel.title} on Instagram`} />
                 </div>
-                <p className="text-xs sm:text-sm text-[#131E18]/70 font-sans mt-3 text-center">{reel.title}</p>
+                <div className="p-4 sm:p-5">
+                  <p className="text-sm sm:text-base font-sans font-medium text-[#131E18]">{reel.title}</p>
+                  <p className="text-xs font-sans text-[#131E18]/50 mt-1">{reel.date}</p>
+                </div>
               </div>
             ))}
           </div>
