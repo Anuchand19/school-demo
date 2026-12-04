@@ -115,13 +115,13 @@ export default function GalleryPage() {
             {[
               { code: 'Df1xateMX0E', title: 'Chrysalis 2026' },
               { code: 'DewSnIWMORA', title: 'Vijayadashami Celebration 2026' },
-              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27' },
+              { code: 'Dea43f-Mx7I', title: 'Pre-KG Admissions Open 2026–27', aspect: 'aspect-[9/18]' },
               { code: 'Ddniwoas9Ow', title: '20th Year Annual Sports Day — Day 1' },
               { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2' },
               { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026' },
             ].map((reel) => (
               <div key={reel.code} className="max-w-[340px] w-full mx-auto">
-                <div className="relative aspect-[9/16] w-full overflow-hidden border border-[#131E18]/10 bg-[#131E18]">
+                <div className={`relative ${reel.aspect || 'aspect-[9/16]'} w-full overflow-hidden border border-[#131E18]/10 bg-[#131E18]`}>
                   <iframe
                     title={`${reel.title} — R.J School Instagram reel`}
                     src={`https://www.instagram.com/reel/${reel.code}/embed/`}
