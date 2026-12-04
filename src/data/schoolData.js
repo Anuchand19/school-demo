@@ -159,7 +159,7 @@ export const ACADEMIC_DIVISIONS = [
       "Games and physical education"
     ],
     environment: "Light-filled classrooms with writeable surfaces, class mini-libraries, and immediate access to outdoor green courtyards.",
-    image: "/images/maps/rj-maps-courtyard.jpg"
+    image: "/images/maps/rj-maps-playground-aerial.png"
   },
   {
     id: "middle-school",

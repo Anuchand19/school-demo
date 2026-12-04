@@ -14,7 +14,6 @@ export const MAPS_IMAGES = {
   entranceGate: "/images/maps/rj-maps-entrance-gate.jpg",
   pavilionPlayground: "/images/maps/rj-maps-pavilion-playground.jpg",
   playgroundAerial: "/images/maps/rj-maps-playground-aerial.png",
-  courtyard: "/images/maps/rj-maps-courtyard.jpg",
   classroom: "/images/maps/rj-maps-classroom.jpg",
   stageEvent: "/images/maps/rj-maps-stage-event.jpg",
   stageDance: "/images/maps/rj-maps-stage-dance.jpg",
@@ -137,14 +136,6 @@ export const RJ_GALLERY_IMAGES = [
     title: "School Playground",
     category: "Sports",
     aspect: "aspect-[16/9]"
-  },
-  {
-    id: 16,
-    src: "/images/maps/rj-maps-courtyard.jpg",
-    alt: "Paved courtyard beside the R.J School building",
-    title: "Campus Courtyard",
-    category: "Campus Grounds",
-    aspect: "aspect-[9/16]"
   },
   {
     id: 17,

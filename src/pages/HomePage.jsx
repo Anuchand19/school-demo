@@ -49,7 +49,7 @@ export default function HomePage() {
       title: "PRIMARY",
       grades: "Std I – V · Ages 6 – 10",
       description: "Foundational literacy, mathematical reasoning, scientific inquiry, digital literacy, and collaborative problem-solving.",
-      image: "/images/maps/rj-maps-courtyard.jpg",
+      image: "/images/maps/rj-maps-playground-aerial.png",
       link: "/academics"
     },
     {
