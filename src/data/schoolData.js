@@ -445,14 +445,14 @@ export const ADMISSIONS_FAQS = [
 // School leadership: verified names only — founder (memorial plaque + the
 // school's own admissions reel), principal (UDISE+ records), secretary
 // (Chrysalis news report). No correspondent or vice-principal name was found.
-// Photos: only the founder has a real image (taken from the school's own
-// admissions reel); the others use monogram tiles until real photos are supplied.
+// Photos: the founder's portrait was removed at the user's request on
+// 2026-12-04; all three use monogram tiles until real photos are supplied.
 export const SCHOOL_LEADERSHIP = [
   {
     name: "R. Jayalakshmi",
     role: "Founder",
     initials: "RJ",
-    image: "/images/leadership/rj-founder-jayalakshmi.jpg",
+    image: null,
     bio: "Founded R.J Matriculation Higher Secondary School in Vilankurichi in 2007."
   },
   {
