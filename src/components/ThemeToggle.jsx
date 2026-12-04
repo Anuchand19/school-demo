@@ -11,7 +11,7 @@ function getInitialTheme() {
   return window.matchMedia('(prefers-color-scheme: dark)').matches;
 }
 
-export default function ThemeToggle({ overDark = false }) {
+export default function ThemeToggle({ overDark = false, keepDark = false }) {
   const [isDark, setIsDark] = useState(getInitialTheme);
 
   useEffect(() => {
@@ -29,7 +29,7 @@ export default function ThemeToggle({ overDark = false }) {
       onClick={() => setIsDark((d) => !d)}
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
       title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-      className={`min-h-[44px] min-w-[44px] px-2 flex items-center justify-center transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+      className={`min-h-[44px] min-w-[44px] px-2 flex items-center justify-center transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${keepDark ? 'header-keep-dark' : ''} ${
         overDark
           ? 'text-[#FAF8F5]/85 hover:text-[#C59A3F]'
           : 'text-[#131E18]/80 hover:text-[#C59A3F]'

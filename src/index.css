@@ -469,3 +469,17 @@
 .dark ::-webkit-scrollbar-track { background: #101713; }
 .dark ::-webkit-scrollbar-thumb { background: #2E4036; }
 .dark ::selection { color: #F2EFE8; }
+
+/* Header over a bright hero photo: keep the nav dark in dark mode too (home hero is bright) */
+.dark .header-keep-dark, .dark .header-keep-dark * { color: #131E18; }
+.dark .header-keep-dark { border-color: rgba(19, 30, 24, 0.25); }
+
+/* Hero Admissions button sits over the bright photo: keep it dark in dark mode too */
+.dark .hero-keep-dark-btn { color: #131E18; border-color: rgba(19, 30, 24, 0.35); }
+.dark .hero-keep-dark-btn:hover { border-color: #131E18; background-color: rgba(250, 248, 245, 0.85); }
+
+/* Footer: keep it deep in dark mode and lift the faint small print */
+.dark footer { background-color: #0A100D; }
+.dark footer .text-white\/40 { color: rgba(255, 255, 255, 0.65); }
+.dark footer .text-white\/50 { color: rgba(255, 255, 255, 0.75); }
+.dark footer .text-white\/60 { color: rgba(255, 255, 255, 0.8); }

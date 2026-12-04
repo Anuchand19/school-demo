@@ -170,7 +170,7 @@ export default function HomePage() {
                 <span>EXPLORE R.J</span>
                 <ArrowRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
-              <Link to="/admissions/apply" className="btn-secondary group">
+              <Link to="/admissions/apply" className="hero-keep-dark-btn btn-secondary group">
                 <span>ADMISSIONS</span>
                 <ArrowUpRight className="w-3.5 h-3.5 text-[#C59A3F] transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
               </Link>

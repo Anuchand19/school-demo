@@ -6,7 +6,7 @@ import { Menu, X, ArrowUpRight, Calendar, Compass } from 'lucide-react';
 import { SCHOOL_INFO } from '../data/schoolData';
 import { usePreloader } from '../context/PreloaderContext';
 
-function NavItem({ link, idx, location, headerRevealed, isSettled, overDark }) {
+function NavItem({ link, idx, location, headerRevealed, isSettled, overDark, keepDark }) {
   const isCurrentActive = link.path === '/'
     ? location.pathname === '/'
     : location.pathname === link.path ||
@@ -24,7 +24,7 @@ function NavItem({ link, idx, location, headerRevealed, isSettled, overDark }) {
           ? 'color 200ms'
           : `opacity 300ms ease-out ${40 + idx * 30}ms, transform 300ms ease-out ${40 + idx * 30}ms, color 200ms`
       }}
-      className={`group relative text-[10px] xl:text-[11px] 2xl:text-[11.5px] tracking-[0.14em] xl:tracking-[0.18em] uppercase font-semibold font-sans py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+      className={`group relative text-[10px] xl:text-[11px] 2xl:text-[11.5px] tracking-[0.14em] xl:tracking-[0.18em] uppercase font-semibold font-sans py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${keepDark ? 'header-keep-dark' : ''} ${
         isCurrentActive
           ? overDark ? 'text-[#FAF8F5]' : 'text-[#131E18]'
           : overDark ? 'text-[#FAF8F5]/70 hover:text-[#FAF8F5]' : 'text-[#131E18]/70 hover:text-[#131E18]'
@@ -123,6 +123,9 @@ export default function Header() {
   // it flips back to the normal light bar with dark text.
   const darkHeroPages = ['/sports'];
   const overDarkHero = darkHeroPages.includes(location.pathname) && !scrolled;
+  // At the top of any other page the header sits over a bright photo/cream,
+  // so in dark mode its text must stay dark to remain readable there.
+  const atTopBright = !scrolled && !darkHeroPages.includes(location.pathname);
 
   return (
     <>
@@ -139,7 +142,7 @@ export default function Header() {
           }`}
         >
           {/* LEFT: School Logo with Persistent Single-Element Journey Support */}
-          <div className="flex items-center shrink-0">
+          <div className={`flex items-center shrink-0 ${atTopBright ? 'header-keep-dark' : ''}`}>
             <BrandLogo
               variant={overDarkHero ? 'light' : 'dark'}
               showSubtitle={true}
@@ -162,6 +165,7 @@ export default function Header() {
                 headerRevealed={headerRevealed}
                 isSettled={isSettled}
                 overDark={overDarkHero}
+                keepDark={atTopBright}
               />
             ))}
           </nav>
@@ -175,12 +179,12 @@ export default function Header() {
               transition: isSettled ? 'none' : 'opacity 320ms ease-out 320ms, transform 320ms ease-out 320ms'
             }}
           >
-            <ThemeToggle overDark={overDarkHero} />
+            <ThemeToggle overDark={overDarkHero} keepDark={atTopBright} />
             <Link
               to="/admissions/visit"
               className={`text-[11.5px] tracking-[0.2em] uppercase font-semibold font-sans hover:text-[#C59A3F] hover:-translate-y-0.5 transition-all duration-200 min-h-[44px] px-2 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
                 overDarkHero ? 'text-[#FAF8F5]/85' : 'text-[#131E18]/80'
-              }`}
+              } ${atTopBright ? 'header-keep-dark' : ''}`}
             >
               VISIT US
             </Link>
@@ -199,10 +203,10 @@ export default function Header() {
 
           {/* MOBILE: Theme Toggle + Refined Menu Button */}
           <div className="flex items-center gap-1 lg:hidden">
-            <ThemeToggle overDark={overDarkHero} />
+            <ThemeToggle overDark={overDarkHero} keepDark={atTopBright} />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${
+              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] ${atTopBright ? 'header-keep-dark' : ''} ${
                 overDarkHero
                   ? 'border-white/30 text-[#FAF8F5] hover:border-[#C59A3F]'
                   : 'border-[#131E18]/20 text-[#131E18] hover:border-[#131E18]'
