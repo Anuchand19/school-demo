@@ -69,8 +69,9 @@ export default function Header() {
       const currentScrollY = window.scrollY;
 
       // Determine whether scrolled past top threshold (colours flip once
-      // the wash is about half faded in, so the change never snaps)
-      setScrolled(currentScrollY > 60);
+      // the wash is mostly faded in, so the change never snaps and the
+      // text never passes through a low-contrast mid-grey stage)
+      setScrolled(currentScrollY > 100);
       setScrollY(currentScrollY);
 
       // The bar never hides on scroll: it stays visible and only changes
