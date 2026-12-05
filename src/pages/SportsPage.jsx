@@ -118,7 +118,7 @@ export default function SportsPage() {
               {/* 6 Virtues Grid */}
               <ScrollReveal delay={100} className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 pt-2 border-t border-[#131E18]/10">
                 {SPORTS_PROGRAM_DATA.introduction.values.map((v, idx) => (
-                  <div key={idx} className="p-3.5 bg-[#F5F2EA] border border-[#131E18]/10 rounded-none space-y-1">
+                  <div key={idx} className="p-3.5 bg-[#F5F2EA] border border-[#131E18]/10 rounded-2xl space-y-1">
                     <div className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876]" />
                       <h4 className="font-sans font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#131E18]">
@@ -185,7 +185,7 @@ export default function SportsPage() {
                     loading="lazy"
                   />
                   <div className="img-unified-overlay" />
-                  <div className="absolute top-3 left-3 z-30 bg-[#131E18]/85 backdrop-blur-md px-2.5 py-0.5 text-[9px] uppercase tracking-wider font-sans font-semibold text-white/90 rounded-sm">
+                  <div className="absolute top-3 left-3 z-30 bg-[#131E18]/85 backdrop-blur-md px-2.5 py-0.5 text-[9px] uppercase tracking-wider font-sans font-semibold text-white/90 rounded-full">
                     {sport.season}
                   </div>
                   <div className="absolute bottom-3 right-3 z-30 card-arrow-shift text-white/90">
@@ -250,7 +250,7 @@ export default function SportsPage() {
               <ScrollReveal
                 key={idx}
                 delay={idx * 60}
-                className="space-y-2 p-5 sm:p-6 bg-white/[0.04] border border-white/10 rounded-none backdrop-blur-sm card-sports"
+                className="space-y-2 p-5 sm:p-6 bg-white/[0.04] border border-white/10 rounded-2xl backdrop-blur-sm card-sports"
               >
                 <div className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#C9A876] font-normal tracking-tight flex items-baseline">
                   <AnimatedCounter end={item.number} suffix={item.suffix} />
@@ -306,7 +306,7 @@ export default function SportsPage() {
                     loading="lazy"
                   />
                   <div className="img-unified-overlay" />
-                  <div className="absolute top-3 left-3 z-30 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] uppercase tracking-wider font-sans font-semibold text-white/90 rounded-sm">
+                  <div className="absolute top-3 left-3 z-30 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] uppercase tracking-wider font-sans font-semibold text-white/90 rounded-full">
                     {facility.badge}
                   </div>
                 </div>

@@ -250,14 +250,14 @@ export default function HomePage() {
 
             {/* Right Column: Community & Staff Photograph */}
             <div className="lg:col-span-6">
-              <div className="relative aspect-[4/3] overflow-hidden group">
+              <div className="relative aspect-[4/3] overflow-hidden group rounded-2xl">
                 <img
                   src={IMAGES.aboutFounders}
                   alt="R.J School leadership, educators, and community"
                   className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                   loading="lazy"
                 />
-                <div className="absolute bottom-4 left-4 right-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-4 py-2 border border-white/10 text-white">
+                <div className="absolute bottom-4 left-4 right-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-4 py-2 border border-white/10 text-white rounded-2xl">
                   <span className="text-[10px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold block">
                     EDUCATIONAL MENTORSHIP
                   </span>
@@ -306,11 +306,11 @@ export default function HomePage() {
             {academicStages.map((stage) => (
               <article 
                 key={stage.id} 
-                className="bg-[#FAF8F5] border border-[#131E18]/10 p-5 sm:p-6 lg:p-7 flex flex-col justify-between transition-all duration-300 hover:shadow-md hover:border-[#131E18]/30 group"
+                className="bg-[#FAF8F5] border border-[#131E18]/10 p-5 sm:p-6 lg:p-7 flex flex-col justify-between transition-all duration-300 hover:shadow-md hover:border-[#131E18]/30 group rounded-2xl"
               >
                 <div className="space-y-4">
                   {/* Small Visual */}
-                  <div className="relative aspect-[16/10] overflow-hidden bg-[#131E18]">
+                  <div className="relative aspect-[16/10] overflow-hidden bg-[#131E18] rounded-xl">
                     <img
                       src={stage.image}
                       alt={stage.title}
@@ -381,7 +381,7 @@ export default function HomePage() {
           </div>
 
           {/* Section 14: One Large, Prominent School-Building Photograph */}
-          <div className="relative aspect-[16/9] overflow-hidden group">
+          <div className="relative aspect-[16/9] overflow-hidden group rounded-3xl">
             <img
               src="/images/maps/rj-maps-building-exterior.jpg"
               alt="R.J School Campus Entrance and Architectural Welcome Pavilion"
@@ -468,7 +468,7 @@ export default function HomePage() {
                   loading="lazy"
                 />
                 <div className="img-unified-overlay" />
-                <div className="absolute top-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876] rounded-sm">
+                <div className="absolute top-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876] rounded-full">
                   COMMUNITY & STUDENT SPIRIT
                 </div>
               </div>
@@ -541,15 +541,15 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             
             {/* Featured Event: Real Stage Performance Photograph */}
-            <article className="lg:col-span-7 bg-[#F5F2EA] border border-[#131E18]/10 p-5 sm:p-7 space-y-4 group">
-              <div className="relative aspect-[16/10] overflow-hidden bg-[#131E18]">
+            <article className="lg:col-span-7 bg-[#F5F2EA] border border-[#131E18]/10 p-5 sm:p-7 space-y-4 group rounded-2xl">
+              <div className="relative aspect-[16/10] overflow-hidden bg-[#131E18] rounded-xl">
                 <img
                   src={STUDENT_EVENTS[0].image}
                   alt={STUDENT_EVENTS[0].title}
                   className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                   loading="lazy"
                 />
-                <div className="absolute top-3 left-3 bg-[#131E18]/90 backdrop-blur-md px-3 py-1 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876]">
+                <div className="absolute top-3 left-3 bg-[#131E18]/90 backdrop-blur-md px-3 py-1 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876] rounded-full">
                   FEATURED EVENT
                 </div>
               </div>
@@ -645,14 +645,14 @@ export default function HomePage() {
 
             {/* Right Welcome Pavilion Visual */}
             <div className="lg:col-span-6">
-              <div className="relative aspect-[16/11] overflow-hidden group">
+              <div className="relative aspect-[16/11] overflow-hidden group rounded-2xl">
                 <img
                   src={IMAGES.schoolGate}
                   alt="R.J school campus entrance gate and welcome archway"
                   className="w-full h-full object-cover img-interactive filter brightness-[0.98]"
                   loading="lazy"
                 />
-                <div className="absolute bottom-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876]">
+                <div className="absolute bottom-4 left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1.5 border border-white/10 text-[9px] uppercase tracking-[0.22em] font-sans font-semibold text-[#C9A876] rounded-full">
                   R.J CAMPUS · WELCOME PAVILION
                 </div>
               </div>

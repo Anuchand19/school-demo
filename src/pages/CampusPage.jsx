@@ -66,7 +66,7 @@ export default function CampusPage() {
                       loading="lazy"
                     />
                     <div className="img-unified-overlay" />
-                    <div className="absolute top-3.5 left-3.5 sm:top-4 sm:left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-sans text-white/90 border border-white/10 rounded-sm">
+                    <div className="absolute top-3.5 left-3.5 sm:top-4 sm:left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-sans text-white/90 border border-white/10 rounded-full">
                       {section.tag}
                     </div>
                   </div>

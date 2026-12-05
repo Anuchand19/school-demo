@@ -57,7 +57,7 @@ export default function AboutPage() {
           </div>
 
           {/* Documentary Image: Preserves exact native ratio with zero crop or over-enlargement */}
-          <div className="mt-10 sm:mt-16 relative max-w-4xl mx-auto overflow-hidden aspect-[16/9]">
+          <div className="mt-10 sm:mt-16 relative max-w-4xl mx-auto overflow-hidden aspect-[16/9] rounded-3xl">
             <img
               src={IMAGES.aboutCampusArch}
               alt="R.J school playground and campus grounds from above"
@@ -131,7 +131,7 @@ export default function AboutPage() {
             </div>
 
             {/* Dynamic Value Explanation Panel */}
-            <div key={activeValue.id} className="lg:col-span-7 bg-[#F5F2EA] p-6 sm:p-10 lg:p-12 border border-[#131E18]/10 space-y-4 sm:space-y-6 animate-page-enter">
+            <div key={activeValue.id} className="lg:col-span-7 bg-[#F5F2EA] p-6 sm:p-10 lg:p-12 border border-[#131E18]/10 space-y-4 sm:space-y-6 animate-page-enter rounded-3xl">
               <div className="flex items-center justify-between border-b border-[#131E18]/10 pb-3 sm:pb-4">
                 <span className="text-[11px] sm:text-xs uppercase tracking-[0.2em] text-[#C9A876] font-semibold font-sans">
                   VALUE {activeValue.short} · {activeValue.name.toUpperCase()}
@@ -232,7 +232,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
             {LEADERSHIP_TEAM.map((leader, idx) => (
               <div key={idx} className="space-y-3 sm:space-y-4 border-t border-[#131E18]/15 pt-5 sm:pt-6">
-                <div className="aspect-[4/3] overflow-hidden flex items-center justify-center">
+                <div className="aspect-[4/3] overflow-hidden flex items-center justify-center rounded-2xl">
                   <img
                     src={leader.image}
                     alt={leader.name}
@@ -280,7 +280,7 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
             <div className="space-y-2.5 sm:space-y-3">
-              <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center">
+              <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center rounded-2xl">
                 <img
                   src={IMAGES.aboutFounders}
                   alt="R.J school faculty and staff community"
@@ -296,7 +296,7 @@ export default function AboutPage() {
             </div>
 
             <div className="space-y-2.5 sm:space-y-3">
-              <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center">
+              <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center rounded-2xl">
                 <img
                   src={IMAGES.academicsSeminar}
                   alt="R.J classroom session and learners"
@@ -312,7 +312,7 @@ export default function AboutPage() {
             </div>
 
             <div className="space-y-2.5 sm:space-y-3">
-              <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center">
+              <div className="aspect-[4/3] overflow-hidden bg-[#131E18] flex items-center justify-center rounded-2xl">
                 <img
                   src={IMAGES.admissionsWalk}
                   alt="R.J school campus entrance with arch and green hedge"

@@ -54,7 +54,7 @@ export default function EditorialMaskReveal({
   };
 
   return (
-    <div ref={containerRef} className={`relative overflow-hidden ${className}`}>
+    <div ref={containerRef} className={`relative overflow-hidden rounded-2xl ${className}`}>
       {/* Content / Image */}
       <div
         className="w-full h-full transition-transform ease-out will-change-transform"

@@ -238,7 +238,7 @@ export default function Header() {
             <ThemeToggle overDark={overDark} keepDark={atTopBright} />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${atTopBright ? 'header-keep-dark' : ''} ${
+              className={`min-h-[44px] min-w-[44px] px-3.5 py-2 flex items-center justify-center gap-2 border bg-transparent transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] rounded-full ${atTopBright ? 'header-keep-dark' : ''} ${
                 overDark
                   ? 'border-white/30 text-[#FAF8F5] hover:border-[#C9A876]'
                   : 'border-[#131E18]/20 text-[#131E18] hover:border-[#131E18]'
@@ -276,7 +276,7 @@ export default function Header() {
           <BrandLogo variant="light" isHeaderLogo={false} />
           <button
             onClick={() => setMobileMenuOpen(false)}
-            className="min-h-[44px] min-w-[44px] px-3 py-2 flex items-center justify-center gap-2 border border-white/20 text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
+            className="min-h-[44px] min-w-[44px] px-3 py-2 flex items-center justify-center gap-2 border border-white/20 text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] rounded-full"
             aria-label="Close navigation menu"
           >
             <span className="text-[11px] font-sans font-semibold tracking-[0.2em] uppercase">
@@ -325,7 +325,7 @@ export default function Header() {
               <Link
                 to="/admissions/visit"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-5 border border-white/25 text-xs tracking-[0.18em] uppercase font-medium text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
+                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-5 border border-white/25 text-xs tracking-[0.18em] uppercase font-medium text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] rounded-full"
               >
                 <Calendar className="w-4 h-4 text-[#C9A876]" />
                 <span>Book a Visit</span>
@@ -333,7 +333,7 @@ export default function Header() {
               <Link
                 to="/admissions/apply"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-5 bg-[#C9A876] text-[#131E18] text-xs tracking-[0.18em] uppercase font-semibold hover:bg-[#D4A84D] transition-colors cursor-pointer shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5]"
+                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-5 bg-[#C9A876] text-[#131E18] text-xs tracking-[0.18em] uppercase font-semibold hover:bg-[#D4A84D] transition-colors cursor-pointer shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5] rounded-full"
               >
                 <Compass className="w-4 h-4" />
                 <span>Apply Now</span>

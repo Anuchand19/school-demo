@@ -88,7 +88,7 @@ export default function ScheduleVisitPage() {
           {/* LEFT COLUMN: Campus Visit Information & Tour Ethos */}
           <ScrollReveal className="lg:col-span-5 space-y-6 sm:space-y-8" delay={40}>
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#131E18]/5 border border-[#131E18]/10 text-[10px] font-sans font-semibold uppercase tracking-[0.26em] text-[#C9A876] mb-3 sm:mb-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#131E18]/5 border border-[#131E18]/10 text-[10px] font-sans font-semibold uppercase tracking-[0.26em] text-[#C9A876] mb-3 sm:mb-4 rounded-full">
                 <Sparkles className="w-3 h-3 text-[#C9A876]" />
                 <span>{SCHOOL_INFO.name} · {SCHOOL_INFO.cityCountry.toUpperCase()}</span>
               </div>
@@ -101,7 +101,7 @@ export default function ScheduleVisitPage() {
             </div>
 
             {/* Introductory Narrative on Campus Experience */}
-            <div className="p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-4">
+            <div className="p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-4 rounded-2xl">
               <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block">
                 THE CAMPUS EXPERIENCE
               </span>
@@ -129,7 +129,7 @@ export default function ScheduleVisitPage() {
             </div>
 
             {/* Visiting Hours & Campus Address */}
-            <div className="p-6 bg-white border border-[#131E18]/10 space-y-5">
+            <div className="p-6 bg-white border border-[#131E18]/10 space-y-5 rounded-2xl">
               <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block">
                 VISITING SCHEDULE & DETAILS
               </span>
@@ -185,7 +185,7 @@ export default function ScheduleVisitPage() {
 
           {/* RIGHT COLUMN: The Visit Request Form or Confirmation Screen */}
           <ScrollReveal className="lg:col-span-7" delay={80}>
-            <div className="bg-white border border-[#131E18]/15 shadow-sm relative overflow-hidden">
+            <div className="bg-white border border-[#131E18]/15 shadow-sm relative overflow-hidden rounded-3xl">
               {/* Gold Top Accent Line */}
               <div className="h-1.5 w-full bg-[#131E18] flex">
                 <div className="h-full w-1/3 bg-[#C9A876]" />
@@ -212,7 +212,7 @@ export default function ScheduleVisitPage() {
                     <strong className="text-[#131E18]">{formData.email}</strong>.
                   </p>
 
-                  <div className="bg-[#FAF8F5] p-5 sm:p-6 border border-[#131E18]/10 text-left max-w-md mx-auto space-y-2 text-xs sm:text-sm font-sans">
+                  <div className="bg-[#FAF8F5] p-5 sm:p-6 border border-[#131E18]/10 text-left max-w-md mx-auto space-y-2 text-xs sm:text-sm font-sans rounded-2xl">
                     <div className="flex justify-between border-b border-[#131E18]/10 pb-2">
                       <span className="text-[#131E18]/60 uppercase tracking-wider text-[11px]">Visit Type:</span>
                       <span className="font-medium text-[#131E18]">{formData.visitType}</span>

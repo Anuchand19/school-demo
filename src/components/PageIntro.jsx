@@ -35,7 +35,7 @@ export default function PageIntro({
         {/* Supporting Visual Element: Preserves Natural Aspect Ratio & Maximum Clarity */}
         {imageSrc && (
           <div
-            className="group relative w-full max-w-5xl mx-auto overflow-hidden animate-fade-up-delay-1 aspect-[16/9]"
+            className="group relative w-full max-w-5xl mx-auto overflow-hidden animate-fade-up-delay-1 aspect-[16/9] rounded-3xl"
           >
             {/* Photograph fills the frame edge-to-edge at its own ratio, blending with the page */}
             <img
@@ -54,13 +54,13 @@ export default function PageIntro({
 
             {/* Institutional Caption Pill */}
             {imageCaption && (
-              <div className="absolute bottom-3 left-3 right-3 sm:right-auto sm:bottom-5 sm:left-6 z-20 bg-[#131E18]/90 backdrop-blur-md px-3 py-1.5 sm:px-4 sm:py-2 border border-white/10 text-[9px] sm:text-[11px] uppercase tracking-[0.2em] text-[#FAF8F5] font-sans leading-relaxed">
+              <div className="absolute bottom-3 left-3 right-3 sm:right-auto sm:bottom-5 sm:left-6 z-20 bg-[#131E18]/90 backdrop-blur-md px-3 py-1.5 sm:px-4 sm:py-2 border border-white/10 text-[9px] sm:text-[11px] uppercase tracking-[0.2em] text-[#FAF8F5] font-sans leading-relaxed rounded-full">
                 {imageCaption}
               </div>
             )}
 
             {/* Subtle View Badge on Hover */}
-            <div className="absolute bottom-3 right-3 sm:bottom-5 sm:right-6 z-20 bg-[#131E18]/90 backdrop-blur-md px-3 py-1.5 text-[9px] sm:text-[10px] uppercase tracking-wider text-[#FAF8F5] border border-white/10 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 pointer-events-none hidden sm:block">
+            <div className="absolute bottom-3 right-3 sm:bottom-5 sm:right-6 z-20 bg-[#131E18]/90 backdrop-blur-md px-3 py-1.5 text-[9px] sm:text-[10px] uppercase tracking-wider text-[#FAF8F5] border border-white/10 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 pointer-events-none hidden sm:block rounded-full">
               VIEW ARCHIVE →
             </div>
           </div>

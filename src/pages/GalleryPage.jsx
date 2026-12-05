@@ -71,7 +71,7 @@ export default function GalleryPage() {
 
           {/* Featured: 19th Annual Day, Part 1 */}
           <div className="mb-8 sm:mb-10">
-            <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10">
+            <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10 rounded-2xl">
               <iframe
                 title="R.J School 19th Annual Day — Kalakriti 2025-26, Part 1"
                 src="https://www.youtube-nocookie.com/embed/qJKYTNfRqd4"
@@ -96,7 +96,7 @@ export default function GalleryPage() {
               { id: 'pY4u8BEIAnY', title: 'Annual Report 2025-26' },
             ].map((video) => (
               <div key={video.id}>
-                <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10">
+                <div className="relative aspect-video w-full overflow-hidden border border-[#131E18]/10 rounded-2xl">
                   <iframe
                     title={video.title}
                     src={`https://www.youtube-nocookie.com/embed/${video.id}`}
@@ -140,7 +140,7 @@ export default function GalleryPage() {
               { code: 'Ddsvl1PM35z', title: '20th Year Annual Sports Day — Day 2', date: '24 Sep 2026' },
               { code: 'DcvhlfUMi7o', title: 'Onam Celebration 2026', date: '1 Sep 2026' },
             ].map((reel) => (
-              <div key={reel.code} className="overflow-hidden border border-[#131E18]/10 bg-white">
+              <div key={reel.code} className="overflow-hidden border border-[#131E18]/10 bg-white rounded-2xl">
                 <div className="relative aspect-video w-full overflow-hidden bg-black">
                   <video
                     src={`/videos/${reel.code}.mp4`}

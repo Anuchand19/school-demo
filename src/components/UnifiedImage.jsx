@@ -56,7 +56,7 @@ export default function UnifiedImage({
       style={{
         transitionDelay: `${delay}ms`
       }}
-      className={`group relative overflow-hidden ${aspectRatio} ${
+      className={`group relative overflow-hidden rounded-2xl ${aspectRatio} ${
         interactive ? 'card-sports cursor-pointer' : ''
       } ${
         priority ? '' : `scroll-image-reveal ${isRevealed ? 'is-revealed' : ''}`

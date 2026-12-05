@@ -80,7 +80,7 @@ export default function AcademicsPage() {
               </p>
             </div>
             <div className="lg:col-span-4 lg:text-right">
-              <span className="inline-block px-3.5 py-1.5 sm:px-4 sm:py-2 bg-[#F5F2EA] text-[#131E18] text-[11px] sm:text-xs font-sans uppercase tracking-wider border border-[#131E18]/10">
+              <span className="inline-block px-3.5 py-1.5 sm:px-4 sm:py-2 bg-[#F5F2EA] text-[#131E18] text-[11px] sm:text-xs font-sans uppercase tracking-wider border border-[#131E18]/10 rounded-full">
                 {division.subtitle}
               </span>
             </div>
@@ -91,7 +91,7 @@ export default function AcademicsPage() {
             
             <div className="lg:col-span-6 space-y-6 sm:space-y-8">
               {/* Focus Areas */}
-              <div className="p-4 sm:p-5 bg-[#F5F2EA] border border-[#131E18]/10 space-y-1.5 sm:space-y-2">
+              <div className="p-4 sm:p-5 bg-[#F5F2EA] border border-[#131E18]/10 space-y-1.5 sm:space-y-2 rounded-2xl">
                 <span className="text-[10px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold block">
                   CORE FOCUS AREAS
                 </span>
@@ -168,7 +168,7 @@ export default function AcademicsPage() {
 
             {/* Context Image for Division */}
             <div className="lg:col-span-6 space-y-3 sm:space-y-4 pt-2 sm:pt-0">
-              <div className="relative aspect-[16/10] sm:aspect-[16/11] overflow-hidden flex items-center justify-center">
+              <div className="relative aspect-[16/10] sm:aspect-[16/11] overflow-hidden flex items-center justify-center rounded-2xl">
                 <img
                   src={division.image}
                   alt={division.title}
@@ -201,7 +201,7 @@ export default function AcademicsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 lg:gap-10">
             {ACADEMIC_PHILOSOPHY_BLOCKS.map((block) => (
-              <div key={block.id} className="p-5 sm:p-7 lg:p-8 bg-[#FAF8F5] border border-[#131E18]/10 space-y-2.5 sm:space-y-3">
+              <div key={block.id} className="p-5 sm:p-7 lg:p-8 bg-[#FAF8F5] border border-[#131E18]/10 space-y-2.5 sm:space-y-3 rounded-2xl">
                 <div className="flex items-center justify-between">
                   <span className="font-serif text-2xl sm:text-3xl text-[#C9A876] font-light">
                     {block.step}

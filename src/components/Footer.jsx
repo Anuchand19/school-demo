@@ -39,14 +39,14 @@ export default function Footer() {
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
               <Link
                 to="/admissions/visit"
-                className="btn-interactive group w-full sm:w-auto px-6 py-3.5 min-h-[44px] border border-white/20 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-all cursor-pointer flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876]"
+                className="btn-interactive group w-full sm:w-auto px-6 py-3.5 min-h-[44px] border border-white/20 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] hover:border-[#C9A876] hover:text-[#C9A876] transition-all cursor-pointer flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] rounded-full"
               >
                 <span>Book a Visit</span>
                 <ArrowRight className="w-3.5 h-3.5 text-[#C9A876] transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
               <Link
                 to="/admissions/apply"
-                className="btn-interactive group w-full sm:w-auto px-7 py-3.5 min-h-[44px] bg-[#C9A876] text-[#131E18] text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#D4A84D] transition-all cursor-pointer shadow-sm flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5]"
+                className="btn-interactive group w-full sm:w-auto px-7 py-3.5 min-h-[44px] bg-[#C9A876] text-[#131E18] text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#D4A84D] transition-all cursor-pointer shadow-sm flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5] rounded-full"
               >
                 <span>Apply Now</span>
                 <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -163,7 +163,7 @@ export default function Footer() {
             <h4 className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-[#C9A876] font-sans font-semibold">
               INSTITUTION
             </h4>
-            <div className="p-3 bg-white/5 border border-white/10 text-[11px] text-white/60 leading-relaxed font-sans">
+            <div className="p-3 bg-white/5 border border-white/10 text-[11px] text-white/60 leading-relaxed font-sans rounded-2xl">
               <span className="text-[#C9A876] block font-semibold mb-1">{SCHOOL_INFO.name}</span>
               {SCHOOL_INFO.tagline}
               <span className="block mt-1 text-white/45">Est. 2007 · Vilankurichi, Coimbatore</span>

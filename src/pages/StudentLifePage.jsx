@@ -67,7 +67,7 @@ export default function StudentLifePage() {
                         loading="lazy"
                       />
                       <div className="img-unified-overlay" />
-                      <div className="absolute top-3.5 left-3.5 sm:top-4 sm:left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-sans text-white/90 border border-white/10 rounded-sm">
+                      <div className="absolute top-3.5 left-3.5 sm:top-4 sm:left-4 z-20 bg-[#131E18]/85 backdrop-blur-md px-3 py-1 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-sans text-white/90 border border-white/10 rounded-full">
                         {domain.title}
                       </div>
                     </div>
@@ -187,7 +187,7 @@ export default function StudentLifePage() {
                 className="card-interactive group p-5 sm:p-7 lg:p-8 bg-[#F5F2EA] border border-[#131E18]/10 hover:border-[#131E18]/25 hover:shadow-md transition-all duration-300 space-y-3 sm:space-y-4"
               >
                 <div 
-                  className="relative aspect-[16/10] overflow-hidden flex items-center justify-center"
+                  className="relative aspect-[16/10] overflow-hidden flex items-center justify-center rounded-xl"
                 >
                   <img
                     src={story.image}
@@ -196,7 +196,7 @@ export default function StudentLifePage() {
                     style={{ imageRendering: 'auto' }}
                     loading="lazy"
                   />
-                  <div className="absolute bottom-3 right-3 z-20 bg-[#131E18]/85 backdrop-blur-md text-[#FAF8F5] text-[10px] tracking-wider uppercase px-2.5 py-1 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 pointer-events-none hidden sm:block">
+                  <div className="absolute bottom-3 right-3 z-20 bg-[#131E18]/85 backdrop-blur-md text-[#FAF8F5] text-[10px] tracking-wider uppercase px-2.5 py-1 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 pointer-events-none hidden sm:block rounded-full">
                     {story.category}
                   </div>
                 </div>

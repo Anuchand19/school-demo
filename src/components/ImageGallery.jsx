@@ -206,7 +206,7 @@ export default function ImageGallery({
               <img
                 src={images[activeIdx].src}
                 alt={images[activeIdx].alt}
-                className="max-h-[72vh] max-w-full object-contain shadow-xl transition-all duration-300"
+                className="max-h-[72vh] max-w-full object-contain shadow-xl transition-all duration-300 rounded-2xl"
                 style={{
                   imageRendering: 'auto'
                 }}

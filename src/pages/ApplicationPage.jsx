@@ -61,7 +61,7 @@ export default function ApplicationPage() {
           {/* LEFT COLUMN: Institutional Overview & Application Guidance */}
           <ScrollReveal className="lg:col-span-5 space-y-6 sm:space-y-8" delay={40}>
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#131E18]/5 border border-[#131E18]/10 text-[10px] font-sans font-semibold uppercase tracking-[0.26em] text-[#C9A876] mb-3 sm:mb-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#131E18]/5 border border-[#131E18]/10 text-[10px] font-sans font-semibold uppercase tracking-[0.26em] text-[#C9A876] mb-3 sm:mb-4 rounded-full">
                 <Sparkles className="w-3 h-3 text-[#C9A876]" />
                 <span>{SCHOOL_INFO.name} · {SCHOOL_INFO.cityCountry.toUpperCase()}</span>
               </div>
@@ -74,12 +74,12 @@ export default function ApplicationPage() {
             </div>
 
             {/* Application Progression Guide */}
-            <div className="p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-5">
+            <div className="p-6 bg-[#F5F2EA] border border-[#131E18]/10 space-y-5 rounded-2xl">
               <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block">
                 APPLICATION STAGES
               </span>
               <div className="space-y-4">
-                <div className="card-interactive p-3 rounded-none bg-white/50 hover:bg-white transition-all flex items-start gap-3.5">
+                <div className="card-interactive p-3 rounded-2xl bg-white/50 hover:bg-white transition-all flex items-start gap-3.5">
                   <span className="w-6 h-6 rounded-full bg-[#131E18] text-[#FAF8F5] text-xs font-sans font-semibold flex items-center justify-center shrink-0 mt-0.5">
                     1
                   </span>
@@ -91,7 +91,7 @@ export default function ApplicationPage() {
                   </div>
                 </div>
 
-                <div className="card-interactive p-3 rounded-none bg-white/50 hover:bg-white transition-all flex items-start gap-3.5">
+                <div className="card-interactive p-3 rounded-2xl bg-white/50 hover:bg-white transition-all flex items-start gap-3.5">
                   <span className="w-6 h-6 rounded-full bg-white border border-[#131E18]/20 text-[#131E18] text-xs font-sans font-semibold flex items-center justify-center shrink-0 mt-0.5">
                     2
                   </span>
@@ -103,7 +103,7 @@ export default function ApplicationPage() {
                   </div>
                 </div>
 
-                <div className="card-interactive p-3 rounded-none bg-white/50 hover:bg-white transition-all flex items-start gap-3.5">
+                <div className="card-interactive p-3 rounded-2xl bg-white/50 hover:bg-white transition-all flex items-start gap-3.5">
                   <span className="w-6 h-6 rounded-full bg-white border border-[#131E18]/20 text-[#131E18] text-xs font-sans font-semibold flex items-center justify-center shrink-0 mt-0.5">
                     3
                   </span>
@@ -119,7 +119,7 @@ export default function ApplicationPage() {
 
             {/* Direct Admissions Assistance & Visit Prompt */}
             <div className="space-y-4 text-xs sm:text-sm text-[#131E18]/75 font-sans">
-              <div className="p-5 border border-[#131E18]/10 bg-white/70 space-y-3">
+              <div className="p-5 border border-[#131E18]/10 bg-white/70 space-y-3 rounded-2xl">
                 <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-[#131E18]/60 block">
                   ADMISSIONS DESK ASSISTANCE
                 </span>
@@ -155,7 +155,7 @@ export default function ApplicationPage() {
 
           {/* RIGHT COLUMN: The Application Form or Confirmation Screen */}
           <ScrollReveal className="lg:col-span-7" delay={80}>
-            <div className="bg-white border border-[#131E18]/15 shadow-sm relative overflow-hidden">
+            <div className="bg-white border border-[#131E18]/15 shadow-sm relative overflow-hidden rounded-3xl">
               {/* Gold Top Accent Line */}
               <div className="h-1.5 w-full bg-[#131E18] flex">
                 <div className="h-full w-1/3 bg-[#C9A876]" />
@@ -183,7 +183,7 @@ export default function ApplicationPage() {
                     <strong className="text-[#131E18]">{formData.email}</strong>.
                   </p>
 
-                  <div className="bg-[#FAF8F5] p-5 sm:p-6 border border-[#131E18]/10 text-left max-w-md mx-auto space-y-2 text-xs sm:text-sm font-sans">
+                  <div className="bg-[#FAF8F5] p-5 sm:p-6 border border-[#131E18]/10 text-left max-w-md mx-auto space-y-2 text-xs sm:text-sm font-sans rounded-2xl">
                     <div className="flex justify-between border-b border-[#131E18]/10 pb-2">
                       <span className="text-[#131E18]/60 uppercase tracking-wider text-[11px]">Candidate:</span>
                       <span className="font-medium text-[#131E18]">{formData.studentName}</span>

@@ -99,7 +99,7 @@ export default function AdmissionsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 border-t border-[#131E18]/15 pt-6 sm:pt-8">
             {ADMISSIONS_4_STEPS.map((step) => (
-              <div key={step.step} className="space-y-2.5 sm:space-y-3 p-5 sm:p-6 bg-[#FAF8F5] border border-[#131E18]/10">
+              <div key={step.step} className="space-y-2.5 sm:space-y-3 p-5 sm:p-6 bg-[#FAF8F5] border border-[#131E18]/10 rounded-2xl">
                 <span className="font-serif text-3xl sm:text-5xl text-[#C9A876] font-light block">
                   {step.step}
                 </span>
@@ -132,7 +132,7 @@ export default function AdmissionsPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-7 bg-[#F5F2EA] p-6 sm:p-8 lg:p-10 border border-[#131E18]/10 space-y-3">
+          <div className="lg:col-span-7 bg-[#F5F2EA] p-6 sm:p-8 lg:p-10 border border-[#131E18]/10 space-y-3 rounded-3xl">
             {REQUIRED_DOCUMENTS_LIST.map((doc, idx) => (
               <div key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-[#131E18]/80 font-sans">
                 <CheckCircle2 className="w-4 h-4 text-[#C9A876] shrink-0 mt-0.5" />
@@ -161,7 +161,7 @@ export default function AdmissionsPage() {
             return (
               <div
                 key={idx}
-                className="bg-[#FAF8F5] border border-[#131E18]/15 transition-all duration-200"
+                className="bg-[#FAF8F5] border border-[#131E18]/15 transition-all duration-200 rounded-2xl"
               >
                 <button
                   onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
