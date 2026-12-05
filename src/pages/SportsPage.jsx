@@ -38,6 +38,9 @@ export default function SportsPage() {
           {/* Subtle Directional Vignette Gradient */}
           <div className="absolute inset-0 bg-gradient-to-t from-[#131E18] via-[#131E18]/40 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#131E18]/80 via-transparent to-[#131E18]/60" />
+
+          {/* Bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */}
+          <div className="hero-dissolve-bottom absolute bottom-0 left-0 right-0 h-40 sm:h-48 pointer-events-none" />
         </div>
 
         {/* Hero Content Container */}
@@ -76,8 +79,6 @@ export default function SportsPage() {
           </div>
         </div>
 
-        {/* Bottom Editorial Accent Strip */}
-        <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#C9A876]/50 to-transparent" />
       </section>
 
       {/* ==================================================
