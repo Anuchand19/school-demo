@@ -78,7 +78,7 @@ export default function HomePage() {
       {/* =========================================================================
           01 — HERO SECTION (Section 6 & 7: Simplified, balanced, photographic)
           ========================================================================= */}
-      <section className="relative min-h-[90vh] lg:min-h-screen flex items-center pt-28 pb-20 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 overflow-hidden">
+      <section className="home-hero relative min-h-[90vh] lg:min-h-screen flex items-center pt-28 pb-20 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 overflow-hidden">
         
         {/* Photographic Canvas: Official R.J Campus Building */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
@@ -104,17 +104,11 @@ export default function HomePage() {
           />
 
           {/* Targeted Editorial Gradient: Left soft warm gradient behind text only, crystal clear building view on right */}
-          <div 
-            className="hidden md:block absolute inset-0 pointer-events-none"
-            style={{
-              background: 'linear-gradient(to right, rgba(250, 248, 245, 0.94) 0%, rgba(250, 248, 245, 0.75) 28%, rgba(250, 248, 245, 0.18) 46%, rgba(250, 248, 245, 0) 62%)'
-            }}
+          <div
+            className="hero-side-gradient hidden md:block absolute inset-0 pointer-events-none"
           />
-          <div 
-            className="md:hidden absolute inset-0 pointer-events-none"
-            style={{
-              background: 'linear-gradient(to top, rgba(250, 248, 245, 0.94) 0%, rgba(250, 248, 245, 0.65) 50%, rgba(250, 248, 245, 0.15) 75%, rgba(250, 248, 245, 0) 100%)'
-            }}
+          <div
+            className="hero-mobile-gradient md:hidden absolute inset-0 pointer-events-none"
           />
 
           {/* Bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */}
@@ -608,7 +602,7 @@ export default function HomePage() {
       {/* =========================================================================
           07 — ADMISSIONS CTA (Section 16: Clear, spacious, two distinct actions)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10 relative overflow-hidden">
+      <section className="admissions-cta py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10 relative overflow-hidden">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">

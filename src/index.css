@@ -471,6 +471,13 @@ textarea {
 .dark .bg-\[\#FAF8F5\]\/10 { background-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
 .dark .bg-\[\#F5F2EA\], .dark .bg-\[\#F3EFE6\] { background-color: #182420; }
 .dark .bg-\[\#EAE4D6\], .dark .bg-\[\#ECEAE4\], .dark .bg-\[\#E7EDE7\] { background-color: #223129; }
+
+/* Home Admissions CTA: in dark mode this section goes white (dark text) instead of dark */
+.dark section.admissions-cta { background-color: #ffffff; border-bottom-color: rgba(19, 30, 24, 0.1); }
+.dark .admissions-cta .text-\[\#131E18\] { color: #131E18; }
+.dark .admissions-cta .text-\[\#131E18\]\/75 { color: rgba(19, 30, 24, 0.75); }
+.dark .admissions-cta .btn-secondary { color: #131E18; border-color: rgba(19, 30, 24, 0.35); }
+.dark .admissions-cta .btn-secondary:hover { border-color: #131E18; background-color: rgba(250, 248, 245, 0.85); }
 .dark .bg-white { background-color: #1C2922; }
 .dark .bg-\[\#131E18\] { background-color: #1E2A23; }
 .dark .bg-\[\#131E18\]\/85 { background-color: color-mix(in oklab, #101713 85%, transparent); }
@@ -543,6 +550,25 @@ textarea {
 /* Hero Admissions button sits over the bright photo: keep it dark in dark mode too */
 .dark .hero-keep-dark-btn { color: #131E18; border-color: rgba(19, 30, 24, 0.35); }
 .dark .hero-keep-dark-btn:hover { border-color: #131E18; background-color: rgba(250, 248, 245, 0.85); }
+
+/* Home hero side gradients: cream wash behind the headline in light mode ... */
+.hero-side-gradient {
+  background: linear-gradient(to right, rgba(250, 248, 245, 0.94) 0%, rgba(250, 248, 245, 0.75) 28%, rgba(250, 248, 245, 0.18) 46%, rgba(250, 248, 245, 0) 62%);
+}
+.hero-mobile-gradient {
+  background: linear-gradient(to top, rgba(250, 248, 245, 0.94) 0%, rgba(250, 248, 245, 0.65) 50%, rgba(250, 248, 245, 0.15) 75%, rgba(250, 248, 245, 0) 100%);
+}
+/* ... in dark mode the wash goes dark, and the hero text flips light so it stays readable */
+.dark .home-hero .hero-side-gradient {
+  background: linear-gradient(to right, rgba(16, 23, 19, 0.94) 0%, rgba(16, 23, 19, 0.75) 28%, rgba(16, 23, 19, 0.18) 46%, rgba(16, 23, 19, 0) 62%);
+}
+.dark .home-hero .hero-mobile-gradient {
+  background: linear-gradient(to top, rgba(16, 23, 19, 0.94) 0%, rgba(16, 23, 19, 0.65) 50%, rgba(16, 23, 19, 0.15) 75%, rgba(16, 23, 19, 0) 100%);
+}
+.dark .home-hero .hero-keep-dark { color: #F2EFE8; }
+.dark .home-hero .hero-keep-dark-sub { color: rgba(242, 239, 232, 0.8); }
+.dark .home-hero .hero-keep-dark-btn { color: #F2EFE8; border-color: rgba(242, 239, 232, 0.35); }
+.dark .home-hero .hero-keep-dark-btn:hover { border-color: #F2EFE8; background-color: rgba(30, 42, 35, 0.6); }
 
 /* Footer: keep it deep in dark mode and lift the faint small print */
 .dark footer { background-color: #0A100D; }
