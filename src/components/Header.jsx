@@ -161,7 +161,8 @@ export default function Header() {
   return (
     <>
       <header
-        className="fixed top-0 left-0 right-0 z-40 transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] flex justify-center translate-y-0 py-2 sm:py-2.5 px-3 sm:px-6"
+        className={`fixed top-0 left-0 right-0 ${isSettled ? 'z-40' : 'z-[60]'} transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] flex justify-center translate-y-0 py-2 sm:py-2.5 px-3 sm:px-6`}
+        style={{ pointerEvents: headerRevealed ? 'auto' : 'none' }}
       >
         {/* Scroll wash: full-width, fades in with scroll — the bar blends with
             the page edge to edge and never reads as a floating pill */}
@@ -234,7 +235,14 @@ export default function Header() {
           </div>
 
           {/* MOBILE: Theme Toggle + Refined Menu Button */}
-          <div className="relative flex items-center gap-1 lg:hidden">
+          <div
+            className="relative flex items-center gap-1 lg:hidden"
+            style={{
+              opacity: headerRevealed ? 1 : 0,
+              transform: headerRevealed ? 'translateY(0)' : 'translateY(-6px)',
+              transition: isSettled ? 'none' : 'opacity 320ms ease-out 320ms, transform 320ms ease-out 320ms'
+            }}
+          >
             <ThemeToggle overDark={overDark} keepDark={atTopBright} />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
