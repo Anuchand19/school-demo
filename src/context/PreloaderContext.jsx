@@ -1,6 +1,20 @@
 import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
+import rjLogo from '../assets/rj-logo.png';
 
 const PreloaderContext = createContext(null);
+
+// Assets the first screen actually needs. The loader preloads these and
+// counts each one as it arrives, so progress follows the user's real
+// connection speed: fast wifi finishes in a few hundred ms, a slow
+// connection waits for the photos to really arrive. The crest is the same
+// bundled file BrandLogo renders (shared browser cache — no double
+// download); the photos are the home page's hero and featured images.
+const CRITICAL_ASSETS = [
+  { type: 'image', src: rjLogo },
+  { type: 'image', src: '/images/maps/rj-maps-building-exterior.jpg' },
+  { type: 'image', src: '/images/maps/rj-maps-stage-event.jpg' },
+  { type: 'fonts' }
+];
 
 export function PreloaderProvider({ children }) {
   // Detect prefers-reduced-motion
@@ -44,7 +58,13 @@ export function PreloaderProvider({ children }) {
     }
   }, []);
 
-  // Choreographed Cinematic Loading Sequence
+  // Choreographed Cinematic Loading Sequence — driven by real loading.
+  // The progress bar follows the user's actual connection: we preload the
+  // first screen's assets in parallel with the intro and count each one as
+  // it lands. Progress is the slower of (a) real asset arrivals and (b) a
+  // short minimum time, so a fast connection finishes in ~650ms like
+  // before, while a slow one waits for the downloads instead of faking it
+  // with a timer. A hard cap guarantees the site always opens.
   useEffect(() => {
     // Repeat visits skip the intro entirely — the splash plays once per
     // browser session, then the site opens straight onto the page.
@@ -82,39 +102,75 @@ export function PreloaderProvider({ children }) {
       return () => clearTimeout(timer);
     }
 
-    // Safety fallback: ensure header and hero are revealed even if rAF is delayed or tab is in background
-    const safetyTimer = setTimeout(() => {
+    // Start preloading right away, in parallel with the intro animation,
+    // and count each asset as it arrives (a failed asset counts as done,
+    // so a missing file can never hang the loader).
+    const totalAssets = CRITICAL_ASSETS.length;
+    let loadedAssets = 0;
+    let cancelled = false;
+    const markLoaded = () => {
+      if (!cancelled) loadedAssets += 1;
+    };
+    CRITICAL_ASSETS.forEach((asset) => {
+      if (asset.type === 'fonts') {
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(markLoaded, markLoaded);
+        } else {
+          markLoaded();
+        }
+        return;
+      }
+      const img = new Image();
+      img.onload = markLoaded;
+      img.onerror = markLoaded;
+      img.src = asset.src;
+    });
+
+    const minLoadingDuration = 650; // floor so the logo journey still reads
+    const maxLoadingDuration = 8000; // hard cap — never trap the user
+    const introEnterDuration = 320;
+    const introSettleDuration = 180;
+
+    let finished = false;
+    const forceSettled = () => {
+      if (finished) return;
+      finished = true;
       setPhase('settled');
       setHeaderRevealed(true);
       setHeroImageRevealed(true);
       setHeroTextRevealed(true);
       markSeen();
-    }, 2800);
+    };
 
-    const introEnterDuration = 320;
-    const introSettleDuration = 180;
-    const loadingDuration = 650;
+    // Safety fallback: ensure header and hero are revealed even if loading
+    // stalls or the tab is in the background
+    const safetyTimer = setTimeout(forceSettled, 10000);
 
     // Step 1: Transition from intro-enter to intro-settle
     const enterTimer = setTimeout(() => {
       setPhase('intro-settle');
     }, introEnterDuration);
 
-    // Step 2: Transition from intro-settle to loading with progress count
+    // Step 2: Transition from intro-settle to loading with real progress
     let progressTimer;
     const settleTimer = setTimeout(() => {
       setPhase('loading');
 
       const startTime = Date.now();
       const updateProgress = () => {
+        if (cancelled || finished) return;
         const elapsed = Date.now() - startTime;
-        const pct = Math.min(100, Math.floor((elapsed / loadingDuration) * 100));
+        const assetPct = Math.floor((loadedAssets / totalAssets) * 100);
+        const timePct = Math.floor((elapsed / minLoadingDuration) * 100);
+        // Progress follows the slower of real downloads and the minimum time
+        const pct = Math.min(100, assetPct, timePct);
         setProgress(pct);
 
-        if (pct < 100) {
-          progressTimer = requestAnimationFrame(updateProgress);
-        } else {
+        const assetsDone = loadedAssets >= totalAssets;
+        const minTimeDone = elapsed >= minLoadingDuration;
+        if ((assetsDone && minTimeDone) || elapsed >= maxLoadingDuration) {
           // Step 3: Brief hold at 100%, then anticipation / pushback prep
+          setProgress(100);
           setTimeout(() => {
             setPhase('anticipation');
 
@@ -144,6 +200,8 @@ export function PreloaderProvider({ children }) {
             }, 180); // 180ms anticipation enlargement duration
 
           }, 100); // 100ms hold at 100%
+        } else {
+          progressTimer = requestAnimationFrame(updateProgress);
         }
       };
 
@@ -151,6 +209,7 @@ export function PreloaderProvider({ children }) {
     }, introEnterDuration + introSettleDuration);
 
     return () => {
+      cancelled = true;
       clearTimeout(safetyTimer);
       clearTimeout(enterTimer);
       clearTimeout(settleTimer);
