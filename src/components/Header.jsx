@@ -161,7 +161,7 @@ export default function Header() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 ${isSettled ? 'z-40' : 'z-[60]'} transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] flex justify-center translate-y-0 py-2 sm:py-2.5 px-3 sm:px-6`}
+        className={`fixed top-0 left-0 right-0 ${isSettled ? 'z-40' : 'z-[60]'} transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] flex justify-center translate-y-0 py-2 sm:py-2.5 px-4 sm:px-6 lg:px-8`}
         style={{ pointerEvents: headerRevealed ? 'auto' : 'none' }}
       >
         {/* Scroll wash: full-width, fades in with scroll — the bar blends with
@@ -172,7 +172,7 @@ export default function Header() {
           style={{ opacity: washOpacity }}
         />
         <div
-          className="relative w-full transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] flex items-center justify-between max-w-7xl px-4 sm:px-7 py-2 sm:py-2.5 border-0 shadow-none bg-transparent"
+          className="relative w-full transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] flex items-center justify-between py-2 sm:py-2.5 border-0 shadow-none bg-transparent"
         >
           {/* LEFT: School Logo with Persistent Single-Element Journey Support */}
           <div className={`relative flex items-center shrink-0 ${atTopBright ? 'header-keep-dark' : ''}`}>

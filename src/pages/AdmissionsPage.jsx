@@ -10,6 +10,7 @@ import {
   SCHOOL_INFO
 } from '../data/schoolData';
 import { IMAGES } from '../data/images';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function AdmissionsPage() {
   usePageMeta(
@@ -32,7 +33,7 @@ export default function AdmissionsPage() {
       />
 
       {/* Why Families Choose R.J */}
-      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
+      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="max-w-2xl mb-10 sm:mb-16">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
             THE {SCHOOL_INFO.name} EXPERIENCE
@@ -80,9 +81,10 @@ export default function AdmissionsPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* Simple 4-Step Timeline */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
@@ -115,9 +117,10 @@ export default function AdmissionsPage() {
 
         </div>
       </section>
+      <SectionDissolve from="muted" to="base" />
 
       {/* REQUIRED DOCUMENTS */}
-      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
+      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start">
           
           <div className="lg:col-span-5 space-y-3 sm:space-y-4">
@@ -145,7 +148,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* FREQUENTLY ASKED QUESTIONS */}
-      <section className="py-16 sm:py-24 lg:py-32 max-w-4xl mx-auto px-5 sm:px-8 border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 max-w-4xl mx-auto px-5 sm:px-8">
         <div className="text-center mb-10 sm:mb-16">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
             QUESTIONS & ANSWERS
@@ -191,6 +194,7 @@ export default function AdmissionsPage() {
           })}
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* Finish with: BOOK A VISIT & START AN APPLICATION */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] text-center">
@@ -221,6 +225,7 @@ export default function AdmissionsPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="muted" to="ink" />
     </div>
   );
 }

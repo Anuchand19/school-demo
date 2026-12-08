@@ -76,7 +76,7 @@ export default function ImageGallery({
   };
 
   return (
-    <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+    <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         {/* Gallery Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 sm:mb-16 pb-4 sm:pb-6 border-b border-[#131E18]/15">

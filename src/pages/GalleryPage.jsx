@@ -5,6 +5,7 @@ import ImageGallery from '../components/ImageGallery';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { IMAGES, RJ_GALLERY_IMAGES } from '../data/images';
 import { SCHOOL_INFO } from '../data/schoolData';
+import SectionDissolve from '../components/SectionDissolve';
 
 /* Instagram logo — just the white camera glyph, no coloured background behind it */
 function InstagramBadge({ href, label }) {
@@ -112,6 +113,7 @@ export default function GalleryPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* Instagram Reels — from the school's official Instagram */}
       <section id="reels" className="py-16 sm:py-24 bg-[#F3E4E0]">
@@ -191,6 +193,7 @@ export default function GalleryPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="muted" to="ink" />
     </div>
   );
 }

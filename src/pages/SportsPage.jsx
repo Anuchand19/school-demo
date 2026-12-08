@@ -12,6 +12,7 @@ import {
   SCHOOL_INFO
 } from '../data/schoolData';
 import { IMAGES } from '../data/images';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function SportsPage() {
   usePageMeta(
@@ -80,12 +81,13 @@ export default function SportsPage() {
         </div>
 
       </section>
+      <SectionDissolve from="ink" to="base" />
 
       {/* ==================================================
           2. SPORTS INTRODUCTION: "MORE THAN A GAME" (Section 3)
           2-column: Left = Image, Right = Narrative + 6 Virtues
           ================================================== */}
-      <section className="py-16 sm:py-24 lg:py-32 border-b border-[#131E18]/10 bg-[#F9F0EB]">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-14 lg:gap-18 items-center">
             
@@ -147,12 +149,13 @@ export default function SportsPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* ==================================================
           3. SPORTS CATEGORIES: "OUR SPORTS" (Section 4 & 5)
           8 Cards with smooth hover zoom & reversible transitions
           ================================================== */}
-      <section id="our-sports" className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
+      <section id="our-sports" className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Section Header */}
@@ -221,12 +224,13 @@ export default function SportsPage() {
 
         </div>
       </section>
+      <SectionDissolve from="muted" to="ink" />
 
       {/* ==================================================
           4. SPORTS ACHIEVEMENTS: "BEYOND THE CLASSROOM" (Section 6)
           Animated Counters with professional school stats
           ================================================== */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#131E18] text-[#FAF8F5] border-b border-white/10 relative overflow-hidden">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#131E18] text-[#FAF8F5] relative overflow-hidden">
         {/* Subtle Background Pattern */}
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#FAF8F5_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
 
@@ -268,12 +272,13 @@ export default function SportsPage() {
 
         </div>
       </section>
+      <SectionDissolve from="ink" to="base" />
 
       {/* ==================================================
           5. SPORTS FACILITIES: "OUR SPORTING FACILITIES" (Section 7)
           Editorial visual layout for 6 major athletic spaces
           ================================================== */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Header */}
@@ -339,6 +344,7 @@ export default function SportsPage() {
 
         </div>
       </section>
+      <SectionDissolve from="base" to="ink" />
 
       {/* ==================================================
           6. SPORTS CTA SECTION (Section 8)

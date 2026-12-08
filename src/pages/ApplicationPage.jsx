@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, Mail, Phone, Calendar, Clock, Sparkles } from
 import { usePageMeta } from '../hooks/usePageMeta';
 import { SCHOOL_INFO } from '../data/schoolData';
 import { ScrollReveal } from '../components/ScrollReveal';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function ApplicationPage() {
   usePageMeta(
@@ -392,6 +393,7 @@ export default function ApplicationPage() {
 
         </div>
       </div>
+      <SectionDissolve from="base" to="ink" />
     </div>
   );
 }

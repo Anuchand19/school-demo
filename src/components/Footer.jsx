@@ -7,7 +7,7 @@ import rjLogo from '../assets/rj-logo.png';
 
 export default function Footer() {
   return (
-    <footer className="bg-[#131E18] text-[#FAF8F5] pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 border-t border-[#131E18]">
+    <footer className="bg-[#131E18] text-[#FAF8F5] pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16">
       <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-10 sm:space-y-14 lg:space-y-16" delay={40}>
         
         {/* Top Tier: Monumental Typography & Crest Statement */}

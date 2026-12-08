@@ -5,6 +5,7 @@ import PageIntro from '../components/PageIntro';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { INSTITUTIONAL_VALUES, LEADERSHIP_TEAM, SCHOOL_INFO, SCHOOL_LEADERSHIP } from '../data/schoolData';
 import { IMAGES } from '../data/images';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function AboutPage() {
   usePageMeta(
@@ -29,7 +30,7 @@ export default function AboutPage() {
       />
 
       {/* 01 OUR STORY: Large Image + Story */}
-      <section className="py-16 sm:py-24 lg:py-32 border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-start">
             
@@ -70,9 +71,10 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* 02 OUR PHILOSOPHY: Large Editorial Statement */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10 text-center">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] text-center">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 space-y-6 sm:space-y-8">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-[#7A2230] block">
             02 — OUR PHILOSOPHY
@@ -85,9 +87,10 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+      <SectionDissolve from="muted" to="base" />
 
       {/* 03 OUR VALUES: Vertical Interactive List */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
@@ -160,7 +163,7 @@ export default function AboutPage() {
       </section>
 
       {/* 04 LEADERSHIP: The people who lead R.J */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
           <div className="max-w-2xl mb-10 sm:mb-16">
@@ -213,7 +216,7 @@ export default function AboutPage() {
       </section>
 
       {/* 05 TEACHING FACULTY: Faculty Teams Across Every Stage */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
           <div className="max-w-2xl mb-10 sm:mb-16">
@@ -261,9 +264,10 @@ export default function AboutPage() {
 
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* 06 OUR COMMUNITY */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
@@ -330,6 +334,7 @@ export default function AboutPage() {
 
         </div>
       </section>
+      <SectionDissolve from="muted" to="base" />
 
       {/* End with "Discover R.J" CTA */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] text-center">
@@ -360,6 +365,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="base" to="ink" />
     </div>
   );
 }

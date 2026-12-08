@@ -58,6 +58,26 @@
 :root { --mask-bg: #F9F0EB; }
 html.dark { --mask-bg: #101713; }
 
+/* Section dissolve colours: the two page surfaces + the dark bands, per theme */
+:root {
+  --dissolve-base: #F9F0EB;
+  --dissolve-muted: #F3E4E0;
+  --dissolve-ink: #131E18;
+}
+html.dark {
+  --dissolve-base: #101713;
+  --dissolve-muted: #182420;
+  --dissolve-ink: #1E2A23;
+}
+
+/* Photo bottom dissolve: melts a photo's lower edge into the page behind it */
+.photo-dissolve-bottom {
+  background: linear-gradient(to top, var(--dissolve-base) 0%, rgba(249, 240, 235, 0.88) 22%, rgba(249, 240, 235, 0.55) 48%, rgba(249, 240, 235, 0.25) 72%, rgba(249, 240, 235, 0) 100%);
+}
+html.dark .photo-dissolve-bottom {
+  background: linear-gradient(to top, var(--dissolve-base) 0%, rgba(16, 23, 19, 0.88) 22%, rgba(16, 23, 19, 0.55) 48%, rgba(16, 23, 19, 0.25) 72%, rgba(16, 23, 19, 0) 100%);
+}
+
 /* Refined Keyframes for Editorial Reveal & Motion Language */
 @keyframes editorialFadeUp {
   0% {
@@ -475,12 +495,6 @@ textarea {
 .dark .bg-\[\#F3E4E0\], .dark .bg-\[\#F3EFE6\] { background-color: #182420; }
 .dark .bg-\[\#EAE4D6\], .dark .bg-\[\#ECEAE4\], .dark .bg-\[\#E7EDE7\] { background-color: #223129; }
 
-/* Home Admissions CTA: in dark mode this section goes white (dark text) instead of dark */
-.dark section.admissions-cta { background-color: #ffffff; border-bottom-color: rgba(19, 30, 24, 0.1); }
-.dark .admissions-cta .text-\[\#131E18\] { color: #131E18; }
-.dark .admissions-cta .text-\[\#131E18\]\/75 { color: rgba(19, 30, 24, 0.75); }
-.dark .admissions-cta .btn-secondary { color: #131E18; border-color: rgba(19, 30, 24, 0.35); }
-.dark .admissions-cta .btn-secondary:hover { border-color: #131E18; background-color: rgba(250, 248, 245, 0.85); }
 .dark .bg-white { background-color: #1C2922; }
 .dark .bg-\[\#131E18\] { background-color: #1E2A23; }
 .dark .bg-\[\#131E18\]\/85 { background-color: color-mix(in oklab, #101713 85%, transparent); }
@@ -531,10 +545,10 @@ textarea {
 
 /* Hero bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */
 .hero-dissolve-bottom {
-  background: linear-gradient(to top, #F9F0EB 0%, rgba(249, 240, 235, 0.85) 30%, rgba(249, 240, 235, 0) 100%);
+  background: linear-gradient(to top, #F9F0EB 0%, rgba(249, 240, 235, 0.94) 18%, rgba(249, 240, 235, 0.72) 42%, rgba(249, 240, 235, 0.42) 66%, rgba(249, 240, 235, 0.18) 84%, rgba(249, 240, 235, 0) 100%);
 }
 .dark .hero-dissolve-bottom {
-  background: linear-gradient(to top, #101713 0%, rgba(16, 23, 19, 0.85) 30%, rgba(16, 23, 19, 0) 100%);
+  background: linear-gradient(to top, #101713 0%, rgba(16, 23, 19, 0.94) 18%, rgba(16, 23, 19, 0.72) 42%, rgba(16, 23, 19, 0.42) 66%, rgba(16, 23, 19, 0.18) 84%, rgba(16, 23, 19, 0) 100%);
 }
 
 /* Dark mode for the plain-CSS button system and scrollbar */

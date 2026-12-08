@@ -5,6 +5,7 @@ import PageIntro from '../components/PageIntro';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { ACADEMIC_DIVISIONS, ACADEMIC_PHILOSOPHY_BLOCKS, SCHOOL_INFO } from '../data/schoolData';
 import { IMAGES } from '../data/images';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function AcademicsPage() {
   usePageMeta(
@@ -63,7 +64,7 @@ export default function AcademicsPage() {
       </section>
 
       {/* Detailed Selected Division Breakdown */}
-      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
+      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div key={division.id} className="space-y-8 sm:space-y-12 animate-page-enter">
           
           {/* Header Overview */}
@@ -182,9 +183,10 @@ export default function AcademicsPage() {
 
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* Academic Philosophy: 4 Editorial Blocks (ASK, EXPLORE, CREATE, REFLECT) */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
@@ -222,6 +224,7 @@ export default function AcademicsPage() {
 
         </div>
       </section>
+      <SectionDissolve from="muted" to="base" />
 
       {/* Logical User Journey Next Step */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] text-center">
@@ -252,6 +255,7 @@ export default function AcademicsPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="base" to="ink" />
     </div>
   );
 }

@@ -6,6 +6,7 @@ import { ScrollReveal } from '../components/ScrollReveal';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { CAMPUS_AREAS, SCHOOL_INFO } from '../data/schoolData';
 import { IMAGES } from '../data/images';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function CampusPage() {
   usePageMeta(
@@ -26,7 +27,7 @@ export default function CampusPage() {
       />
 
       {/* Scroll-Based Storytelling Visual Tour */}
-      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
+      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <ScrollReveal className="max-w-3xl mb-12 sm:mb-16 lg:mb-20" delay={40}>
           <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
             <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
@@ -101,6 +102,7 @@ export default function CampusPage() {
           })}
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* Official 10-Photograph Editorial Gallery with Interactive Lightbox */}
       <ImageGallery
@@ -141,6 +143,7 @@ export default function CampusPage() {
           </div>
         </ScrollReveal>
       </section>
+      <SectionDissolve from="muted" to="ink" />
     </div>
   );
 }

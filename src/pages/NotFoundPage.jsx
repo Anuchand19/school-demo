@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Compass } from 'lucide-react';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { SCHOOL_INFO } from '../data/schoolData';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function NotFoundPage() {
   usePageMeta(
@@ -41,6 +42,7 @@ export default function NotFoundPage() {
           </Link>
         </div>
       </div>
+      <SectionDissolve from="base" to="ink" />
     </div>
   );
 }

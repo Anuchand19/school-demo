@@ -10,6 +10,7 @@ import { IMAGES } from '../data/images';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { usePreloader } from '../context/PreloaderContext';
 import { ScrollReveal } from '../components/ScrollReveal';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function HomePage() {
   usePageMeta(
@@ -112,7 +113,7 @@ export default function HomePage() {
           />
 
           {/* Bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */}
-          <div className="hero-dissolve-bottom absolute bottom-0 left-0 right-0 h-40 sm:h-48 pointer-events-none" />
+          <div className="hero-dissolve-bottom absolute bottom-0 left-0 right-0 h-56 sm:h-64 pointer-events-none" />
         </div>
 
         {/* Hero Content Container */}
@@ -189,7 +190,7 @@ export default function HomePage() {
       {/* =========================================================================
           02 — INTRODUCTION (Who R.J is — Ethos & Foundational Pillars)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -272,11 +273,12 @@ export default function HomePage() {
 
         </ScrollReveal>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* =========================================================================
           03 — ACADEMICS (How students learn — 3 Clear Curricular Stages, Section 13)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -351,11 +353,12 @@ export default function HomePage() {
 
         </ScrollReveal>
       </section>
+      <SectionDissolve from="muted" to="base" />
 
       {/* =========================================================================
           04 — CAMPUS (Where students learn — Visually calm, hero image, Section 14)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -426,11 +429,12 @@ export default function HomePage() {
 
         </ScrollReveal>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* =========================================================================
           05 — STUDENT LIFE (How students experience school, Section 12)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -508,11 +512,12 @@ export default function HomePage() {
 
         </ScrollReveal>
       </section>
+      <SectionDissolve from="muted" to="base" />
 
       {/* =========================================================================
           06 — EVENTS & COMMUNITY (How students connect and participate, Section 15)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
@@ -598,11 +603,12 @@ export default function HomePage() {
 
         </ScrollReveal>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* =========================================================================
           07 — ADMISSIONS CTA (Section 16: Clear, spacious, two distinct actions)
           ========================================================================= */}
-      <section className="admissions-cta py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10 relative overflow-hidden">
+      <section className="admissions-cta py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] relative overflow-hidden">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
@@ -656,6 +662,7 @@ export default function HomePage() {
 
         </ScrollReveal>
       </section>
+      <SectionDissolve from="muted" to="ink" />
 
     </div>
   );

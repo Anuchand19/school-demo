@@ -6,6 +6,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 import { STUDENT_LIFE_DOMAINS, STUDENT_EVENTS, EDITORIAL_NEWS, SCHOOL_INFO } from '../data/schoolData';
 import { IMAGES } from '../data/images';
 import EditorialMaskReveal from '../components/EditorialMaskReveal';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function StudentLifePage() {
   usePageMeta(
@@ -26,7 +27,7 @@ export default function StudentLifePage() {
       />
 
       {/* Six Core Domains */}
-      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 border-b border-[#131E18]/10">
+      <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <ScrollReveal className="max-w-2xl mb-12 sm:mb-16" delay={40}>
           <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
             <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
@@ -111,9 +112,10 @@ export default function StudentLifePage() {
           })}
         </div>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* Events Area with Fictional Demonstration Dates */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12" delay={40}>
           
           <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 sm:mb-16 pb-4 sm:pb-6 border-b border-[#131E18]/15">
@@ -160,9 +162,10 @@ export default function StudentLifePage() {
 
         </ScrollReveal>
       </section>
+      <SectionDissolve from="muted" to="base" />
 
       {/* Dispatches & Stories */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12" delay={40}>
           
           <div className="max-w-2xl mb-10 sm:mb-16">
@@ -217,6 +220,7 @@ export default function StudentLifePage() {
 
         </ScrollReveal>
       </section>
+      <SectionDissolve from="base" to="muted" />
 
       {/* Logical User Journey Next Step */}
       <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] text-center">
@@ -251,6 +255,7 @@ export default function StudentLifePage() {
           </div>
         </ScrollReveal>
       </section>
+      <SectionDissolve from="muted" to="ink" />
     </div>
   );
 }

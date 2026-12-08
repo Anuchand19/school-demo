@@ -7,6 +7,7 @@ import { ScrollReveal } from '../components/ScrollReveal';
 import UnifiedImage from '../components/UnifiedImage';
 import { STUDENT_EVENTS, SCHOOL_INFO } from '../data/schoolData';
 import { IMAGES } from '../data/images';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function EventsPage() {
   usePageMeta(
@@ -27,7 +28,7 @@ export default function EventsPage() {
       />
 
       {/* Featured Institutional Events List */}
-      <section className="py-16 sm:py-24 lg:py-32 border-b border-[#131E18]/10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+      <section className="py-16 sm:py-24 lg:py-32 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <ScrollReveal className="max-w-2xl mb-12 sm:mb-16">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-2">
             ANNUAL FIXTURES
@@ -121,6 +122,7 @@ export default function EventsPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="base" to="ink" />
     </div>
   );
 }

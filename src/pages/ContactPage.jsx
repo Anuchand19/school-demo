@@ -4,6 +4,7 @@ import PageIntro from '../components/PageIntro';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { SCHOOL_INFO } from '../data/schoolData';
 import { IMAGES } from '../data/images';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function ContactPage() {
   usePageMeta(
@@ -348,6 +349,7 @@ export default function ContactPage() {
 
         </div>
       </section>
+      <SectionDissolve from="base" to="ink" />
 
     </div>
   );

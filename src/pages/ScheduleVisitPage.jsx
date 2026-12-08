@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, MapPin, Phone, Mail, Clock, Calendar, Users, 
 import { usePageMeta } from '../hooks/usePageMeta';
 import { SCHOOL_INFO } from '../data/schoolData';
 import { ScrollReveal } from '../components/ScrollReveal';
+import SectionDissolve from '../components/SectionDissolve';
 
 export default function ScheduleVisitPage() {
   usePageMeta(
@@ -498,6 +499,7 @@ export default function ScheduleVisitPage() {
 
         </div>
       </div>
+      <SectionDissolve from="base" to="ink" />
     </div>
   );
 }

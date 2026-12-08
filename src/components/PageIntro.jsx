@@ -10,7 +10,7 @@ export default function PageIntro({
   children
 }) {
   return (
-    <section className="relative pt-28 sm:pt-36 pb-12 sm:pb-16 lg:pb-20 border-b border-[#131E18]/10 bg-[#F9F0EB]">
+    <section className="relative pt-28 sm:pt-36 pb-12 sm:pb-16 lg:pb-20 bg-[#F9F0EB]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         {/* Intro Typography Lockup */}
         <div className="max-w-3xl space-y-4 mb-8 sm:mb-12 lg:mb-16 animate-fade-up">
@@ -51,6 +51,9 @@ export default function PageIntro({
 
             {/* Subtle bottom vignette to ensure caption readability */}
             <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#131E18]/80 to-transparent pointer-events-none z-15" />
+
+            {/* Bottom dissolve: melts the photo edge into the page behind it */}
+            <div className="photo-dissolve-bottom absolute inset-x-0 bottom-0 h-16 sm:h-20 pointer-events-none z-10" />
 
             {/* Institutional Caption Pill */}
             {imageCaption && (
