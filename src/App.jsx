@@ -34,7 +34,7 @@ function App() {
           Skip to main content
         </a>
 
-        <div className="min-h-screen flex flex-col bg-[#F9F0EB] text-[#131E18] overflow-x-hidden">
+        <div className="min-h-screen flex flex-col bg-[#F3ECDD] text-[#131E18] overflow-x-hidden">
           {/* Global Floating Header */}
           <Header />
 

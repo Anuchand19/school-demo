@@ -21,7 +21,7 @@ export default function AdmissionsPage() {
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   return (
-    <div className="bg-[#F9F0EB]">
+    <div className="bg-[#F3ECDD]">
       {/* Visual Page Introduction */}
       <PageIntro
         label="ADMISSIONS"
@@ -35,7 +35,7 @@ export default function AdmissionsPage() {
       {/* Why Families Choose R.J */}
       <section className="py-14 sm:py-20 lg:py-28 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="max-w-2xl mb-10 sm:mb-16">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
             THE {SCHOOL_INFO.name} EXPERIENCE
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -84,11 +84,11 @@ export default function AdmissionsPage() {
       <SectionDissolve from="base" to="muted" />
 
       {/* Simple 4-Step Timeline */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#E9DCC2]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
               ADMISSIONS PROCESS
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -101,7 +101,7 @@ export default function AdmissionsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 border-t border-[#131E18]/15 pt-6 sm:pt-8">
             {ADMISSIONS_4_STEPS.map((step) => (
-              <div key={step.step} className="space-y-2.5 sm:space-y-3 p-5 sm:p-6 bg-[#F9F0EB] border border-[#131E18]/10 rounded-2xl">
+              <div key={step.step} className="space-y-2.5 sm:space-y-3 p-5 sm:p-6 bg-[#F3ECDD] border border-[#131E18]/10 rounded-2xl">
                 <span className="font-serif text-3xl sm:text-5xl text-[#C9A876] font-light block">
                   {step.step}
                 </span>
@@ -124,7 +124,7 @@ export default function AdmissionsPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start">
           
           <div className="lg:col-span-5 space-y-3 sm:space-y-4">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
               CHECKLIST
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18] font-normal leading-tight">
@@ -135,7 +135,7 @@ export default function AdmissionsPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-7 bg-[#F3E4E0] p-6 sm:p-8 lg:p-10 border border-[#131E18]/10 space-y-3 rounded-3xl">
+          <div className="lg:col-span-7 bg-[#E9DCC2] p-6 sm:p-8 lg:p-10 border border-[#131E18]/10 space-y-3 rounded-3xl">
             {REQUIRED_DOCUMENTS_LIST.map((doc, idx) => (
               <div key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-[#131E18]/80 font-sans">
                 <CheckCircle2 className="w-4 h-4 text-[#C9A876] shrink-0 mt-0.5" />
@@ -150,7 +150,7 @@ export default function AdmissionsPage() {
       {/* FREQUENTLY ASKED QUESTIONS */}
       <section className="py-16 sm:py-24 lg:py-32 max-w-4xl mx-auto px-5 sm:px-8">
         <div className="text-center mb-10 sm:mb-16">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
             QUESTIONS & ANSWERS
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -164,7 +164,7 @@ export default function AdmissionsPage() {
             return (
               <div
                 key={idx}
-                className="bg-[#F9F0EB] border border-[#131E18]/15 transition-all duration-200 rounded-2xl"
+                className="bg-[#F3ECDD] border border-[#131E18]/15 transition-all duration-200 rounded-2xl"
               >
                 <button
                   onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
@@ -197,9 +197,9 @@ export default function AdmissionsPage() {
       <SectionDissolve from="base" to="muted" />
 
       {/* Finish with: BOOK A VISIT & START AN APPLICATION */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] text-center">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#E9DCC2] text-center">
         <div className="max-w-3xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
             TAKE THE NEXT STEP
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal">
@@ -225,7 +225,7 @@ export default function AdmissionsPage() {
           </div>
         </div>
       </section>
-      <SectionDissolve from="muted" to="ink" />
+      <SectionDissolve from="muted" to="muted" />
     </div>
   );
 }

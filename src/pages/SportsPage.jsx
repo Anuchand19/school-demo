@@ -21,7 +21,7 @@ export default function SportsPage() {
   );
 
   return (
-    <div className="bg-[#F9F0EB]">
+    <div className="bg-[#F3ECDD]">
       {/* ==================================================
           1. CINEMATIC SPORTS HERO SECTION (Prompt Section 2)
           Slow scale 1.00 -> 1.05, subtle drift, clean typography
@@ -47,7 +47,7 @@ export default function SportsPage() {
         {/* Hero Content Container */}
         <div className="relative z-10 max-w-5xl mx-auto px-5 sm:px-8 lg:px-12 py-20 sm:py-32 text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 bg-[#F9F0EB]/10 backdrop-blur-md border border-white/15 text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] mb-6 sm:mb-8 rounded-full animate-fade-up">
+          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 bg-[#F3ECDD]/10 backdrop-blur-md border border-white/15 text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] mb-6 sm:mb-8 rounded-full animate-fade-up">
             <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876] animate-pulse" />
             <span>{SPORTS_PROGRAM_DATA.hero.tagline}</span>
           </div>
@@ -87,7 +87,7 @@ export default function SportsPage() {
           2. SPORTS INTRODUCTION: "MORE THAN A GAME" (Section 3)
           2-column: Left = Image, Right = Narrative + 6 Virtues
           ================================================== */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3ECDD]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-14 lg:gap-18 items-center">
             
@@ -107,7 +107,7 @@ export default function SportsPage() {
             {/* Right Column: Heading, Narrative & 6 Athletic Virtues */}
             <div className="lg:col-span-6 space-y-6 sm:space-y-8">
               <ScrollReveal delay={50}>
-                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-2">
+                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
                   01 — ATHLETIC PHILOSOPHY
                 </span>
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal leading-tight tracking-tight">
@@ -121,7 +121,7 @@ export default function SportsPage() {
               {/* 6 Virtues Grid */}
               <ScrollReveal delay={100} className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 pt-2 border-t border-[#131E18]/10">
                 {SPORTS_PROGRAM_DATA.introduction.values.map((v, idx) => (
-                  <div key={idx} className="p-3.5 bg-[#F3E4E0] border border-[#131E18]/10 rounded-2xl space-y-1">
+                  <div key={idx} className="p-3.5 bg-[#E9DCC2] border border-[#131E18]/10 rounded-2xl space-y-1">
                     <div className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#C9A876]" />
                       <h4 className="font-sans font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#131E18]">
@@ -155,12 +155,12 @@ export default function SportsPage() {
           3. SPORTS CATEGORIES: "OUR SPORTS" (Section 4 & 5)
           8 Cards with smooth hover zoom & reversible transitions
           ================================================== */}
-      <section id="our-sports" className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
+      <section id="our-sports" className="py-16 sm:py-24 lg:py-32 bg-[#E9DCC2]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Section Header */}
           <ScrollReveal className="max-w-3xl mb-12 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
               02 — SPORTS DISCIPLINES
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -177,7 +177,7 @@ export default function SportsPage() {
               <ScrollReveal
                 key={sport.id}
                 delay={idx * 40}
-                className="group card-sports bg-[#F9F0EB] overflow-hidden flex flex-col justify-between"
+                className="group card-sports bg-[#F3ECDD] overflow-hidden flex flex-col justify-between"
               >
                 {/* Image Wrap with Unified Hover Zoom */}
                 <div className="img-unified-wrap aspect-[4/3] bg-[#131E18]">
@@ -224,46 +224,45 @@ export default function SportsPage() {
 
         </div>
       </section>
-      <SectionDissolve from="muted" to="ink" />
 
       {/* ==================================================
           4. SPORTS ACHIEVEMENTS: "BEYOND THE CLASSROOM" (Section 6)
           Animated Counters with professional school stats
           ================================================== */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#131E18] text-[#FAF8F5] relative overflow-hidden">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#E9DCC2] text-[#131E18] relative overflow-hidden">
         {/* Subtle Background Pattern */}
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#FAF8F5_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
+        <div className="numbers-pattern absolute inset-0 opacity-10 pointer-events-none" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Header */}
           <ScrollReveal className="max-w-3xl mb-12 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
               03 — R.J IN NUMBERS
             </span>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#FAF8F5] font-normal tracking-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
               R.J IN NUMBERS
             </h2>
-            <p className="text-sm sm:text-base text-white/75 font-sans mt-3 leading-relaxed">
+            <p className="text-sm sm:text-base text-[#131E18]/75 font-sans mt-3 leading-relaxed">
               A few verified facts about the school, its campus and its classes.
             </p>
           </ScrollReveal>
 
           {/* 4 Animated Achievement Counters */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 border-t border-white/15 pt-8 sm:pt-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 border-t border-[#131E18]/15 pt-8 sm:pt-10">
             {SPORTS_ACHIEVEMENTS.map((item, idx) => (
               <ScrollReveal
                 key={idx}
                 delay={idx * 60}
-                className="space-y-2 p-5 sm:p-6 bg-white/[0.04] border border-white/10 rounded-2xl backdrop-blur-sm card-sports"
+                className="space-y-2 p-5 sm:p-6 bg-white border border-[#131E18]/10 rounded-2xl backdrop-blur-sm card-sports"
               >
                 <div className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#C9A876] font-normal tracking-tight flex items-baseline">
                   <AnimatedCounter end={item.number} suffix={item.suffix} />
                 </div>
-                <div className="text-xs uppercase tracking-[0.18em] font-sans font-semibold text-white/90">
+                <div className="text-xs uppercase tracking-[0.18em] font-sans font-semibold text-[#131E18]/85">
                   {item.label}
                 </div>
-                <p className="text-xs text-white/65 font-sans leading-relaxed pt-1">
+                <p className="text-xs text-[#131E18]/65 font-sans leading-relaxed pt-1">
                   {item.description}
                 </p>
               </ScrollReveal>
@@ -272,18 +271,18 @@ export default function SportsPage() {
 
         </div>
       </section>
-      <SectionDissolve from="ink" to="base" />
+      <SectionDissolve from="muted" to="base" />
 
       {/* ==================================================
           5. SPORTS FACILITIES: "OUR SPORTING FACILITIES" (Section 7)
           Editorial visual layout for 6 major athletic spaces
           ================================================== */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB]">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3ECDD]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Header */}
           <ScrollReveal className="max-w-3xl mb-12 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
               04 — INFRASTRUCTURE
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -300,7 +299,7 @@ export default function SportsPage() {
               <ScrollReveal
                 key={facility.id}
                 delay={idx * 50}
-                className="group card-sports bg-[#F3E4E0] overflow-hidden flex flex-col justify-between"
+                className="group card-sports bg-[#E9DCC2] overflow-hidden flex flex-col justify-between"
               >
                 {/* Facility Image with Unified Zoom */}
                 <div className="img-unified-wrap aspect-[16/10] bg-[#131E18]">
@@ -366,7 +365,7 @@ export default function SportsPage() {
 
         {/* Content */}
         <div className="relative z-10 max-w-3xl mx-auto px-5 sm:px-8 space-y-6">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-[#7A2230] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-[#C9A876] block">
             NEXT STEPS
           </span>
           <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-[#FAF8F5] font-normal tracking-tight">
@@ -392,6 +391,7 @@ export default function SportsPage() {
           </div>
         </div>
       </section>
+      <SectionDissolve from="ink" to="muted" />
     </div>
   );
 }

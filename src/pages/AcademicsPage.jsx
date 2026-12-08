@@ -17,7 +17,7 @@ export default function AcademicsPage() {
   const division = ACADEMIC_DIVISIONS[activeDivisionIndex];
 
   return (
-    <div className="bg-[#F9F0EB]">
+    <div className="bg-[#F3ECDD]">
       {/* Visual Page Introduction */}
       <PageIntro
         label="ACADEMICS"
@@ -29,7 +29,7 @@ export default function AcademicsPage() {
       />
 
       {/* Persistent Academic Navigation with Touch-Friendly Horizontal Scrolling */}
-      <section className="sticky top-[72px] sm:top-[84px] z-30 bg-[#F9F0EB]/96 backdrop-blur-md border-y border-[#131E18]/15 py-2.5 sm:py-3">
+      <section className="sticky top-[72px] sm:top-[84px] z-30 bg-[#F3ECDD]/96 backdrop-blur-md border-y border-[#131E18]/15 py-2.5 sm:py-3">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center justify-between gap-4">
             <span className="text-[10px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold shrink-0 hidden sm:inline">
@@ -81,7 +81,7 @@ export default function AcademicsPage() {
               </p>
             </div>
             <div className="lg:col-span-4 lg:text-right">
-              <span className="inline-block px-3.5 py-1.5 sm:px-4 sm:py-2 bg-[#F3E4E0] text-[#131E18] text-[11px] sm:text-xs font-sans uppercase tracking-wider border border-[#131E18]/10 rounded-full">
+              <span className="inline-block px-3.5 py-1.5 sm:px-4 sm:py-2 bg-[#E9DCC2] text-[#131E18] text-[11px] sm:text-xs font-sans uppercase tracking-wider border border-[#131E18]/10 rounded-full">
                 {division.subtitle}
               </span>
             </div>
@@ -92,7 +92,7 @@ export default function AcademicsPage() {
             
             <div className="lg:col-span-6 space-y-6 sm:space-y-8">
               {/* Focus Areas */}
-              <div className="p-4 sm:p-5 bg-[#F3E4E0] border border-[#131E18]/10 space-y-1.5 sm:space-y-2 rounded-2xl">
+              <div className="p-4 sm:p-5 bg-[#E9DCC2] border border-[#131E18]/10 space-y-1.5 sm:space-y-2 rounded-2xl">
                 <span className="text-[10px] uppercase tracking-[0.24em] text-[#C9A876] font-sans font-semibold block">
                   CORE FOCUS AREAS
                 </span>
@@ -186,11 +186,11 @@ export default function AcademicsPage() {
       <SectionDissolve from="base" to="muted" />
 
       {/* Academic Philosophy: 4 Editorial Blocks (ASK, EXPLORE, CREATE, REFLECT) */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0]">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#E9DCC2]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
               ACADEMIC PHILOSOPHY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -203,7 +203,7 @@ export default function AcademicsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 lg:gap-10">
             {ACADEMIC_PHILOSOPHY_BLOCKS.map((block) => (
-              <div key={block.id} className="p-5 sm:p-7 lg:p-8 bg-[#F9F0EB] border border-[#131E18]/10 space-y-2.5 sm:space-y-3 rounded-2xl">
+              <div key={block.id} className="p-5 sm:p-7 lg:p-8 bg-[#F3ECDD] border border-[#131E18]/10 space-y-2.5 sm:space-y-3 rounded-2xl">
                 <div className="flex items-center justify-between">
                   <span className="font-serif text-2xl sm:text-3xl text-[#C9A876] font-light">
                     {block.step}
@@ -227,9 +227,9 @@ export default function AcademicsPage() {
       <SectionDissolve from="muted" to="base" />
 
       {/* Logical User Journey Next Step */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] text-center">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3ECDD] text-center">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
             CONTINUE YOUR EXPLORATION
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal">
@@ -255,7 +255,7 @@ export default function AcademicsPage() {
           </div>
         </div>
       </section>
-      <SectionDissolve from="base" to="ink" />
+      <SectionDissolve from="base" to="muted" />
     </div>
   );
 }

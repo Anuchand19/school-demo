@@ -21,7 +21,7 @@ export default function LogoJourneyPreloader() {
     <div
       aria-hidden={isSettled}
       aria-live="polite"
-      className={`fixed inset-0 z-50 bg-[#F9F0EB] flex flex-col justify-between overflow-hidden will-change-transform ${
+      className={`fixed inset-0 z-50 bg-[#F3ECDD] flex flex-col justify-between overflow-hidden will-change-transform ${
         isTraveling
           ? 'transition-transform duration-[650ms] cubic-bezier(0.76, 0, 0.24, 1) -translate-y-full pointer-events-none'
           : 'translate-y-0'
@@ -86,7 +86,7 @@ export default function LogoJourneyPreloader() {
           </h1>
           
           {/* Gold Accent Line */}
-          <div className="w-7 h-[1.5px] bg-[#7A2230] mx-auto opacity-80" />
+          <div className="w-7 h-[1.5px] bg-[#C9A876] mx-auto opacity-80" />
 
           <p className="text-[9.5px] sm:text-[10.5px] font-sans font-semibold tracking-[0.28em] uppercase text-[#131E18]/70">
             EXCELLENCE THROUGH EDUCATION

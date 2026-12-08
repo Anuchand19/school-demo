@@ -12,9 +12,9 @@ export default function NotFoundPage() {
   );
 
   return (
-    <div className="min-h-[70vh] flex items-center justify-center pt-32 pb-20 px-6 sm:px-8 bg-[#F9F0EB]">
+    <div className="min-h-[70vh] flex items-center justify-center pt-32 pb-20 px-6 sm:px-8 bg-[#F3ECDD]">
       <div className="max-w-xl mx-auto text-center space-y-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#F3E4E0] border border-[#131E18]/10 text-[#C9A876] text-xs font-sans uppercase tracking-[0.24em] font-semibold rounded-full">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#E9DCC2] border border-[#131E18]/10 text-[#C9A876] text-xs font-sans uppercase tracking-[0.24em] font-semibold rounded-full">
           <span>Error 404</span>
         </div>
 
@@ -42,7 +42,7 @@ export default function NotFoundPage() {
           </Link>
         </div>
       </div>
-      <SectionDissolve from="base" to="ink" />
+      <SectionDissolve from="base" to="muted" />
     </div>
   );
 }

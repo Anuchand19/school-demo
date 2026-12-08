@@ -44,7 +44,7 @@ export default function ApplicationPage() {
   };
 
   return (
-    <div className="bg-[#F9F0EB] min-h-screen pt-24 sm:pt-28 lg:pt-36 pb-16 sm:pb-24">
+    <div className="bg-[#F3ECDD] min-h-screen pt-24 sm:pt-28 lg:pt-36 pb-16 sm:pb-24">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         {/* Top Back Navigation Link */}
         <div className="mb-6 sm:mb-8">
@@ -75,8 +75,8 @@ export default function ApplicationPage() {
             </div>
 
             {/* Application Progression Guide */}
-            <div className="p-6 bg-[#F3E4E0] border border-[#131E18]/10 space-y-5 rounded-2xl">
-              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#7A2230] block">
+            <div className="p-6 bg-[#E9DCC2] border border-[#131E18]/10 space-y-5 rounded-2xl">
+              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block">
                 APPLICATION STAGES
               </span>
               <div className="space-y-4">
@@ -138,14 +138,14 @@ export default function ApplicationPage() {
                 </p>
               </div>
 
-              <div className="p-4 bg-[#F9F0EB] border border-dashed border-[#C9A876]/50 flex items-center justify-between gap-4 card-interactive">
+              <div className="p-4 bg-[#F3ECDD] border border-dashed border-[#C9A876]/50 flex items-center justify-between gap-4 card-interactive">
                 <div>
                   <span className="block font-medium text-[#131E18] text-xs">Want to see the campus first?</span>
                   <span className="block text-[11px] text-[#131E18]/60">Book an in-person tour before submitting.</span>
                 </div>
                 <Link
                   to="/admissions/visit"
-                  className="btn-interactive shrink-0 text-xs font-semibold tracking-wider uppercase text-[#7A2230] hover:text-[#131E18] transition-colors flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] py-1 px-2"
+                  className="btn-interactive shrink-0 text-xs font-semibold tracking-wider uppercase text-[#C9A876] hover:text-[#131E18] transition-colors flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] py-1 px-2"
                 >
                   <span>Schedule Visit</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -184,7 +184,7 @@ export default function ApplicationPage() {
                     <strong className="text-[#131E18]">{formData.email}</strong>.
                   </p>
 
-                  <div className="bg-[#F9F0EB] p-5 sm:p-6 border border-[#131E18]/10 text-left max-w-md mx-auto space-y-2 text-xs sm:text-sm font-sans rounded-2xl">
+                  <div className="bg-[#F3ECDD] p-5 sm:p-6 border border-[#131E18]/10 text-left max-w-md mx-auto space-y-2 text-xs sm:text-sm font-sans rounded-2xl">
                     <div className="flex justify-between border-b border-[#131E18]/10 pb-2">
                       <span className="text-[#131E18]/60 uppercase tracking-wider text-[11px]">Candidate:</span>
                       <span className="font-medium text-[#131E18]">{formData.studentName}</span>
@@ -250,7 +250,7 @@ export default function ApplicationPage() {
                         value={formData.studentName}
                         onChange={(e) => setFormData({ ...formData, studentName: e.target.value })}
                         placeholder="e.g. Siddharth Rao"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#F9F0EB]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#F3ECDD]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
 
@@ -268,7 +268,7 @@ export default function ApplicationPage() {
                         value={formData.parentName}
                         onChange={(e) => setFormData({ ...formData, parentName: e.target.value })}
                         placeholder="e.g. Lakshmi Rao"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#F9F0EB]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#F3ECDD]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
                   </div>
@@ -289,7 +289,7 @@ export default function ApplicationPage() {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="name@domain.com"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#F9F0EB]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#F3ECDD]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
 
@@ -307,7 +307,7 @@ export default function ApplicationPage() {
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         placeholder="+91 422 266 8806"
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#F9F0EB]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#F3ECDD]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200"
                       />
                     </div>
                   </div>
@@ -325,7 +325,7 @@ export default function ApplicationPage() {
                         id="apply-stage"
                         value={formData.stageOfEntry}
                         onChange={(e) => setFormData({ ...formData, stageOfEntry: e.target.value })}
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#F9F0EB]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#F3ECDD]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
                         <option value="Early Years (Pre-KG – UKG · Ages 3–5)">Early Years (Pre-KG – UKG · Ages 3–5)</option>
                         <option value="Primary (Std I–V)">Primary (Std I–V)</option>
@@ -346,7 +346,7 @@ export default function ApplicationPage() {
                         id="apply-session"
                         value={formData.session}
                         onChange={(e) => setFormData({ ...formData, session: e.target.value })}
-                        className="w-full px-4 py-3 min-h-[44px] bg-[#F9F0EB]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
+                        className="w-full px-4 py-3 min-h-[44px] bg-[#F3ECDD]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 cursor-pointer"
                       >
                         <option value="2026–2027 Session">2026–2027 Session (Current)</option>
                         <option value="2027–2028 Session">2027–2028 Session (Upcoming)</option>
@@ -369,7 +369,7 @@ export default function ApplicationPage() {
                       value={formData.notes}
                       onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
                       placeholder="Share details regarding the candidate’s interests, sports, arts passions, language preferences, or any specific questions for the admissions committee..."
-                      className="w-full px-4 py-3 min-h-[44px] bg-[#F9F0EB]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 resize-none"
+                      className="w-full px-4 py-3 min-h-[44px] bg-[#F3ECDD]/60 border border-[#131E18]/20 focus:border-[#C9A876] focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#C9A876] text-base sm:text-sm text-[#131E18] transition-all duration-200 resize-none"
                     />
                   </div>
 
@@ -393,7 +393,7 @@ export default function ApplicationPage() {
 
         </div>
       </div>
-      <SectionDissolve from="base" to="ink" />
+      <SectionDissolve from="base" to="muted" />
     </div>
   );
 }
