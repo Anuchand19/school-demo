@@ -7,11 +7,14 @@
   --color-brand-dark: #131E18;
   --color-brand-forest: #1A2821;
   --color-brand-deep: #0E1612;
-  --color-brand-cream: #FAF8F5;
-  --color-brand-cream-muted: #F5F2EA;
+  --color-brand-cream: #F9F0EB;
+  --color-brand-cream-muted: #F3E4E0;
   --color-brand-cream-dark: #EAE4D6;
   --color-brand-gold: #C9A876;
   --color-brand-gold-hover: #B29468;
+  --color-brand-burgundy: #7A2230;
+  --color-brand-burgundy-hover: #5E1A25;
+  --color-brand-burgundy-soft: #F5E7E5;
   --color-brand-sage: #7C9283;
   --color-brand-sage-light: #E7EDE7;
   --color-brand-sage-border: #D1DDD2;
@@ -24,7 +27,7 @@
   html {
     font-family: var(--font-sans);
     color: #131E18;
-    background-color: #FAF8F5;
+    background-color: #F9F0EB;
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
     color-scheme: light;
@@ -52,7 +55,7 @@
 }
 
 /* Mask colour for editorial reveals: cream in light theme, dark in dark theme */
-:root { --mask-bg: #FAF8F5; }
+:root { --mask-bg: #F9F0EB; }
 html.dark { --mask-bg: #101713; }
 
 /* Refined Keyframes for Editorial Reveal & Motion Language */
@@ -214,22 +217,22 @@ textarea {
   gap: 0.625rem;
   padding: 0.875rem 1.875rem;
   min-height: 48px;
-  background-color: #131E18;
+  background-color: #7A2230;
   color: #FAF8F5;
   font-family: var(--font-sans);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  border: 1px solid #131E18;
+  border: 1px solid #7A2230;
   border-radius: 9999px;
   transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), background-color 200ms ease, box-shadow 200ms ease;
   cursor: pointer;
 }
 .btn-primary:hover {
-  background-color: #1A2821;
+  background-color: #5E1A25;
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(19, 30, 24, 0.12);
+  box-shadow: 0 4px 16px rgba(122, 34, 48, 0.28);
 }
 .btn-primary:active {
   transform: translateY(0.5px) scale(0.99);
@@ -256,7 +259,7 @@ textarea {
 }
 .btn-secondary:hover {
   border-color: #131E18;
-  background-color: #FAF8F5;
+  background-color: #F9F0EB;
   transform: translateY(-2px);
   box-shadow: 0 4px 14px rgba(19, 30, 24, 0.06);
 }
@@ -371,7 +374,7 @@ textarea {
 .group:hover .card-arrow-shift,
 .card-sports:hover .card-arrow-shift {
   transform: translateX(4px);
-  color: #C9A876;
+  color: #7A2230;
 }
 
 /* Image Scroll Reveal State (0 -> 1 opacity, 0.97 -> 1 scale, 24px -> 0 translateY) */
@@ -442,7 +445,7 @@ textarea {
 
 /* Subtle selection & scrollbar */
 ::selection {
-  background-color: rgba(201, 168, 118, 0.25);
+  background-color: rgba(122, 34, 48, 0.18);
   color: #131E18;
 }
 
@@ -450,7 +453,7 @@ textarea {
   width: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #FAF8F5;
+  background: #F9F0EB;
 }
 ::-webkit-scrollbar-thumb {
   background: #D8D4C8;
@@ -463,13 +466,13 @@ textarea {
 /* ---------- Dark mode: flip the site's cream/ink palette when .dark is on <html> ----------
    The site uses hardcoded hex utilities, so these plain overrides remap them. Photos,
    gold accents and already-dark sections are left alone. */
-.dark .bg-\[\#FAF8F5\] { background-color: #101713; }
-.dark .bg-\[\#FAF8F5\]\/60 { background-color: color-mix(in oklab, #101713 60%, transparent); }
-.dark .bg-\[\#FAF8F5\]\/80 { background-color: color-mix(in oklab, #101713 80%, transparent); }
-.dark .bg-\[\#FAF8F5\]\/85 { background-color: color-mix(in oklab, #101713 85%, transparent); }
-.dark .bg-\[\#FAF8F5\]\/96 { background-color: color-mix(in oklab, #101713 96%, transparent); }
-.dark .bg-\[\#FAF8F5\]\/10 { background-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
-.dark .bg-\[\#F5F2EA\], .dark .bg-\[\#F3EFE6\] { background-color: #182420; }
+.dark .bg-\[\#F9F0EB\] { background-color: #101713; }
+.dark .bg-\[\#F9F0EB\]\/60 { background-color: color-mix(in oklab, #101713 60%, transparent); }
+.dark .bg-\[\#F9F0EB\]\/80 { background-color: color-mix(in oklab, #101713 80%, transparent); }
+.dark .bg-\[\#F9F0EB\]\/85 { background-color: color-mix(in oklab, #101713 85%, transparent); }
+.dark .bg-\[\#F9F0EB\]\/96 { background-color: color-mix(in oklab, #101713 96%, transparent); }
+.dark .bg-\[\#F9F0EB\]\/10 { background-color: color-mix(in oklab, #F2EFE8 10%, transparent); }
+.dark .bg-\[\#F3E4E0\], .dark .bg-\[\#F3EFE6\] { background-color: #182420; }
 .dark .bg-\[\#EAE4D6\], .dark .bg-\[\#ECEAE4\], .dark .bg-\[\#E7EDE7\] { background-color: #223129; }
 
 /* Home Admissions CTA: in dark mode this section goes white (dark text) instead of dark */
@@ -512,14 +515,14 @@ textarea {
 .dark .border-\[\#D1DDD2\] { border-color: color-mix(in oklab, #F2EFE8 15%, transparent); }
 .dark .divide-\[\#131E18\]\/10 > * + * { border-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
 .dark .ring-\[\#131E18\]\/10 { --tw-ring-color: color-mix(in oklab, #F2EFE8 12%, transparent); }
-.dark .bg-\[\#F5F2EA\]\/30 { background-color: color-mix(in oklab, #182420 30%, transparent); }
-.dark .bg-\[\#F5F2EA\]\/40 { background-color: color-mix(in oklab, #182420 40%, transparent); }
-.dark .bg-\[\#F5F2EA\]\/70 { background-color: color-mix(in oklab, #182420 70%, transparent); }
+.dark .bg-\[\#F3E4E0\]\/30 { background-color: color-mix(in oklab, #182420 30%, transparent); }
+.dark .bg-\[\#F3E4E0\]\/40 { background-color: color-mix(in oklab, #182420 40%, transparent); }
+.dark .bg-\[\#F3E4E0\]\/70 { background-color: color-mix(in oklab, #182420 70%, transparent); }
 .dark .bg-\[\#F3EFE6\]\/60 { background-color: color-mix(in oklab, #182420 60%, transparent); }
 .dark .bg-\[\#1A2821\]\/95 { background-color: color-mix(in oklab, #101713 95%, transparent); }
-.dark .hover\:bg-\[\#F5F2EA\]\/30:hover { background-color: color-mix(in oklab, #182420 30%, transparent); }
-.dark .hover\:bg-\[\#F5F2EA\]\/40:hover { background-color: color-mix(in oklab, #182420 40%, transparent); }
-.dark .hover\:bg-\[\#FAF8F5\]\/60:hover { background-color: color-mix(in oklab, #101713 60%, transparent); }
+.dark .hover\:bg-\[\#F3E4E0\]\/30:hover { background-color: color-mix(in oklab, #182420 30%, transparent); }
+.dark .hover\:bg-\[\#F3E4E0\]\/40:hover { background-color: color-mix(in oklab, #182420 40%, transparent); }
+.dark .hover\:bg-\[\#F9F0EB\]\/60:hover { background-color: color-mix(in oklab, #101713 60%, transparent); }
 .dark .divide-\[\#131E18\]\/15 > * + * { border-color: color-mix(in oklab, #F2EFE8 16%, transparent); }
 
 /* Hero headline sits over a bright photo in both modes, so it stays dark in dark mode too */
@@ -528,7 +531,7 @@ textarea {
 
 /* Hero bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */
 .hero-dissolve-bottom {
-  background: linear-gradient(to top, #FAF8F5 0%, rgba(250, 248, 245, 0.85) 30%, rgba(250, 248, 245, 0) 100%);
+  background: linear-gradient(to top, #F9F0EB 0%, rgba(249, 240, 235, 0.85) 30%, rgba(249, 240, 235, 0) 100%);
 }
 .dark .hero-dissolve-bottom {
   background: linear-gradient(to top, #101713 0%, rgba(16, 23, 19, 0.85) 30%, rgba(16, 23, 19, 0) 100%);
@@ -536,6 +539,8 @@ textarea {
 
 /* Dark mode for the plain-CSS button system and scrollbar */
 .dark .btn-primary { background-color: #C9A876; color: #131E18; border-color: #C9A876; }
+.dark .text-\[\#7A2230\] { color: #C9A876; }
+.dark .bg-\[\#7A2230\] { background-color: #C9A876; }
 .dark .btn-primary:hover { background-color: #D4A84D; }
 .dark .btn-secondary { color: #F2EFE8; border-color: rgba(242, 239, 232, 0.35); }
 .dark .btn-secondary:hover { border-color: #F2EFE8; background-color: #1E2A23; }
@@ -591,5 +596,5 @@ textarea {
 .dark .bg-white\/50 { background-color: color-mix(in oklab, #1C2922 55%, transparent); }
 .dark .bg-white\/70 { background-color: color-mix(in oklab, #1C2922 75%, transparent); }
 .dark .hover\:bg-white:hover { background-color: #1C2922; }
-.dark .bg-\[\#FAF8F5\]\/60 { background-color: color-mix(in oklab, #101713 60%, transparent); }
+.dark .bg-\[\#F9F0EB\]\/60 { background-color: color-mix(in oklab, #101713 60%, transparent); }
 .dark .bg-\[\#E7EDE7\] { background-color: #223129; }

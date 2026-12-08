@@ -33,7 +33,7 @@ export default function GalleryPage() {
   );
 
   return (
-    <div className="bg-[#FAF8F5]">
+    <div className="bg-[#F9F0EB]">
       {/* Visual Page Introduction */}
       <PageIntro
         label="PHOTOGRAPHIC ARCHIVE"
@@ -52,10 +52,10 @@ export default function GalleryPage() {
       />
 
       {/* School Videos — from the official R.J YouTube channel */}
-      <section id="videos" className="py-16 sm:py-24 bg-[#FAF8F5]">
+      <section id="videos" className="py-16 sm:py-24 bg-[#F9F0EB]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="max-w-2xl mb-10 sm:mb-14">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
               WATCH R.J
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -114,10 +114,10 @@ export default function GalleryPage() {
       </section>
 
       {/* Instagram Reels — from the school's official Instagram */}
-      <section id="reels" className="py-16 sm:py-24 bg-[#F5F2EA]">
+      <section id="reels" className="py-16 sm:py-24 bg-[#F3E4E0]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="max-w-2xl mb-10 sm:mb-14">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
               REELS FROM R.J
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -163,9 +163,9 @@ export default function GalleryPage() {
       </section>
 
       {/* Logical User Journey Next Step */}
-      <section className="py-16 sm:py-24 bg-[#F5F2EA] text-center">
+      <section className="py-16 sm:py-24 bg-[#F3E4E0] text-center">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
             VISIT OUR CAMPUS
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#131E18] font-normal">

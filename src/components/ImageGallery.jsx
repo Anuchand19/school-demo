@@ -76,12 +76,12 @@ export default function ImageGallery({
   };
 
   return (
-    <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+    <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         {/* Gallery Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 sm:mb-16 pb-4 sm:pb-6 border-b border-[#131E18]/15">
           <div>
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
               CAMPUS & COMMUNITY GALLERY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -130,7 +130,7 @@ export default function ImageGallery({
 
                   {/* Interactive VIEW -> Badge on Hover */}
                   <div className="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 px-3 py-1.5 rounded-full bg-[#131E18]/85 backdrop-blur-md text-[#FAF8F5] border border-[#C9A876]/40 opacity-0 group-hover:opacity-100 -translate-y-1 group-hover:translate-y-0 transition-all duration-300 flex items-center gap-1.5 shadow-lg">
-                    <span className="text-[10px] font-sans font-bold tracking-[0.16em] uppercase text-[#C9A876]">
+                    <span className="text-[10px] font-sans font-bold tracking-[0.16em] uppercase text-[#7A2230]">
                       VIEW
                     </span>
                     <span className="text-xs text-[#FAF8F5] card-arrow-shift">
@@ -140,7 +140,7 @@ export default function ImageGallery({
 
                   {/* Card Label Lockup with subtle upward lift */}
                   <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 right-3 z-20 text-[#FAF8F5] space-y-0.5 pointer-events-none card-text-shift">
-                    <span className="text-[9px] sm:text-[10px] tracking-[0.2em] uppercase text-[#C9A876] font-sans font-semibold block">
+                    <span className="text-[9px] sm:text-[10px] tracking-[0.2em] uppercase text-[#7A2230] font-sans font-semibold block">
                       {item.category}
                     </span>
                     <h3 className="font-serif text-base sm:text-lg text-white font-normal truncate">

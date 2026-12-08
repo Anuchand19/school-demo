@@ -168,7 +168,7 @@ export default function Header() {
             the page edge to edge and never reads as a floating pill */}
         <div
           aria-hidden
-          className="absolute inset-0 bg-[#FAF8F5]/85 backdrop-blur-md pointer-events-none"
+          className="absolute inset-0 bg-[#F9F0EB]/85 backdrop-blur-md pointer-events-none"
           style={{ opacity: washOpacity }}
         />
         <div
@@ -297,7 +297,7 @@ export default function Header() {
         {/* Navigation List & Actions */}
         <div className="flex-1 overflow-y-auto px-6 sm:px-8 py-8 flex flex-col justify-between space-y-8">
           <div className="space-y-6">
-            <span className="text-[10px] tracking-[0.3em] uppercase text-[#C9A876] font-sans font-semibold block">
+            <span className="text-[10px] tracking-[0.3em] uppercase text-[#7A2230] font-sans font-semibold block">
               INSTITUTIONAL NAVIGATION
             </span>
             <nav className="space-y-1.5">

@@ -73,7 +73,7 @@ export default function HomePage() {
   ];
 
   return (
-    <div className="relative overflow-hidden bg-[#FAF8F5]">
+    <div className="relative overflow-hidden bg-[#F9F0EB]">
 
       {/* =========================================================================
           01 — HERO SECTION (Section 6 & 7: Simplified, balanced, photographic)
@@ -134,7 +134,7 @@ export default function HomePage() {
                   R.J
                 </span>
               </div>
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#C9A876] block pl-8 sm:pl-9">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.22em] uppercase text-[#7A2230] block pl-8 sm:pl-9">
                 EXCELLENCE THROUGH EDUCATION
               </span>
             </div>
@@ -189,14 +189,14 @@ export default function HomePage() {
       {/* =========================================================================
           02 — INTRODUCTION (Who R.J is — Ethos & Foundational Pillars)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
               <span className="w-5 h-[1.5px] bg-[#C9A876]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
                 ABOUT R.J
               </span>
             </div>
@@ -221,7 +221,7 @@ export default function HomePage() {
                     onMouseEnter={() => setActivePillar(idx)}
                     onClick={() => setActivePillar(idx)}
                     className={`py-6 sm:py-7 px-4 sm:px-6 transition-all duration-200 cursor-pointer flex items-start gap-5 sm:gap-6 ${
-                      isActive ? 'bg-[#F5F2EA]/70 pl-6 sm:pl-8' : 'hover:bg-[#F5F2EA]/30'
+                      isActive ? 'bg-[#F3E4E0]/70 pl-6 sm:pl-8' : 'hover:bg-[#F3E4E0]/30'
                     }`}
                   >
                     <span className={`font-serif text-2xl sm:text-3xl font-light shrink-0 ${
@@ -276,14 +276,14 @@ export default function HomePage() {
       {/* =========================================================================
           03 — ACADEMICS (How students learn — 3 Clear Curricular Stages, Section 13)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
               <span className="w-5 h-[1.5px] bg-[#C9A876]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
                 ACADEMICS
               </span>
             </div>
@@ -300,7 +300,7 @@ export default function HomePage() {
             {academicStages.map((stage) => (
               <article 
                 key={stage.id} 
-                className="bg-[#FAF8F5] border border-[#131E18]/10 p-5 sm:p-6 lg:p-7 flex flex-col justify-between transition-all duration-300 hover:shadow-md hover:border-[#131E18]/30 group rounded-2xl"
+                className="bg-[#F9F0EB] border border-[#131E18]/10 p-5 sm:p-6 lg:p-7 flex flex-col justify-between transition-all duration-300 hover:shadow-md hover:border-[#131E18]/30 group rounded-2xl"
               >
                 <div className="space-y-4">
                   {/* Small Visual */}
@@ -355,14 +355,14 @@ export default function HomePage() {
       {/* =========================================================================
           04 — CAMPUS (Where students learn — Visually calm, hero image, Section 14)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
               <span className="w-5 h-[1.5px] bg-[#C9A876]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
                 OUR CAMPUS
               </span>
             </div>
@@ -430,14 +430,14 @@ export default function HomePage() {
       {/* =========================================================================
           05 — STUDENT LIFE (How students experience school, Section 12)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
               <span className="w-5 h-[1.5px] bg-[#C9A876]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
                 STUDENT LIFE
               </span>
             </div>
@@ -512,14 +512,14 @@ export default function HomePage() {
       {/* =========================================================================
           06 — EVENTS & COMMUNITY (How students connect and participate, Section 15)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           {/* Consistent Section Header */}
           <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-3 mb-2">
               <span className="w-5 h-[1.5px] bg-[#C9A876]" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
                 EVENTS & COMMUNITY
               </span>
             </div>
@@ -535,7 +535,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             
             {/* Featured Event: Real Stage Performance Photograph */}
-            <article className="lg:col-span-7 bg-[#F5F2EA] border border-[#131E18]/10 p-5 sm:p-7 space-y-4 group rounded-2xl">
+            <article className="lg:col-span-7 bg-[#F3E4E0] border border-[#131E18]/10 p-5 sm:p-7 space-y-4 group rounded-2xl">
               <div className="relative aspect-[16/10] overflow-hidden bg-[#131E18] rounded-xl">
                 <img
                   src={STUDENT_EVENTS[0].image}
@@ -602,7 +602,7 @@ export default function HomePage() {
       {/* =========================================================================
           07 — ADMISSIONS CTA (Section 16: Clear, spacious, two distinct actions)
           ========================================================================= */}
-      <section className="admissions-cta py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10 relative overflow-hidden">
+      <section className="admissions-cta py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10 relative overflow-hidden">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
@@ -611,7 +611,7 @@ export default function HomePage() {
             <div className="lg:col-span-6 space-y-6">
               <div className="flex items-center gap-3">
                 <span className="w-5 h-[1.5px] bg-[#C9A876]" />
-                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
                   ADMISSIONS
                 </span>
               </div>

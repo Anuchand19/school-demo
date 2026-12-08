@@ -10,13 +10,13 @@ export default function PageIntro({
   children
 }) {
   return (
-    <section className="relative pt-28 sm:pt-36 pb-12 sm:pb-16 lg:pb-20 border-b border-[#131E18]/10 bg-[#FAF8F5]">
+    <section className="relative pt-28 sm:pt-36 pb-12 sm:pb-16 lg:pb-20 border-b border-[#131E18]/10 bg-[#F9F0EB]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         {/* Intro Typography Lockup */}
         <div className="max-w-3xl space-y-4 mb-8 sm:mb-12 lg:mb-16 animate-fade-up">
           <div className="flex items-center gap-3">
             <span className="w-5 sm:w-6 h-[1.5px] bg-[#C9A876] animate-draw-line" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
               {label}
             </span>
           </div>

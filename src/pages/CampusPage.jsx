@@ -14,7 +14,7 @@ export default function CampusPage() {
   );
 
   return (
-    <div className="bg-[#FAF8F5]">
+    <div className="bg-[#F9F0EB]">
       {/* Visual Page Introduction with Official R.J Entrance */}
       <PageIntro
         label="OUR CAMPUS"
@@ -30,7 +30,7 @@ export default function CampusPage() {
         <ScrollReveal className="max-w-3xl mb-12 sm:mb-16 lg:mb-20" delay={40}>
           <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
             <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
               CAMPUS AREAS
             </span>
           </div>
@@ -109,11 +109,11 @@ export default function CampusPage() {
       />
 
       {/* Logical User Journey Next Step */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] text-center">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] text-center">
         <ScrollReveal className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6" delay={40}>
           <div className="flex items-center justify-center gap-2.5">
             <span className="w-4 h-[1.5px] bg-[#C9A876]" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
               VISIT IN PERSON
             </span>
             <span className="w-4 h-[1.5px] bg-[#C9A876]" />

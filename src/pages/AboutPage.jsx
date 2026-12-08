@@ -17,7 +17,7 @@ export default function AboutPage() {
   const activeValue = INSTITUTIONAL_VALUES[activeValueIndex];
 
   return (
-    <div className="bg-[#FAF8F5]">
+    <div className="bg-[#F9F0EB]">
       {/* Visual Page Introduction */}
       <PageIntro
         label="ABOUT R.J"
@@ -34,7 +34,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-start">
             
             <div className="lg:col-span-5 space-y-2.5 sm:space-y-3">
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
                 01 — OUR STORY
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#131E18] font-normal leading-tight">
@@ -72,9 +72,9 @@ export default function AboutPage() {
       </section>
 
       {/* 02 OUR PHILOSOPHY: Large Editorial Statement */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10 text-center">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10 text-center">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 space-y-6 sm:space-y-8">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-[#C9A876] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-[#7A2230] block">
             02 — OUR PHILOSOPHY
           </span>
           <blockquote className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-[#131E18] font-normal leading-[1.25] tracking-tight">
@@ -87,11 +87,11 @@ export default function AboutPage() {
       </section>
 
       {/* 03 OUR VALUES: Vertical Interactive List */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
               03 — OUR VALUES
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -110,7 +110,7 @@ export default function AboutPage() {
                     key={val.id}
                     onClick={() => setActiveValueIndex(idx)}
                     className={`w-full text-left py-4 sm:py-6 px-4 sm:px-6 transition-all duration-200 cursor-pointer min-h-[44px] flex items-center justify-between focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A876] ${
-                      isActive ? 'bg-[#F5F2EA] pl-6 sm:pl-8' : 'hover:bg-[#F5F2EA]/40'
+                      isActive ? 'bg-[#F3E4E0] pl-6 sm:pl-8' : 'hover:bg-[#F3E4E0]/40'
                     }`}
                   >
                     <div className="flex items-baseline gap-3.5 sm:gap-4">
@@ -131,7 +131,7 @@ export default function AboutPage() {
             </div>
 
             {/* Dynamic Value Explanation Panel */}
-            <div key={activeValue.id} className="lg:col-span-7 bg-[#F5F2EA] p-6 sm:p-10 lg:p-12 border border-[#131E18]/10 space-y-4 sm:space-y-6 animate-page-enter rounded-3xl">
+            <div key={activeValue.id} className="lg:col-span-7 bg-[#F3E4E0] p-6 sm:p-10 lg:p-12 border border-[#131E18]/10 space-y-4 sm:space-y-6 animate-page-enter rounded-3xl">
               <div className="flex items-center justify-between border-b border-[#131E18]/10 pb-3 sm:pb-4">
                 <span className="text-[11px] sm:text-xs uppercase tracking-[0.2em] text-[#C9A876] font-semibold font-sans">
                   VALUE {activeValue.short} · {activeValue.name.toUpperCase()}
@@ -160,11 +160,11 @@ export default function AboutPage() {
       </section>
 
       {/* 04 LEADERSHIP: The people who lead R.J */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
           <div className="max-w-2xl mb-10 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
               04 — LEADERSHIP
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -179,7 +179,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-8">
             {SCHOOL_LEADERSHIP.map((person) => (
               <div key={person.name} className="space-y-4 border-t border-[#131E18]/15 pt-5 sm:pt-6">
-                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-[#F5F2EA] border border-[#131E18]/10 flex items-center justify-center">
+                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-[#F3E4E0] border border-[#131E18]/10 flex items-center justify-center">
                   {person.image ? (
                     <img
                       src={person.image}
@@ -213,11 +213,11 @@ export default function AboutPage() {
       </section>
 
       {/* 05 TEACHING FACULTY: Faculty Teams Across Every Stage */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
           <div className="max-w-2xl mb-10 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
               05 — TEACHING FACULTY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -263,11 +263,11 @@ export default function AboutPage() {
       </section>
 
       {/* 06 OUR COMMUNITY */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           
           <div className="max-w-2xl mb-10 sm:mb-16">
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-1.5 sm:mb-2">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-1.5 sm:mb-2">
               06 — OUR COMMUNITY
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -332,9 +332,9 @@ export default function AboutPage() {
       </section>
 
       {/* End with "Discover R.J" CTA */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] text-center">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] text-center">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
             NEXT STEPS
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal">

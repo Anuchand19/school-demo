@@ -15,7 +15,7 @@ export default function EventsPage() {
   );
 
   return (
-    <div className="bg-[#FAF8F5]">
+    <div className="bg-[#F9F0EB]">
       {/* Visual Page Introduction */}
       <PageIntro
         label="SCHOOL CALENDAR & TRADITIONS"
@@ -29,7 +29,7 @@ export default function EventsPage() {
       {/* Featured Institutional Events List */}
       <section className="py-16 sm:py-24 lg:py-32 border-b border-[#131E18]/10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <ScrollReveal className="max-w-2xl mb-12 sm:mb-16">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block mb-2">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block mb-2">
             ANNUAL FIXTURES
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#131E18] font-normal tracking-tight">
@@ -47,7 +47,7 @@ export default function EventsPage() {
               <ScrollReveal
                 key={idx}
                 delay={idx * 50}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center bg-[#F5F2EA] border border-[#131E18]/10 rounded-3xl overflow-hidden p-6 sm:p-8 lg:p-10 card-sports"
+                className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center bg-[#F3E4E0] border border-[#131E18]/10 rounded-3xl overflow-hidden p-6 sm:p-8 lg:p-10 card-sports"
               >
                 {/* Visual */}
                 <div className={`lg:col-span-6 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}>
@@ -93,9 +93,9 @@ export default function EventsPage() {
       </section>
 
       {/* Logical User Journey Next Step */}
-      <section className="py-16 sm:py-24 bg-[#FAF8F5] text-center">
+      <section className="py-16 sm:py-24 bg-[#F9F0EB] text-center">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5">
-          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
             VISIT AN EVENT
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#131E18] font-normal">

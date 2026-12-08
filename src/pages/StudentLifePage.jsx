@@ -14,7 +14,7 @@ export default function StudentLifePage() {
   );
 
   return (
-    <div className="bg-[#FAF8F5]">
+    <div className="bg-[#F9F0EB]">
       {/* Visual Page Introduction */}
       <PageIntro
         label="STUDENT LIFE"
@@ -30,7 +30,7 @@ export default function StudentLifePage() {
         <ScrollReveal className="max-w-2xl mb-12 sm:mb-16" delay={40}>
           <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
             <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
               ACTIVITIES & PROGRAMS
             </span>
           </div>
@@ -89,7 +89,7 @@ export default function StudentLifePage() {
                     {domain.title}
                   </h3>
 
-                  <div className="py-2 px-3 sm:px-3.5 bg-[#F5F2EA] border-l-2 border-[#C9A876] text-xs font-sans font-medium text-[#131E18]">
+                  <div className="py-2 px-3 sm:px-3.5 bg-[#F3E4E0] border-l-2 border-[#C9A876] text-xs font-sans font-medium text-[#131E18]">
                     {domain.subcategories}
                   </div>
 
@@ -113,14 +113,14 @@ export default function StudentLifePage() {
       </section>
 
       {/* Events Area with Fictional Demonstration Dates */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12" delay={40}>
           
           <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 sm:mb-16 pb-4 sm:pb-6 border-b border-[#131E18]/15">
             <div>
               <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
                 <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
-                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+                <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
                   CAMPUS CALENDAR
                 </span>
               </div>
@@ -134,7 +134,7 @@ export default function StudentLifePage() {
             {STUDENT_EVENTS.map((event, idx) => (
               <div
                 key={idx}
-                className="card-interactive py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-start sm:items-center hover:bg-[#FAF8F5]/60 transition-colors px-3 sm:px-4"
+                className="card-interactive py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-start sm:items-center hover:bg-[#F9F0EB]/60 transition-colors px-3 sm:px-4"
               >
                 <div className="sm:col-span-3">
                   <span className="font-serif text-xl sm:text-2xl text-[#C9A876] font-normal block">
@@ -162,13 +162,13 @@ export default function StudentLifePage() {
       </section>
 
       {/* Dispatches & Stories */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#FAF8F5] border-b border-[#131E18]/10">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F9F0EB] border-b border-[#131E18]/10">
         <ScrollReveal className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12" delay={40}>
           
           <div className="max-w-2xl mb-10 sm:mb-16">
             <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
               <span className="w-5 h-[1.5px] bg-[#C9A876] animate-draw-line" />
-              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876]">
+              <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230]">
                 STORIES FROM CAMPUS
               </span>
             </div>
@@ -184,7 +184,7 @@ export default function StudentLifePage() {
             {EDITORIAL_NEWS.map((story) => (
               <article 
                 key={story.id} 
-                className="card-interactive group p-5 sm:p-7 lg:p-8 bg-[#F5F2EA] border border-[#131E18]/10 hover:border-[#131E18]/25 hover:shadow-md transition-all duration-300 space-y-3 sm:space-y-4"
+                className="card-interactive group p-5 sm:p-7 lg:p-8 bg-[#F3E4E0] border border-[#131E18]/10 hover:border-[#131E18]/25 hover:shadow-md transition-all duration-300 space-y-3 sm:space-y-4"
               >
                 <div 
                   className="relative aspect-[16/10] overflow-hidden flex items-center justify-center rounded-xl"
@@ -219,11 +219,11 @@ export default function StudentLifePage() {
       </section>
 
       {/* Logical User Journey Next Step */}
-      <section className="py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] text-center">
+      <section className="py-16 sm:py-24 lg:py-32 bg-[#F3E4E0] text-center">
         <ScrollReveal className="max-w-2xl mx-auto px-5 sm:px-8 space-y-5 sm:space-y-6" delay={40}>
           <div className="flex items-center justify-center gap-2.5">
             <span className="w-4 h-[1.5px] bg-[#C9A876]" />
-            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#C9A876] block">
+            <span className="text-[10px] sm:text-[11px] font-sans font-semibold tracking-[0.28em] uppercase text-[#7A2230] block">
               READY TO JOIN US?
             </span>
             <span className="w-4 h-[1.5px] bg-[#C9A876]" />
