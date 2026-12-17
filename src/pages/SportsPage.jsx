@@ -41,7 +41,7 @@ export default function SportsPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#131E18]/80 via-transparent to-[#131E18]/60" />
 
           {/* Bottom dissolve: melts the photo into the section below — cream in light theme, dark in dark theme */}
-          <div className="hero-dissolve-bottom absolute bottom-0 left-0 right-0 h-40 sm:h-48 pointer-events-none" />
+          <div className="hero-dissolve-bottom absolute bottom-0 left-0 right-0 h-56 sm:h-64 pointer-events-none" />
         </div>
 
         {/* Hero Content Container */}
@@ -81,7 +81,6 @@ export default function SportsPage() {
         </div>
 
       </section>
-      <SectionDissolve from="ink" to="base" />
 
       {/* ==================================================
           2. SPORTS INTRODUCTION: "MORE THAN A GAME" (Section 3)
